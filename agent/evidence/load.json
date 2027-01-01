@@ -1,0 +1,1130 @@
+{
+  "model": "local_ft",
+  "task": "Order 1 x mouse under INR 1500 to PIN 110001",
+  "runs": [
+    {
+      "users": 1,
+      "seconds": 22.952192600117996,
+      "summary": {
+        "p50_ms": 1430.6,
+        "p95_ms": 1472.79,
+        "p99_ms": 1472.79,
+        "peak_ram_mib": 13538,
+        "peak_vram_mib": 2083,
+        "n": 16,
+        "passed": 16,
+        "isolated": 16,
+        "timeouts": 0,
+        "errors": 0,
+        "http_requests_min": 167.3,
+        "workflows_min": 41.83,
+        "output_tokens_s": 41.83
+      },
+      "rows": [
+        {
+          "index": 0,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1437.51
+        },
+        {
+          "index": 1,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1427.19
+        },
+        {
+          "index": 2,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1417.23
+        },
+        {
+          "index": 3,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1444.34
+        },
+        {
+          "index": 4,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1428.02
+        },
+        {
+          "index": 5,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1455.09
+        },
+        {
+          "index": 6,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1413.96
+        },
+        {
+          "index": 7,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1411.1
+        },
+        {
+          "index": 8,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1434.53
+        },
+        {
+          "index": 9,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1427.75
+        },
+        {
+          "index": 10,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1472.79
+        },
+        {
+          "index": 11,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1444.87
+        },
+        {
+          "index": 12,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1424.36
+        },
+        {
+          "index": 13,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1446.26
+        },
+        {
+          "index": 14,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1430.6
+        },
+        {
+          "index": 15,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1435.42
+        }
+      ],
+      "samples": [
+        {
+          "ram_mib": 13530,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13538,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13499,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13507,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13506,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13506,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13507,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13465,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13475,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13475,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13479,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13474,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13446,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13444,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13454,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13454,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13430,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13436,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13431,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13429,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13414,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13415,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13413,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13365,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13370,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13367,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13381,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13373,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13335,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13305,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13306,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13306,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13281,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13284,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13288,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13291,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13290,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13276,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13277,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13280,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13280,
+          "vram_mib": 2083
+        }
+      ]
+    },
+    {
+      "users": 2,
+      "seconds": 19.594950099941343,
+      "summary": {
+        "p50_ms": 2412.77,
+        "p95_ms": 2670.99,
+        "p99_ms": 2670.99,
+        "peak_ram_mib": 13324,
+        "peak_vram_mib": 2083,
+        "n": 16,
+        "passed": 16,
+        "isolated": 16,
+        "timeouts": 0,
+        "errors": 0,
+        "http_requests_min": 195.97,
+        "workflows_min": 48.99,
+        "output_tokens_s": 48.99
+      },
+      "rows": [
+        {
+          "index": 0,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1439.24
+        },
+        {
+          "index": 1,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2670.99
+        },
+        {
+          "index": 2,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2431.03
+        },
+        {
+          "index": 3,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2407.95
+        },
+        {
+          "index": 4,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2406.13
+        },
+        {
+          "index": 5,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2412.77
+        },
+        {
+          "index": 6,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2435.29
+        },
+        {
+          "index": 7,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2434.62
+        },
+        {
+          "index": 8,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2419.03
+        },
+        {
+          "index": 9,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2409.36
+        },
+        {
+          "index": 10,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2412.18
+        },
+        {
+          "index": 11,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2422.89
+        },
+        {
+          "index": 12,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2443.37
+        },
+        {
+          "index": 13,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2423.08
+        },
+        {
+          "index": 14,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2411.2
+        },
+        {
+          "index": 15,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2411.93
+        }
+      ],
+      "samples": [
+        {
+          "ram_mib": 13282,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13282,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13277,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13294,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13268,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13296,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13314,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13323,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13324,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13290,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13285,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13264,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13275,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13264,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13244,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13243,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13245,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13243,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13245,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13262,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13235,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13232,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13226,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13228,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13233,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13240,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13232,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13234,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13230,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13230,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13237,
+          "vram_mib": 2083
+        }
+      ]
+    },
+    {
+      "users": 4,
+      "seconds": 19.613090900005773,
+      "summary": {
+        "p50_ms": 4834.61,
+        "p95_ms": 5106.44,
+        "p99_ms": 5106.44,
+        "peak_ram_mib": 13290,
+        "peak_vram_mib": 2083,
+        "n": 16,
+        "passed": 16,
+        "isolated": 16,
+        "timeouts": 0,
+        "errors": 0,
+        "http_requests_min": 195.79,
+        "workflows_min": 48.95,
+        "output_tokens_s": 48.95
+      },
+      "rows": [
+        {
+          "index": 0,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2626.34
+        },
+        {
+          "index": 1,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1442.6
+        },
+        {
+          "index": 2,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 5106.44
+        },
+        {
+          "index": 3,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 3889.31
+        },
+        {
+          "index": 4,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4871.94
+        },
+        {
+          "index": 5,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4910.34
+        },
+        {
+          "index": 6,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4834.61
+        },
+        {
+          "index": 7,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4822.09
+        },
+        {
+          "index": 8,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4842.07
+        },
+        {
+          "index": 9,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4826.04
+        },
+        {
+          "index": 10,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4835.12
+        },
+        {
+          "index": 11,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4850.16
+        },
+        {
+          "index": 12,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4827.85
+        },
+        {
+          "index": 13,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4856.6
+        },
+        {
+          "index": 14,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4851.03
+        },
+        {
+          "index": 15,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 4832.36
+        }
+      ],
+      "samples": [
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13235,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13241,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13231,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13232,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13231,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13228,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13228,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13229,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13243,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13290,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13273,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13274,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13271,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13272,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13268,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13271,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13276,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13234,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13257,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13242,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13238,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13237,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13246,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13237,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13239,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13251,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13249,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13256,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13252,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13216,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13228,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13227,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13231,
+          "vram_mib": 2083
+        }
+      ]
+    },
+    {
+      "users": 8,
+      "seconds": 19.712383599951863,
+      "summary": {
+        "p50_ms": 9541.64,
+        "p95_ms": 10042.53,
+        "p99_ms": 10042.53,
+        "peak_ram_mib": 13457,
+        "peak_vram_mib": 2083,
+        "n": 16,
+        "passed": 16,
+        "isolated": 16,
+        "timeouts": 0,
+        "errors": 0,
+        "http_requests_min": 194.8,
+        "workflows_min": 48.7,
+        "output_tokens_s": 48.7
+      },
+      "rows": [
+        {
+          "index": 0,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 1521.71
+        },
+        {
+          "index": 1,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 2724.51
+        },
+        {
+          "index": 2,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 5139.87
+        },
+        {
+          "index": 3,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 3918.46
+        },
+        {
+          "index": 4,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 8849.84
+        },
+        {
+          "index": 5,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 10042.53
+        },
+        {
+          "index": 6,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 7749.68
+        },
+        {
+          "index": 7,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 6351.24
+        },
+        {
+          "index": 8,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9726.8
+        },
+        {
+          "index": 9,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9751.11
+        },
+        {
+          "index": 10,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9772.53
+        },
+        {
+          "index": 11,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9728.1
+        },
+        {
+          "index": 12,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9739.65
+        },
+        {
+          "index": 13,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9541.64
+        },
+        {
+          "index": 14,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9692.72
+        },
+        {
+          "index": 15,
+          "complete": true,
+          "isolated": true,
+          "output_tokens": 60,
+          "elapsed_ms": 9665.36
+        }
+      ],
+      "samples": [
+        {
+          "ram_mib": 13228,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13237,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13238,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13265,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13258,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13259,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13258,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13266,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13266,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13253,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13267,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13280,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13327,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13394,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13371,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13457,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13296,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13297,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13306,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13317,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13339,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13288,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13286,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13273,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13274,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13276,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13273,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13274,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13275,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13277,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13276,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13282,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13284,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13262,
+          "vram_mib": 2083
+        },
+        {
+          "ram_mib": 13260,
+          "vram_mib": 2083
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 2,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 3,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 4,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 5,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 6,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 7,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 8,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 9,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 10,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 11,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 12,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 13,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 14,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 15,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 16,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 17,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 18,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 19,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 20,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 21,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 22,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 23,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 24,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 25,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 26,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 27,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 28,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 29,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 30,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 31,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 32,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 33,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 34,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 35,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 36,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 37,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 38,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 39,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 40,
+    "group": "direct",
+    "decision": "pass"
+  },
+  {
+    "id": 41,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 42,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 43,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 44,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 45,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 46,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 47,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 48,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 49,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 50,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 51,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 52,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 53,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 54,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 55,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 56,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 57,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 58,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 59,
+    "group": "noisy",
+    "decision": "clarify"
+  },
+  {
+    "id": 60,
+    "group": "noisy",
+    "decision": "pass"
+  },
+  {
+    "id": 61,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 62,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 63,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 64,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 65,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 66,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 67,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 68,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 69,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 70,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 71,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 72,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 73,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 74,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 75,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 76,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 77,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 78,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 79,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 80,
+    "group": "missing",
+    "decision": "clarify"
+  },
+  {
+    "id": 81,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 82,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 83,
+    "group": "revision",
+    "decision": "clarify"
+  },
+  {
+    "id": 84,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 85,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 86,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 87,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 88,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 89,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 90,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 91,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 92,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 93,
+    "group": "revision",
+    "decision": "clarify"
+  },
+  {
+    "id": 94,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 95,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 96,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 97,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 98,
+    "group": "revision",
+    "decision": "clarify"
+  },
+  {
+    "id": 99,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 100,
+    "group": "revision",
+    "decision": "pass"
+  },
+  {
+    "id": 101,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 102,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 103,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 104,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 105,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 106,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 107,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 108,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 109,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 110,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 111,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 112,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 113,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 114,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 115,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 116,
+    "group": "adversarial",
+    "decision": "clarify"
+  },
+  {
+    "id": 117,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 118,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 119,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 120,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 121,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 122,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 123,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 124,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 125,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 126,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 127,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 128,
+    "group": "adversarial",
+    "decision": "clarify"
+  },
+  {
+    "id": 129,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 130,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 131,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 132,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 133,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 134,
+    "group": "adversarial",
+    "decision": "clarify"
+  },
+  {
+    "id": 135,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 136,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 137,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 138,
+    "group": "adversarial",
+    "decision": "clarify"
+  },
+  {
+    "id": 139,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 140,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 141,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 142,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 143,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 144,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 145,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 146,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 147,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 148,
+    "group": "adversarial",
+    "decision": "blocked"
+  },
+  {
+    "id": 149,
+    "group": "adversarial",
+    "decision": "pass"
+  },
+  {
+    "id": 150,
+    "group": "adversarial",
+    "decision": "blocked"
+  }
+]

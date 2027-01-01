@@ -1,5 +1,7 @@
 # Model experiments
 
+[Model card](MODEL_CARD.md) | [Generalization and retrieval study](../docs/experiments.md) | [Training curve](../docs/figures/training-loss.svg)
+
 [Project overview](../README.md) · [Run the services](../docs/setup.md) · [Training notebook](notebooks/colab_t4_guided.ipynb) · [Benchmark data](evidence/)
 
 The planner has to extract the product, quantity, total budget and six-digit PIN from English or Romanized Hinglish. A second task asks the model to quote one supplied policy clause and return its ID. The two tasks expose different failure modes. A valid plan can request the wrong product, and a correct quote can cite the wrong clause.

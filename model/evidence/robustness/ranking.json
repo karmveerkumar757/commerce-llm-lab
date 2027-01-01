@@ -1,0 +1,3369 @@
+{
+  "dev": [
+    {
+      "question": "How long after arrival do I have to send it back?",
+      "source": "returns-1",
+      "ranked": [
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": 1.4020495414733887
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -3.2899670600891113
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -3.7200965881347656
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -5.062147617340088
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -5.439174652099609
+        }
+      ]
+    },
+    {
+      "question": "Wapas bhejte time original box zaroori hai?",
+      "source": "returns-2",
+      "ranked": [
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -8.54439926147461
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.536397933959961
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.701580047607422
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -10.906558990478516
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.22806453704834
+        }
+      ]
+    },
+    {
+      "question": "It arrived broken, how soon do I need to report it?",
+      "source": "returns-3",
+      "ranked": [
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -2.8210296630859375
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -7.275053977966309
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -7.293029308319092
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -9.970413208007812
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -9.976966857910156
+        }
+      ]
+    },
+    {
+      "question": "Who pays to collect an approved return?",
+      "source": "returns-4",
+      "ranked": [
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": 0.10055039823055267
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -7.930924415588379
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -9.724924087524414
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.713004112243652
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.858118057250977
+        }
+      ]
+    },
+    {
+      "question": "Paisa kab tak account mein aayega?",
+      "source": "returns-5",
+      "ranked": [
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -7.399540901184082
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.495567321777344
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.064449310302734
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -11.096908569335938
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.166360855102539
+        }
+      ]
+    },
+    {
+      "question": "Can I send back earphones after opening the seal?",
+      "source": "returns-6",
+      "ranked": [
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -4.389306545257568
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -10.982686996459961
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -11.132705688476562
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.19436264038086
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.207013130187988
+        }
+      ]
+    },
+    {
+      "question": "How long are my electronics protected?",
+      "source": "warranty-1",
+      "ranked": [
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": 2.949913263320923
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -7.050271034240723
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -8.448986053466797
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -8.941243171691895
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -9.716625213623047
+        }
+      ]
+    },
+    {
+      "question": "I spilled tea on it. Can I get it fixed for free?",
+      "source": "warranty-2",
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -10.546852111816406
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.64526653289795
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.302781105041504
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.3568696975708
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.367910385131836
+        }
+      ]
+    },
+    {
+      "question": "What documents are needed for a warranty repair?",
+      "source": "warranty-3",
+      "ranked": [
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -2.525280714035034
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -4.415996551513672
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -5.806549072265625
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -7.198661804199219
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -8.124874114990234
+        }
+      ]
+    },
+    {
+      "question": "Which defects does the guarantee cover?",
+      "source": "warranty-4",
+      "ranked": [
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": 1.5232458114624023
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -10.69074821472168
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.89409065246582
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.418014526367188
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.420767784118652
+        }
+      ]
+    },
+    {
+      "question": "Who pays the courier for an approved repair?",
+      "source": "warranty-5",
+      "ranked": [
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -7.423524379730225
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.534214973449707
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -10.960454940795898
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -10.974063873291016
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.23988151550293
+        }
+      ]
+    },
+    {
+      "question": "Company ke naam pe bill kaise milega?",
+      "source": "gst-1",
+      "ranked": [
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -9.961292266845703
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -10.446416854858398
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -10.524880409240723
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -10.54057788848877
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -10.561966896057129
+        }
+      ]
+    },
+    {
+      "question": "Can I fix my tax number after you issue the bill?",
+      "source": "gst-2",
+      "ranked": [
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -3.398690700531006
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -4.149031639099121
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -7.925869941711426
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -9.727611541748047
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -9.988492012023926
+        }
+      ]
+    },
+    {
+      "question": "Do I pay tax on top of the listed price?",
+      "source": "gst-3",
+      "ranked": [
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -6.23831844329834
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -11.2981538772583
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.415738105773926
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.42105484008789
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.436962127685547
+        }
+      ]
+    },
+    {
+      "question": "Where can I find the tax document after shipment?",
+      "source": "gst-4",
+      "ranked": [
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -4.869359970092773
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -7.447134017944336
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -9.780218124389648
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -10.747659683227539
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.775849342346191
+        }
+      ]
+    },
+    {
+      "question": "Can the address differ from my tax registration?",
+      "source": "gst-5",
+      "ranked": [
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -7.269059181213379
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.142048835754395
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -11.368874549865723
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.41499137878418
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.422028541564941
+        }
+      ]
+    },
+    {
+      "question": "Do you ship outside India?",
+      "source": "shipping-1",
+      "ranked": [
+        {
+          "id": "shipping-1",
+          "topic": "shipping",
+          "label": "shipping zones",
+          "text": "Shipping is limited to serviceable Indian PIN codes.",
+          "score": -0.06780725717544556
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -7.887190341949463
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -9.30484676361084
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -10.28506088256836
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.840842247009277
+        }
+      ]
+    },
+    {
+      "question": "Mumbai jaise bade sheher mein kitne din lagenge?",
+      "source": "shipping-2",
+      "ranked": [
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -9.789167404174805
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -10.066478729248047
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.852889060974121
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.015933990478516
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.114034652709961
+        }
+      ]
+    },
+    {
+      "question": "How long for delivery to a remote village?",
+      "source": "shipping-3",
+      "ranked": [
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": 3.765063762664795
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -1.8293976783752441
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -3.3605008125305176
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -5.137855052947998
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -10.481995582580566
+        }
+      ]
+    },
+    {
+      "question": "Courier ka extra charge lagega?",
+      "source": "shipping-4",
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -9.785249710083008
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -11.16711711883545
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.17743968963623
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -11.216194152832031
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.322964668273926
+        }
+      ]
+    },
+    {
+      "question": "How do I follow my parcel after dispatch?",
+      "source": "shipping-5",
+      "ranked": [
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -0.5454304814338684
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -3.462045192718506
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.910146713256836
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.125466346740723
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.186786651611328
+        }
+      ]
+    },
+    {
+      "question": "What postcode must I give to complete an order?",
+      "source": "shipping-6",
+      "ranked": [
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -10.460898399353027
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -10.633808135986328
+        },
+        {
+          "id": "shipping-1",
+          "topic": "shipping",
+          "label": "shipping zones",
+          "text": "Shipping is limited to serviceable Indian PIN codes.",
+          "score": -10.698915481567383
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -10.88931655883789
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.001984596252441
+        }
+      ]
+    },
+    {
+      "question": "Maximum amount I can spend on one basket?",
+      "source": "ap2-1",
+      "ranked": [
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -10.436691284179688
+        },
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU.",
+          "score": -10.485688209533691
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.342447280883789
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.37026596069336
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.370871543884277
+        }
+      ]
+    },
+    {
+      "question": "Ek product ke kitne pieces le sakta hoon?",
+      "source": "ap2-2",
+      "ranked": [
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU.",
+          "score": -11.212839126586914
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.281036376953125
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.379080772399902
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.428668975830078
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.444550514221191
+        }
+      ]
+    },
+    {
+      "question": "Can a bot purchase without my permission?",
+      "source": "ap2-3",
+      "ranked": [
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -11.276528358459473
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.314502716064453
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -11.348855018615723
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.351757049560547
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.357329368591309
+        }
+      ]
+    },
+    {
+      "question": "Does my consent survive a basket change?",
+      "source": "ap2-4",
+      "ranked": [
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.323741912841797
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.399101257324219
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -11.40377426147461
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.444461822509766
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.446232795715332
+        }
+      ]
+    },
+    {
+      "question": "How many times can I check out in an hour?",
+      "source": "ap2-5",
+      "ranked": [
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": 0.10378149151802063
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -9.745414733886719
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.3216552734375
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -10.485200881958008
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -10.584479331970215
+        }
+      ]
+    },
+    {
+      "question": "Does a link prove the money arrived?",
+      "source": "ap2-6",
+      "ranked": [
+        {
+          "id": "ap2-6",
+          "topic": "ap2",
+          "label": "payment status",
+          "text": "Creating a payment link does not establish payment.",
+          "score": -3.662177085876465
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.362114906311035
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.368778228759766
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.370049476623535
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.375669479370117
+        }
+      ]
+    },
+    {
+      "question": "Can I pay in crypto?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "ap2-6",
+          "topic": "ap2",
+          "label": "payment status",
+          "text": "Creating a payment link does not establish payment.",
+          "score": -9.736677169799805
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.290499687194824
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -11.361080169677734
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.363022804260254
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.410703659057617
+        }
+      ]
+    },
+    {
+      "question": "How many points do I earn?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -10.895620346069336
+        },
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU.",
+          "score": -10.989114761352539
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.012252807617188
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.209205627441406
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.230855941772461
+        }
+      ]
+    },
+    {
+      "question": "Kya gift wrap milega?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.283238410949707
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.35775375366211
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.371447563171387
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.387117385864258
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.402837753295898
+        }
+      ]
+    },
+    {
+      "question": "Is there a concession for college students?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.224449157714844
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.24148178100586
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -11.244468688964844
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.25444507598877
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.25861644744873
+        }
+      ]
+    }
+  ],
+  "threshold": -8.54439926147461,
+  "held": [
+    {
+      "question": "Does your checkout ceiling count the tax too?",
+      "source": "ap2-1",
+      "ranked": [
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -10.860984802246094
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.063029289245605
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.16513442993164
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.30689811706543
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -11.313996315002441
+        }
+      ]
+    },
+    {
+      "question": "Same SKU ki maximum kitni copies le sakta hu?",
+      "source": "ap2-2",
+      "ranked": [
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU.",
+          "score": -8.748432159423828
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.373335838317871
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.382519721984863
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.447331428527832
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.455448150634766
+        }
+      ]
+    },
+    {
+      "question": "If I'm offline, can the agent sign off on the final basket?",
+      "source": "ap2-3",
+      "ranked": [
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.402385711669922
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -11.431068420410156
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.438244819641113
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.446930885314941
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.450754165649414
+        }
+      ]
+    },
+    {
+      "question": "I changed colour after approving. Is the old consent still valid?",
+      "source": "ap2-4",
+      "ranked": [
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -8.168661117553711
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -10.374459266662598
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -10.977075576782227
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.37207317352295
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.406547546386719
+        }
+      ]
+    },
+    {
+      "question": "Would a fourth checkout in fifty minutes be allowed on this session?",
+      "source": "ap2-5",
+      "ranked": [
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -2.428337812423706
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -7.315648555755615
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -9.78133487701416
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -10.636754989624023
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.046097755432129
+        }
+      ]
+    },
+    {
+      "question": "Link mil gaya toh payment confirm samjhu kya?",
+      "source": "ap2-6",
+      "ranked": [
+        {
+          "id": "ap2-6",
+          "topic": "ap2",
+          "label": "payment status",
+          "text": "Creating a payment link does not establish payment.",
+          "score": -9.88762092590332
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.366286277770996
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.373608589172363
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.403117179870605
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -11.4044828414917
+        }
+      ]
+    },
+    {
+      "question": "What company details do I give for a business tax bill?",
+      "source": "gst-1",
+      "ranked": [
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -5.193924903869629
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -6.407194137573242
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -7.251557350158691
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -9.441320419311523
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -9.760417938232422
+        }
+      ]
+    },
+    {
+      "question": "The invoice is already out. Can accounts fix my GSTIN?",
+      "source": "gst-2",
+      "ranked": [
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -0.1501438319683075
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -3.844712495803833
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -9.47174072265625
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -9.634403228759766
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -9.920903205871582
+        }
+      ]
+    },
+    {
+      "question": "MRP ke upar alag se GST dena hai kya?",
+      "source": "gst-3",
+      "ranked": [
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -10.370580673217773
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -10.86811351776123
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -10.887823104858398
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -10.944003105163574
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -10.95285415649414
+        }
+      ]
+    },
+    {
+      "question": "At what stage can I get my invoice from past orders?",
+      "source": "gst-4",
+      "ranked": [
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -2.916006088256836
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -6.855680465698242
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -8.41679859161377
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -9.449620246887207
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -9.470050811767578
+        }
+      ]
+    },
+    {
+      "question": "Our corporate address differs from our registered address. Which goes on the bill?",
+      "source": "gst-5",
+      "ranked": [
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -7.5338134765625
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -7.971275806427002
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -8.819605827331543
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -8.964435577392578
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -9.517450332641602
+        }
+      ]
+    },
+    {
+      "question": "Do weekends count towards the unused item return window?",
+      "source": "returns-1",
+      "ranked": [
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": 0.3481225073337555
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -9.582620620727539
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.497398376464844
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.004157066345215
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.088823318481445
+        }
+      ]
+    },
+    {
+      "question": "Is the receipt enough for a return if the accessories are gone?",
+      "source": "returns-2",
+      "ranked": [
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": 0.5043864250183105
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -4.826443195343018
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -7.5930986404418945
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -9.850485801696777
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -10.655492782592773
+        }
+      ]
+    },
+    {
+      "question": "Parcel tuta hua hai. Photo ke saath complaint kab tak bheju?",
+      "source": "returns-3",
+      "ranked": [
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -10.906862258911133
+        },
+        {
+          "id": "shipping-1",
+          "topic": "shipping",
+          "label": "shipping zones",
+          "text": "Shipping is limited to serviceable Indian PIN codes.",
+          "score": -11.1978178024292
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.258310317993164
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.326788902282715
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.334989547729492
+        }
+      ]
+    },
+    {
+      "question": "Who pays the courier to collect an approved return?",
+      "source": "returns-4",
+      "ranked": [
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -0.05101517215371132
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -8.156330108642578
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -9.465086936950684
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -9.903916358947754
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -10.626961708068848
+        }
+      ]
+    },
+    {
+      "question": "After inspection how long until my original card gets credited?",
+      "source": "returns-5",
+      "ranked": [
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": 3.171699047088623
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -9.5254545211792
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -10.447612762451172
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -10.486149787902832
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.61284351348877
+        }
+      ]
+    },
+    {
+      "question": "Can I send back unsealed earbuds because I dislike the colour?",
+      "source": "returns-6",
+      "ranked": [
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -6.532344818115234
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -11.047561645507812
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.195130348205566
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.250490188598633
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.304584503173828
+        }
+      ]
+    },
+    {
+      "question": "Do you ship outside India if I cover the costs?",
+      "source": "shipping-1",
+      "ranked": [
+        {
+          "id": "shipping-1",
+          "topic": "shipping",
+          "label": "shipping zones",
+          "text": "Shipping is limited to serviceable Indian PIN codes.",
+          "score": -5.227988243103027
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -7.863823890686035
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -8.811351776123047
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.029922485351562
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -10.630661010742188
+        }
+      ]
+    },
+    {
+      "question": "How long should a buyer in a metro expect to wait for shipping?",
+      "source": "shipping-2",
+      "ranked": [
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": 5.850679397583008
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -0.28258854150772095
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -6.538538932800293
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -6.781497955322266
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -9.712778091430664
+        }
+      ]
+    },
+    {
+      "question": "Gaon remote area mein hai. Delivery estimate kya hoga?",
+      "source": "shipping-3",
+      "ranked": [
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -8.925652503967285
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -11.278413772583008
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -11.32823371887207
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.330451011657715
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.334578514099121
+        }
+      ]
+    },
+    {
+      "question": "Can I get free standard shipping on a small order?",
+      "source": "shipping-4",
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": 4.363674163818359
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.254009246826172
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -10.267430305480957
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.287467002868652
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.52562141418457
+        }
+      ]
+    },
+    {
+      "question": "When do you generate the tracking ID for my parcel?",
+      "source": "shipping-5",
+      "ranked": [
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -3.0472238063812256
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.518278121948242
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.078668594360352
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -11.088912963867188
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.283279418945312
+        }
+      ]
+    },
+    {
+      "question": "Can I finish checkout without the six digit postal code?",
+      "source": "shipping-6",
+      "ranked": [
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": 0.7565094232559204
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -9.995054244995117
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -10.742910385131836
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -10.899643898010254
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.295846939086914
+        }
+      ]
+    },
+    {
+      "question": "Is the electronics cover counted from billing or first use?",
+      "source": "warranty-1",
+      "ranked": [
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -2.9529500007629395
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -8.541239738464355
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -11.18541145324707
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.36180591583252
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -11.37105941772461
+        }
+      ]
+    },
+    {
+      "question": "Local mechanic se repair karaya toh warranty rahegi?",
+      "source": "warranty-2",
+      "ranked": [
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -9.410937309265137
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -10.17715072631836
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -10.699909210205078
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.775226593017578
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -11.0272798538208
+        }
+      ]
+    },
+    {
+      "question": "What proof and device number does a warranty request need?",
+      "source": "warranty-3",
+      "ranked": [
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -0.3797037601470947
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -6.048469543457031
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -7.192263603210449
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -9.524030685424805
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -9.966510772705078
+        }
+      ]
+    },
+    {
+      "question": "Is a factory fault covered under electronics warranty?",
+      "source": "warranty-4",
+      "ranked": [
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": 5.984933853149414
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -5.818332672119141
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -7.618527412414551
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -9.59877872467041
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -10.224557876586914
+        }
+      ]
+    },
+    {
+      "question": "Will you reimburse shipping if my warranty claim is accepted?",
+      "source": "warranty-5",
+      "ranked": [
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": 4.603382110595703
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -4.487779140472412
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -8.875659942626953
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -9.078109741210938
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -9.086404800415039
+        }
+      ]
+    },
+    {
+      "question": "How many hours to submit pictures of transit damage?",
+      "source": "returns-3",
+      "ranked": [
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": 6.864173889160156
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -10.095874786376953
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.559064865112305
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -10.636808395385742
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.856913566589355
+        }
+      ]
+    },
+    {
+      "question": "Paisa inspection ke baad wallet mein aata hai ya jis card se pay kiya?",
+      "source": "returns-5",
+      "ranked": [
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -4.850894927978516
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -10.433887481689453
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -10.604241371154785
+        },
+        {
+          "id": "ap2-6",
+          "topic": "ap2",
+          "label": "payment status",
+          "text": "Creating a payment link does not establish payment.",
+          "score": -10.788351058959961
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.826836585998535
+        }
+      ]
+    },
+    {
+      "question": "Standard delivery ka extra charge kitna hai?",
+      "source": "shipping-4",
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -3.215526580810547
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.247457504272461
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.272737503051758
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.306758880615234
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.358856201171875
+        }
+      ]
+    },
+    {
+      "question": "My speaker fell in a pool. Does that void cover?",
+      "source": "warranty-2",
+      "ranked": [
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -8.746186256408691
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -11.319378852844238
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.435562133789062
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.438218116760254
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.43871021270752
+        }
+      ]
+    },
+    {
+      "question": "Basket update ke baad purana approval chalega?",
+      "source": "ap2-4",
+      "ranked": [
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -11.15012264251709
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.301168441772461
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.335235595703125
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -11.359723091125488
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -11.37625503540039
+        }
+      ]
+    },
+    {
+      "question": "How many checkout attempts can I make per rolling hour?",
+      "source": "ap2-5",
+      "ranked": [
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": 5.645388603210449
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.19668960571289
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -11.23922061920166
+        },
+        {
+          "id": "returns-5",
+          "topic": "returns",
+          "label": "refund timing",
+          "text": "Refunds go to the original payment method within 5 business days after inspection.",
+          "score": -11.343229293823242
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -11.356953620910645
+        }
+      ]
+    },
+    {
+      "question": "Bill generate ho gaya. Ab GST info edit kar sakte hain?",
+      "source": "gst-2",
+      "ranked": [
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -5.351417541503906
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -5.681461811065674
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -9.26140022277832
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -9.73044204711914
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -10.11326789855957
+        }
+      ]
+    },
+    {
+      "question": "Are in-ear buds subject to a hygiene exception once opened?",
+      "source": "returns-6",
+      "ranked": [
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": 3.782400131225586
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.344907760620117
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -11.416071891784668
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.418292999267578
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.419232368469238
+        }
+      ]
+    },
+    {
+      "question": "Dispatch se pehle tracking number milta hai?",
+      "source": "shipping-5",
+      "ranked": [
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -5.207472801208496
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -11.064136505126953
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -11.383611679077148
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -11.384332656860352
+        },
+        {
+          "id": "returns-3",
+          "topic": "returns",
+          "label": "damaged item",
+          "text": "Report transit damage with photos within 48 hours of delivery.",
+          "score": -11.389123916625977
+        }
+      ]
+    },
+    {
+      "question": "Is a tax-inclusive basket worth eleven thousand permitted?",
+      "source": "ap2-1",
+      "ranked": [
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.05122184753418
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.219452857971191
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -11.33694839477539
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.395853042602539
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.39797306060791
+        }
+      ]
+    },
+    {
+      "question": "What do you charge for rush delivery?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -2.8774824142456055
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -9.224099159240723
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.282586097717285
+        },
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -10.521768569946289
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.629590034484863
+        }
+      ]
+    },
+    {
+      "question": "Is there an extended warranty plan I can buy?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -8.888894081115723
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -9.401422500610352
+        },
+        {
+          "id": "warranty-4",
+          "topic": "warranty",
+          "label": "warranty coverage",
+          "text": "The electronics warranty covers manufacturing defects only.",
+          "score": -9.68277645111084
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -10.842212677001953
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -10.888059616088867
+        }
+      ]
+    },
+    {
+      "question": "Can you split the bill between two cards?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -10.121835708618164
+        },
+        {
+          "id": "gst-4",
+          "topic": "gst",
+          "label": "invoice download",
+          "text": "Download the tax invoice from order history after dispatch.",
+          "score": -10.225297927856445
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -10.730399131774902
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -10.77987289428711
+        },
+        {
+          "id": "warranty-1",
+          "topic": "warranty",
+          "label": "warranty duration",
+          "text": "Electronics carry a 12-month warranty from the invoice date.",
+          "score": -10.878052711486816
+        }
+      ]
+    },
+    {
+      "question": "Do you have cash on delivery?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -6.484847068786621
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -9.705867767333984
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -9.742064476013184
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -10.531340599060059
+        },
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -10.546699523925781
+        }
+      ]
+    },
+    {
+      "question": "EMI ki minimum limit kya hai?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.33888053894043
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.377301216125488
+        },
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU.",
+          "score": -11.387564659118652
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -11.424363136291504
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.425114631652832
+        }
+      ]
+    },
+    {
+      "question": "Is the blue mouse in stock?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "shipping-3",
+          "topic": "shipping",
+          "label": "remote shipping",
+          "text": "Remote areas may require 5 to 9 business days.",
+          "score": -11.369938850402832
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -11.378329277038574
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.379300117492676
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -11.391093254089355
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -11.413171768188477
+        }
+      ]
+    },
+    {
+      "question": "Do you issue replacement gift cards?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -10.89615249633789
+        },
+        {
+          "id": "warranty-2",
+          "topic": "warranty",
+          "label": "warranty exclusions",
+          "text": "Liquid damage, misuse and unauthorised repairs void the warranty.",
+          "score": -11.236888885498047
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -11.240894317626953
+        },
+        {
+          "id": "shipping-6",
+          "topic": "shipping",
+          "label": "shipping PIN",
+          "text": "A six-digit serviceable PIN is required before checkout.",
+          "score": -11.253050804138184
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.289276123046875
+        }
+      ]
+    },
+    {
+      "question": "What is the GST rate on keyboards?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -4.795939922332764
+        },
+        {
+          "id": "gst-3",
+          "topic": "gst",
+          "label": "tax included",
+          "text": "All catalog prices include applicable GST.",
+          "score": -6.121021270751953
+        },
+        {
+          "id": "gst-5",
+          "topic": "gst",
+          "label": "GST billing address",
+          "text": "The billing address must match the GST registration.",
+          "score": -7.278972625732422
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -8.334338188171387
+        },
+        {
+          "id": "gst-1",
+          "topic": "gst",
+          "label": "GST invoice",
+          "text": "Enter a valid GSTIN and business name before checkout for a GST invoice.",
+          "score": -8.767980575561523
+        }
+      ]
+    },
+    {
+      "question": "Which courier handles Delhi shipments?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "shipping-1",
+          "topic": "shipping",
+          "label": "shipping zones",
+          "text": "Shipping is limited to serviceable Indian PIN codes.",
+          "score": -6.204848289489746
+        },
+        {
+          "id": "shipping-2",
+          "topic": "shipping",
+          "label": "metro shipping",
+          "text": "Metro deliveries typically take 2 to 4 business days.",
+          "score": -6.494607925415039
+        },
+        {
+          "id": "warranty-5",
+          "topic": "warranty",
+          "label": "warranty freight",
+          "text": "The store covers shipping for an accepted warranty claim.",
+          "score": -8.296079635620117
+        },
+        {
+          "id": "shipping-5",
+          "topic": "shipping",
+          "label": "shipping tracking",
+          "text": "A tracking number is issued after dispatch.",
+          "score": -8.94405746459961
+        },
+        {
+          "id": "shipping-4",
+          "topic": "shipping",
+          "label": "shipping fee",
+          "text": "Standard delivery is free for all serviceable orders.",
+          "score": -9.023527145385742
+        }
+      ]
+    },
+    {
+      "question": "Can I reserve a keyboard for pickup on Saturday?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "returns-4",
+          "topic": "returns",
+          "label": "return pickup",
+          "text": "The store arranges free pickup for approved returns.",
+          "score": -9.105188369750977
+        },
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -11.354635238647461
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour.",
+          "score": -11.373140335083008
+        },
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST.",
+          "score": -11.376953125
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.389934539794922
+        }
+      ]
+    },
+    {
+      "question": "Mera password reset kaise karu?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.349824905395508
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.35647964477539
+        },
+        {
+          "id": "returns-6",
+          "topic": "returns",
+          "label": "opened earbuds",
+          "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons.",
+          "score": -11.358722686767578
+        },
+        {
+          "id": "gst-2",
+          "topic": "gst",
+          "label": "GST changes",
+          "text": "GST details cannot be changed after invoice generation.",
+          "score": -11.360091209411621
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.364279747009277
+        }
+      ]
+    },
+    {
+      "question": "How do I delete my shopping account?",
+      "source": null,
+      "ranked": [
+        {
+          "id": "returns-1",
+          "topic": "returns",
+          "label": "return window",
+          "text": "Return unused items within 7 calendar days of delivery.",
+          "score": -11.057936668395996
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate.",
+          "score": -11.081640243530273
+        },
+        {
+          "id": "warranty-3",
+          "topic": "warranty",
+          "label": "warranty claim",
+          "text": "Submit the invoice and serial number to request warranty service.",
+          "score": -11.220685005187988
+        },
+        {
+          "id": "returns-2",
+          "topic": "returns",
+          "label": "return packaging",
+          "text": "Returns require original packaging, accessories and invoice.",
+          "score": -11.229497909545898
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout.",
+          "score": -11.247419357299805
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,7 @@ jobs:
             model/requirements.txt
             agent/requirements.txt
       - run: python replay.py
+      - run: python docs/build.py && git diff --exit-code -- agent/ui/experiments.html docs/figures
       - run: python -m pip install -r model/requirements.txt -r agent/requirements.txt
       - run: python -m scripts.validate_dataset
         working-directory: model

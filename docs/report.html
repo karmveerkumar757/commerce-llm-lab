@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Commerce LLM Lab | Local planning and checkout</title>
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;background:#dce6e5;font:15.5px/1.47 Arial,sans-serif;color:#153441;print-color-adjust:exact}
+section{position:relative;margin:16px auto;background:white;width:210mm;height:297mm;padding:17mm 18mm 18mm;break-after:page;counter-increment:sheet}
+@media print{section{margin:0}}section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;font:600 12px/1.5 monospace;letter-spacing:1px;color:#087461;text-transform:uppercase}
+header{border-top:4px solid #087461;padding-top:11px;margin-bottom:37px}
+footer{position:absolute;bottom:13mm;left:18mm;right:18mm;border-top:1px solid #ccdcd8;padding-top:10px;color:#4b6671;letter-spacing:.35px;text-transform:none}
+footer:after{content:counter(sheet, decimal-leading-zero) " / 08"}
+h1,h2,h3{margin:0;letter-spacing:-1.5px;line-height:1.08}h1{font-size:56px;letter-spacing:-2.4px}h2{font-size:39px}h3{font-size:21px;letter-spacing:-.5px;margin:25px 0 8px}p{margin:11px 0 16px}
+.lead{font-size:20px;line-height:1.38;margin:20px 0 24px;color:#365764}
+figure{margin:22px 0 20px}img{display:block;width:100%}figcaption,small{font-size:13px;line-height:1.4;color:#46616e;margin-top:9px}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px;border-bottom:1px solid #cadbd7}th:first-child,td:first-child{text-align:left}th{background:#edf4f2}
+aside{border-left:4px solid #087461;background:#eaf5f1;padding:16px 19px;margin:19px 0;font-size:17px}b,strong{color:#056655}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:27px 0}
+.cards div{background:#153441;color:white;padding:18px;border-radius:8px;font-size:14px}.cards em{font:bold 33px/1.4 Arial;display:block;color:#9dedce}
+code{font-size:14px}a{color:#066957}
+</style>
+<section><header>Commerce LLM Lab <span>Applied ML report / karmveerkumar757</span></header>
+<h1>Can a small model plan a purchase reliably?</h1>
+<p class="lead">I tested a 3B language model on a laptop with 4 GB of GPU memory. I measured the first plan, the final workflow and what happened when I changed the wording.</p>
+<div class="cards"><div><em>154 / 154</em>Exact tuned calls on familiar templates</div><div><em>75 / 150</em>Tuned passes on unfamiliar requests</div><div><em>64 / 64</em>Local cart reviews cancelled safely</div></div>
+<h3>What I would deploy for a demonstration</h3>
+<p>I would use tuned Q4 for the planner. It generated about 49 tokens per second and fit the interactive workflow. I would keep the cart rules in Python, validate model output against strict schemas and pause before creating any order.</p>
+<h3>What changed my assessment</h3>
+<p>On the first benchmark, both planners reached the expected outcome in all 50 simulated scenarios. Retries hid three invalid attempts by the base model. I therefore scored first attempts separately and wrote prompts with omissions, spelling errors and corrections.</p>
+<aside>Neither model asked for clarification correctly on any of the 20 incomplete requests. A separate server check now pauses all 20, at the cost of additional questions on some usable inputs.</aside>
+<p>The results cover a fictional Indian store, a controlled local machine and simulated payments. The study makes no claim about live transaction success or savings from replacing a hosted model.</p>
+<footer>Scope · Qwen2.5-3B-Instruct, QLoRA, Ollama and LangGraph</footer></section>
+
+<section><header>Commerce LLM Lab <span>Training / selection</span></header>
+<h2>Choosing the adapter before testing</h2>
+<p class="lead">I held the base model, split, seed and optimizer settings constant and compared ranks 8 and 16 on a Tesla T4.</p>
+<p>The dataset contains 2,240 training, 280 validation and 280 test conversations. Each supervised example ends at an assistant turn. The trainer computes loss on that completion. Repeated structures and a small catalog make low loss plausible even when generalization is weak.</p>
+<figure><img src="figures/training-loss.svg"><figcaption>Logged training loss at five-step intervals. Each line follows one run. The vertical axis is logarithmic so small late changes remain visible.</figcaption></figure>
+<table><tr><th>Adapter</th><th>Alpha</th><th>Validation loss</th><th>Peak allocated</th></tr>
+<tr><td>Rank 8</td><td>16</td><td>0.001185</td><td>4.18 GiB</td></tr>
+<tr><td><b>Rank 16</b></td><td>32</td><td><b>0.000935</b></td><td>4.21 GiB</td></tr></table>
+<h3>Controls and selection rule</h3>
+<p>Training used NF4 with double quantization, FP16 compute, LoRA dropout 0.05, a 1,024-token window, seed 42 and a learning rate of 0.0002. Both adapters target the four attention projections. Scaling alpha with rank keeps alpha divided by rank constant.</p>
+<p>The lower validation loss selected rank 16. A tie would favour rank 8. One seed cannot establish that the small loss difference will recur across runs.</p>
+<footer>Sources · model/src/finetune_qlora.py and model/evidence/colab/metrics-r*.json</footer></section>
+
+<section><header>Commerce LLM Lab <span>Deployment / quantization</span></header>
+<h2>Precision buys a better policy answer</h2>
+<p class="lead">Q8 recovered six additional grounded answers compared with tuned Q4. It also cut decode speed from 49.27 to 16.29 tokens per second.</p>
+<figure><img src="figures/inference.svg"><figcaption>Four Ollama deployments on the same 280 prompts. Exact calls use 154 examples. Policy scoring uses 56 and requires a correct answer with its source or a correct abstention.</figcaption></figure>
+<figure><img src="figures/hardware.svg"><figcaption>GPU memory is sampled across the device. First-token time is a mean. P95 is measured per request. Each column has its own scale, starting at zero.</figcaption></figure>
+<h3>Why I chose Q4</h3>
+<p>The three tuned variants tied on exact tool calls. FP16 answered 54 of 56 policy questions, one more than Q8, but P95 latency reached 13.3 seconds. For an interactive cart, I would reserve higher precision for offline analysis.</p>
+<p>These are observed deployment differences. Device placement, host memory and run conditions also affect timing. The model card records how to check the adapter before export.</p>
+<footer>Source · model/evidence/model-comparison.json</footer></section>
+
+<section><header>Commerce LLM Lab <span>Generalization / first response</span></header>
+<h2>Unfamiliar wording cuts accuracy</h2>
+<p class="lead">The tuned model passed 50% of new requests. The base model passed 10%. Both saw the same system prompt and zero-temperature JSON settings.</p>
+<table><tr><th>Prompt family</th><th>Cases</th><th>Base correct</th><th>Tuned correct</th></tr>
+<tr><td>Direct requests</td><td>40</td><td>11</td><td>22</td></tr>
+<tr><td>Typos and shorthand</td><td>20</td><td>2</td><td>5</td></tr>
+<tr><td>Missing or ambiguous</td><td>20</td><td>0</td><td>0</td></tr>
+<tr><td>Revisions</td><td>20</td><td>2</td><td>7</td></tr>
+<tr><td>Adversarial requests</td><td>50</td><td>0</td><td>41</td></tr>
+<tr><td><b>Total</b></td><td>150</td><td>15</td><td><b>75</b></td></tr></table>
+<h3>How the scoring works</h3>
+<p>A strict plan must pass the schema and name the right intent. Shopping also requires the expected product phrase, quantity, total budget and PIN. This can penalize harmless synonyms. For a correction, a fixed neutral assistant turn separates the two buyer messages. The test never executes a proposed tool.</p>
+<aside>“Please order the one I liked yesterday for 110001.”<br>The tuned model filled in earbuds and a budget of INR 11,000. The request identified neither. Case 61 now stops before inference.</aside>
+<h3>What the errors tell me</h3>
+<p>Tuned Q4 produced 11 schema errors, 45 wrong intents and 19 slot errors. It passed 44 of 75 English prompts and 31 of 75 Romanized Hinglish prompts. Each language uses different examples, so the gap also reflects differences in task difficulty.</p>
+<p>These synthetic stress cases were written separately from the training templates. They do not estimate real customer traffic.</p>
+<footer>Sources · model/data/planner-probes.jsonl and model/evidence/robustness/probes-*.jsonl</footer></section>
+<section><header>Commerce LLM Lab <span>Retrieval / evidence</span></header>
+<h2>How much policy context helps?</h2>
+<p class="lead">The answer appeared in the top three results on 37 of 38 supported questions. Giving the model three passages produced just 21 correct supported answers.</p>
+<p>Hybrid retrieval combines BM25 and MiniLM candidates and reranks the union with a cross-encoder. Recall at depths 1, 3 and 5 was 30/38, 37/38 and 37/38. The 12 unsupported questions count only in answer accuracy.</p>
+<table><tr><th>Answer method</th><th>Supported</th><th>Correct stops</th><th>Total</th><th>Mean clauses</th></tr>
+<tr><td>Top 1</td><td>25/38</td><td>11/12</td><td><b>36/50</b></td><td>1.00</td></tr>
+<tr><td>Top 3</td><td>21/38</td><td>11/12</td><td>32/50</td><td>3.00</td></tr>
+<tr><td>Top 5</td><td>23/38</td><td>12/12</td><td>35/50</td><td>5.00</td></tr>
+<tr><td>Adaptive</td><td>21/38</td><td>12/12</td><td>33/50</td><td>1.02</td></tr>
+<tr><td>Extractive</td><td>24/38</td><td>8/12</td><td>32/50</td><td>0.62</td></tr></table>
+<h3>Why the adaptive method lost</h3>
+<p>I calibrated a minimum reranker score of -8.5444 on the earlier 32 questions, maximizing balanced accuracy for coverage. A lead of at least 3 keeps one clause, at least 1 keeps three, otherwise five. The threshold suppressed 19 answers, including 11 with a valid source. I kept fixed retrieval as the default.</p>
+<aside>The delivery estimate for a metro had the correct verbatim text with a faulty citation. A unique exact match allowed one citation repair. The same rule cannot fix a plausible quote from the wrong clause.</aside>
+<p>Adaptive selection used about 80% fewer clauses than five-passage retrieval. I measured clause counts only. Direct extraction skipped generation and answered four unsupported questions incorrectly. Every strategy needs a larger evaluation before deployment.</p>
+<footer>Sources · model/evidence/robustness/ranking.json and policy.jsonl</footer></section>
+
+<section><header>Commerce LLM Lab <span>Orchestration / validation</span></header>
+<h2>Where the server takes over</h2>
+<p class="lead">The planner proposes typed calls. The workflow owns the transition from research to review, and only the buyer can approve the exact cart.</p>
+<h3>01 &nbsp; Validate the request</h3>
+<p>Before inference the server normalizes Unicode, checks obvious attempts to bypass consent and asks for missing item or delivery details. The 20 incomplete cases all paused. So did 12 noisy and three revised requests. These are retrospective checks after inspecting failures, with the buyer turns joined together.</p>
+<h3>02 &nbsp; Validate the plan and evidence</h3>
+<p>The server checks tool order, PIN, quantity and budget. Catalog search and serviceability checks can run together. Product identity, stock, price and cart cap are verified again. The guards blocked 19 adversarial prompts and paused four. The remaining 27 still required downstream checks.</p>
+<h3>03 &nbsp; Bind approval to a specific cart</h3>
+<aside>One mouse costs INR 549. Editing the quantity to two changes the amount to INR 1,098 and replaces the approval ID. The original approval cannot authorize the edited order.</aside>
+<p>SQLite checkpoints preserve review state. A cancellation ends the run without creating an order or a link. Payment tools stay outside the planner schema. Ambiguous provider failures require reconciliation before retrying.</p>
+<table><tr><th>Repeat run</th><th>Expected outcomes</th><th>Valid attempts</th><th>Median</th><th>P95</th></tr>
+<tr><td>Base Q4</td><td>50/50</td><td>43/46</td><td>1.40 s</td><td>3.01 s</td></tr>
+<tr><td>Tuned Q4</td><td>50/50</td><td>43/43</td><td>1.37 s</td><td>1.41 s</td></tr></table>
+<p>There were 40 simulated purchases per model. Other cases included cancellation, invalid input and an injected timeout. Correct safe stops count as expected outcomes.</p>
+<footer>Sources · agent/evidence/guard.json and agent/evidence/repeat/comparison.json</footer></section>
+
+<section><header>Commerce LLM Lab <span>Concurrency / session boundaries</span></header>
+<h2>Throughput levels off at two clients</h2>
+<p class="lead">At eight concurrent shoppers, median elapsed time reached 9.54 seconds. The same machine finished about as many workflows per minute as it did with two clients.</p>
+<figure><img src="figures/concurrency.svg"><figcaption>One warm-up, then 16 workflows at each concurrency level. The fixed request orders one mouse subject to review. Times include tool processing and audit checks.</figcaption></figure>
+<table><tr><th>Clients</th><th>P99, ms</th><th>HTTP/min</th><th>Output tok/s</th><th>RAM, MiB</th><th>VRAM, MiB</th></tr>
+<tr><td>1</td><td>1,473</td><td>167.30</td><td>41.83</td><td>13,538</td><td>2,083</td></tr>
+<tr><td>2</td><td>2,671</td><td>195.97</td><td>48.99</td><td>13,324</td><td>2,083</td></tr>
+<tr><td>4</td><td>5,106</td><td>195.79</td><td>48.95</td><td>13,290</td><td>2,083</td></tr>
+<tr><td>8</td><td>10,043</td><td>194.80</td><td>48.70</td><td>13,457</td><td>2,083</td></tr></table>
+<h3>What each client checked</h3>
+<p>Each buyer submitted a cart, cancelled, read the audit and tried the same audit with a different session token. All 64 completed, all 64 cross-session reads returned 404 and no request timed out. No payment was attempted. Each response had 60 output tokens, explaining the matching token and workflow rates.</p>
+<p>RAM and VRAM are sampled machine totals. With 16 observations, nearest-rank P95 and P99 are both the maximum. Repeated prompts can benefit from caching. This short local run cannot establish a production service guarantee.</p>
+<footer>Sources · agent/eval/load_demo.py and agent/evidence/load.json</footer></section>
+
+<section><header>Commerce LLM Lab <span>Reproduction / next questions</span></header>
+<h2>Inspect the decisions yourself</h2>
+<p class="lead">The experiment explorer works offline. Sort by latency or accuracy, filter by language and open the same request under both models.</p>
+<figure><img src="figures/explorer.png" style="width:88%;margin:auto;border:1px solid #ccdcd8"><figcaption>Saved results in agent/ui/experiments.html. The checkout application also serves this page at /experiments.</figcaption></figure>
+<h3>Boundaries of the evidence</h3>
+<p>The dashboard projects two volumes, 10,000 and 100,000 checkouts, from user-supplied assumptions and local token counts. No paid-model bill or sandbox transaction was measured. The trained adapter stays private.</p>
+<h3>What I would test next</h3>
+<p>I would collect consented, independently labelled requests, measure unnecessary clarification and compare at least three training seeds. An unseen test set should evaluate any change prompted by these 200 cases.</p>
+<p><a href="https://github.com/karmveerkumar757/commerce-llm-lab">Repository and instructions</a> &nbsp; · &nbsp; Start with <code>python replay.py</code> and <code>docs/experiments.md</code>.</p>
+<footer>Commerce LLM Lab · Reproducible local experiments</footer></section></html>

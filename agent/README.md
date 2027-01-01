@@ -1,5 +1,9 @@
 # Shopping workflow
 
+[Workflow and load study](../docs/experiments.md) | [Offline model comparison](ui/experiments.html) | [Repeat benchmark](evidence/repeat/comparison.json)
+
+![Local checkout in simulation mode](../docs/figures/checkout.png)
+
 [Project overview](../README.md) · [Run locally](../docs/setup.md) · [State graph](agent/graph.py) · [Saved checkout traces](evidence/local/native.json)
 
 The buyer requests one product, reviews the exact cart, then approves, edits or cancels. The model can propose a shopping plan. Only the checkout node has access to the payment operations.

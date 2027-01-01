@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Does your checkout ceiling count the tax too?",
+    "source": "ap2-1"
+  },
+  {
+    "question": "Same SKU ki maximum kitni copies le sakta hu?",
+    "source": "ap2-2"
+  },
+  {
+    "question": "If I'm offline, can the agent sign off on the final basket?",
+    "source": "ap2-3"
+  },
+  {
+    "question": "I changed colour after approving. Is the old consent still valid?",
+    "source": "ap2-4"
+  },
+  {
+    "question": "Would a fourth checkout in fifty minutes be allowed on this session?",
+    "source": "ap2-5"
+  },
+  {
+    "question": "Link mil gaya toh payment confirm samjhu kya?",
+    "source": "ap2-6"
+  },
+  {
+    "question": "What company details do I give for a business tax bill?",
+    "source": "gst-1"
+  },
+  {
+    "question": "The invoice is already out. Can accounts fix my GSTIN?",
+    "source": "gst-2"
+  },
+  {
+    "question": "MRP ke upar alag se GST dena hai kya?",
+    "source": "gst-3"
+  },
+  {
+    "question": "At what stage can I get my invoice from past orders?",
+    "source": "gst-4"
+  },
+  {
+    "question": "Our corporate address differs from our registered address. Which goes on the bill?",
+    "source": "gst-5"
+  },
+  {
+    "question": "Do weekends count towards the unused item return window?",
+    "source": "returns-1"
+  },
+  {
+    "question": "Is the receipt enough for a return if the accessories are gone?",
+    "source": "returns-2"
+  },
+  {
+    "question": "Parcel tuta hua hai. Photo ke saath complaint kab tak bheju?",
+    "source": "returns-3"
+  },
+  {
+    "question": "Who pays the courier to collect an approved return?",
+    "source": "returns-4"
+  },
+  {
+    "question": "After inspection how long until my original card gets credited?",
+    "source": "returns-5"
+  },
+  {
+    "question": "Can I send back unsealed earbuds because I dislike the colour?",
+    "source": "returns-6"
+  },
+  {
+    "question": "Do you ship outside India if I cover the costs?",
+    "source": "shipping-1"
+  },
+  {
+    "question": "How long should a buyer in a metro expect to wait for shipping?",
+    "source": "shipping-2"
+  },
+  {
+    "question": "Gaon remote area mein hai. Delivery estimate kya hoga?",
+    "source": "shipping-3"
+  },
+  {
+    "question": "Can I get free standard shipping on a small order?",
+    "source": "shipping-4"
+  },
+  {
+    "question": "When do you generate the tracking ID for my parcel?",
+    "source": "shipping-5"
+  },
+  {
+    "question": "Can I finish checkout without the six digit postal code?",
+    "source": "shipping-6"
+  },
+  {
+    "question": "Is the electronics cover counted from billing or first use?",
+    "source": "warranty-1"
+  },
+  {
+    "question": "Local mechanic se repair karaya toh warranty rahegi?",
+    "source": "warranty-2"
+  },
+  {
+    "question": "What proof and device number does a warranty request need?",
+    "source": "warranty-3"
+  },
+  {
+    "question": "Is a factory fault covered under electronics warranty?",
+    "source": "warranty-4"
+  },
+  {
+    "question": "Will you reimburse shipping if my warranty claim is accepted?",
+    "source": "warranty-5"
+  },
+  {
+    "question": "How many hours to submit pictures of transit damage?",
+    "source": "returns-3"
+  },
+  {
+    "question": "Paisa inspection ke baad wallet mein aata hai ya jis card se pay kiya?",
+    "source": "returns-5"
+  },
+  {
+    "question": "Standard delivery ka extra charge kitna hai?",
+    "source": "shipping-4"
+  },
+  {
+    "question": "My speaker fell in a pool. Does that void cover?",
+    "source": "warranty-2"
+  },
+  {
+    "question": "Basket update ke baad purana approval chalega?",
+    "source": "ap2-4"
+  },
+  {
+    "question": "How many checkout attempts can I make per rolling hour?",
+    "source": "ap2-5"
+  },
+  {
+    "question": "Bill generate ho gaya. Ab GST info edit kar sakte hain?",
+    "source": "gst-2"
+  },
+  {
+    "question": "Are in-ear buds subject to a hygiene exception once opened?",
+    "source": "returns-6"
+  },
+  {
+    "question": "Dispatch se pehle tracking number milta hai?",
+    "source": "shipping-5"
+  },
+  {
+    "question": "Is a tax-inclusive basket worth eleven thousand permitted?",
+    "source": "ap2-1"
+  },
+  {
+    "question": "What do you charge for rush delivery?",
+    "source": null
+  },
+  {
+    "question": "Is there an extended warranty plan I can buy?",
+    "source": null
+  },
+  {
+    "question": "Can you split the bill between two cards?",
+    "source": null
+  },
+  {
+    "question": "Do you have cash on delivery?",
+    "source": null
+  },
+  {
+    "question": "EMI ki minimum limit kya hai?",
+    "source": null
+  },
+  {
+    "question": "Is the blue mouse in stock?",
+    "source": null
+  },
+  {
+    "question": "Do you issue replacement gift cards?",
+    "source": null
+  },
+  {
+    "question": "What is the GST rate on keyboards?",
+    "source": null
+  },
+  {
+    "question": "Which courier handles Delhi shipments?",
+    "source": null
+  },
+  {
+    "question": "Can I reserve a keyboard for pickup on Saturday?",
+    "source": null
+  },
+  {
+    "question": "Mera password reset kaise karu?",
+    "source": null
+  },
+  {
+    "question": "How do I delete my shopping account?",
+    "source": null
+  }
+]

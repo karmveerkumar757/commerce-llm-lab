@@ -1,4 +1,5 @@
 import json
+import os
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -10,7 +11,7 @@ from qdrant_client import QdrantClient, models
 from rank_bm25 import BM25Okapi
 
 ROOT = Path(__file__).resolve().parents[1]
-CACHE = str(ROOT / "runtime" / "embeddings")
+CACHE = os.getenv("EMBEDDING_CACHE", str(ROOT / "runtime" / "embeddings"))
 LOCK = Lock()
 
 
@@ -53,7 +54,7 @@ class Engine:
             ],
         )
 
-    def search(self, question, topic="all", mode="hybrid"):
+    def search(self, question, topic="all", mode="hybrid", scored=False):
         q = rewrite(question)
         where = (
             None
@@ -73,7 +74,12 @@ class Engine:
             sparse.sort(key=lambda i: scores[i], reverse=True)
             ids = list(dict.fromkeys(ids + sparse[:12]))
             logits = list(self.rank.rerank(q, [self.passages[i] for i in ids]))
-            ids = [i for _, i in sorted(zip(logits, ids), reverse=True)]
+            ranked = sorted(zip(logits, ids), reverse=True)
+            if scored:
+                return [{**self.docs[i], "score": float(score)} for score, i in ranked[:5]]
+            ids = [i for _, i in ranked]
+        elif scored:
+            raise ValueError("Scores require hybrid retrieval")
         return [self.docs[i] for i in ids[:5]]
 
 

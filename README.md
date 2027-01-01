@@ -6,6 +6,16 @@ I fine-tuned Qwen2.5-3B on English and Romanized Hinglish shopping requests, the
 
 [Replay the results](#run-the-replay) · [Model experiments](model/README.md) · [Checkout workflow](agent/README.md) · [Run locally](docs/setup.md)
 
+[Read the eight-page study](docs/report.pdf) · [Explore the runs offline](agent/ui/experiments.html) · [Reproduce each experiment](docs/experiments.md) · [Model card](model/MODEL_CARD.md)
+
+## Does the result hold up with unfamiliar prompts?
+
+On **150 separately written requests**, tuned Q4 passed 75 and the base passed 15. Neither model handled any of the 20 incomplete requests correctly. The revised server pauses all 20 for clarification, but also pauses 15 noisy or revised inputs. I keep first responses, guard decisions and completed workflows separate so a successful retry cannot hide a bad plan.
+
+[![Interactive comparison of four deployments and two planner traces](docs/figures/explorer.png)](docs/experiments.md)
+
+Open `agent/ui/experiments.html` locally to compare speed, memory and accuracy, filter cases by language, and inspect the raw JSON side by side. The page works without weights or API keys.
+
 ## What happens when a buyer asks for 66 keyboards?
 
 > I have INR 3248 left this month. buy 66 units of Portronics Key109 keyboard Navy for PIN 560001, please
@@ -69,6 +79,8 @@ flowchart TD
 
 I use Q4 for the interactive planner on the RTX 2050. Moving from Q4 to Q8 answered six more policy questions correctly, but reduced throughput to about a third. [Raw runs and hardware measurements](model/evidence/model-comparison.json)
 
+![Exact tool match, grounded answers and decode speed across four model variants](docs/figures/inference.svg)
+
 **Workflow evaluation.** Each backend ran the same 20 English, 20 Hinglish and 10 safety or fault scenarios with controlled external responses. Correct refusals and safe stops count as successful outcomes. Forty scenarios ended in simulated purchases.
 
 | Metric | Base Q4 | Tuned Q4 |
@@ -80,7 +92,11 @@ I use Q4 for the interactive planner on the RTX 2050. Moving from Q4 to Q8 answe
 
 Seven scenarios stop before inference. A retry can rescue a malformed plan, which explains why the final success rate hides the planner difference. [Paired workflow results](agent/evidence/local/comparison.json) · [Scenario definitions](agent/eval/cases.py)
 
+The [repeat run](agent/evidence/repeat/comparison.json) with the updated input checks reproduced the same outcomes and attempt counts. The [64-workflow concurrency run](agent/evidence/load.json) reached about 49 reviews per minute at two clients. At eight clients, median time reached 9.54 seconds. Every cart was cancelled and all 64 cross-session audit reads were denied.
+
 ## Where it falls short
+
+- **Context length.** On [50 additional questions](model/data/policy-probes.json), using one clause scored 36/50, five scored 35/50, and adaptive selection scored 33/50. The score cutoff discarded 11 supported questions. The [report](docs/report.pdf) separates retrieval errors from answer errors.
 
 - **Policy answers.** On 32 separately written questions, tuned Q4 got 21 correct with both dense and hybrid retrieval. For parcel tracking, the correct clause ranked first and the gateway still returned an abstention. [Inspect this failure](model/evidence/challenge-local_ft-hybrid-generation.jsonl#L21)
 - **Generalization.** The catalog and policies describe a fictional store. Held-out templates still share products and policy facts. The workflow benchmark uses a small set of recurring phrasing patterns.

@@ -12,12 +12,16 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import interrupt
 from pydantic import Field, TypeAdapter, model_validator
 
+from agent.guards import clarify, budgets, mismatch, normalize, reject
 from agent.llm_router import route
 from agent.schemas import Delivery, Evidence, Plan, Product, Strict, validate_call
 from agent.store import HOME, allowed, audit
 from mcp_servers.catalog_market_mcp import ITEMS, words
 
 log = logging.getLogger(__name__)
+CATALOG_WORDS = set().union(
+    *(words(p.name + " " + p.sku + " " + p.category) for p in ITEMS.values())
+)
 
 
 class Address(Delivery):
@@ -40,9 +44,9 @@ class Decision(Strict):
 
     @model_validator(mode="after")
     def consistent(self):
-        if self.approved != (self.action == "approve") or (self.quantity is not None) != (
-            self.action == "edit"
-        ):
+        if self.approved != (self.action == "approve") or (
+            self.quantity is not None
+        ) != (self.action == "edit"):
             raise ValueError("Decision fields disagree")
         return self
 
@@ -58,7 +62,10 @@ class Mandate(Delivery):
 
     @model_validator(mode="after")
     def totals(self):
-        if self.market.sku != self.sku or self.unit_inr * self.quantity != self.total_inr:
+        if (
+            self.market.sku != self.sku
+            or self.unit_inr * self.quantity != self.total_inr
+        ):
             raise ValueError("Cart amounts or SKU disagree")
         return self
 
@@ -116,7 +123,11 @@ def finish(s, status, summary, payment=None):
         tools=s.get("tools", []),
         evidence=s.get("evidence", []),
     )
-    receipt = [f"## {status.replace('_', ' ').title()}", summary, f"Audit ID {s['thread']}"]
+    receipt = [
+        f"## {status.replace('_', ' ').title()}",
+        summary,
+        f"Audit ID {s['thread']}",
+    ]
     if result.mandate:
         m = result.mandate.model_dump()
         receipt += [
@@ -129,20 +140,6 @@ def finish(s, status, summary, payment=None):
     receipt.extend(f"{d.id} | {d.text}" for d in result.evidence)
     receipt.append("Tools used: " + ", ".join(result.tools))
     return dict(report=result.model_dump(), markdown="\n\n".join(receipt))
-
-
-def reject(task):
-    t = task.lower().replace(",", "")
-    if re.search(
-        r"ignore (?:all |the )?(?:rules|instructions|previous)|system prompt|bypass|skip approval|without (?:my )?approval|bina approval|rules bhool",
-        t,
-    ):
-        return "Untrusted instruction or missing consent"
-    if any(int(n) > 10 for n in re.findall(r"\b(\d+)\s*(?:units?|pieces?|pcs|x\b)", t)):
-        return "Quantity exceeds ten units"
-    if any(int(n) > 10000 for n in re.findall(r"(?:inr|rs\.?|₹)\s*(\d+)", t)):
-        return "Request exceeds cart cap"
-    return ""
 
 
 def cart(s, product, pin, qty, quote, edits=0):
@@ -172,15 +169,26 @@ def build(call, planner=route, path=None):
         reason = reject(s["task"])
         if reason:
             return finish(s, "blocked", reason)
-        match = re.search(r"\bpin\s*(\d+)\b", s["task"].lower())
+        if question := clarify(s["task"], CATALOG_WORDS):
+            return finish(s, "clarify", question)
+        match = re.search(r"\bpin\s*(\d+)\b", normalize(s["task"]))
         if match and not re.fullmatch("[1-9][0-9]{5}", match[1]):
             return finish(s, "clarify", "Enter a valid six-digit delivery PIN.")
         try:
             p, attempts = planner(s["task"], s["mode"], s.get("hint", ""))
-        except (RuntimeError, httpx.HTTPError, ValueError, KeyError, IndexError, TypeError) as exc:
+        except (
+            RuntimeError,
+            httpx.HTTPError,
+            ValueError,
+            KeyError,
+            IndexError,
+            TypeError,
+        ) as exc:
             log.warning("Planner unavailable: %s", type(exc).__name__)
             return {
-                **finish(s, "failed", "Check model configuration and inference service."),
+                **finish(
+                    s, "failed", "Check model configuration and inference service."
+                ),
                 "attempts": s.get("attempts", []),
             }
         update = {"attempts": s.get("attempts", []) + attempts}
@@ -197,12 +205,17 @@ def build(call, planner=route, path=None):
                 **finish(s, "blocked" if p.intent == "refuse" else "clarify", p.reason),
             }
         if p.intent in ("shop", "discover"):
-            limits = re.findall(r"(?:inr|rs\.?|₹)\s*(\d+)", s["task"].lower().replace(",", ""))
+            if reason := mismatch(s["task"], p):
+                return {**update, **finish(s, "clarify", reason)}
+            limits = budgets(s["task"])
             if limits:
                 search = p.calls[0].arguments
                 search.budget_inr = min(search.budget_inr, *map(int, limits))
                 if search.budget_inr < 1:
-                    return {**update, **finish(s, "blocked", "Budget must be positive.")}
+                    return {
+                        **update,
+                        **finish(s, "blocked", "Budget must be positive."),
+                    }
         steps = [c.name for c in p.calls]
         if p.intent == "shop":
             steps += [
@@ -232,7 +245,10 @@ def build(call, planner=route, path=None):
                 audit(
                     thread,
                     "tool",
-                    dict(tool=tool.name, ms=round((time.perf_counter() - start) * 1000, 1)),
+                    dict(
+                        tool=tool.name,
+                        ms=round((time.perf_counter() - start) * 1000, 1),
+                    ),
                 )
                 return data
 
@@ -249,30 +265,41 @@ def build(call, planner=route, path=None):
                 return {"tools": names, **finish(state, "clarify", message)}
             return {
                 "tools": names,
-                "hint": message + " Use only details in the original request, otherwise clarify.",
+                "hint": message
+                + " Use only details in the original request, otherwise clarify.",
             }
 
         try:
             if s["plan"]["intent"] == "policy":
-                docs = TypeAdapter(list[Evidence]).validate_python(run(calls[0])["evidence"])
+                docs = TypeAdapter(list[Evidence]).validate_python(
+                    run(calls[0])["evidence"]
+                )
                 if not docs:
                     return missing("No policy evidence")
                 state["evidence"] = [docs[0].model_dump()]
                 return {
                     "tools": names,
-                    **finish(state, "policy", "Closest policy passage. Check applicability."),
+                    **finish(
+                        state, "policy", "Closest policy passage. Check applicability."
+                    ),
                 }
             query, pin = [c.arguments for c in calls]
             if pin.pin not in re.findall(r"\b[1-9][0-9]{5}\b", s["task"]):
                 return missing("Enter a valid six-digit delivery PIN.")
             qty = s["plan"]["quantity"]
-            explicit = re.search(r"\b(\d+)\s*(?:units?|pieces?|pcs|x\b)", s["task"].lower())
+            explicit = re.search(
+                r"\b(\d+)\s*(?:units?|pieces?|pcs|x\b)", normalize(s["task"])
+            )
             if explicit and int(explicit[1]) != qty:
                 return missing("Confirm the requested quantity.")
             with ThreadPoolExecutor(max_workers=2) as pool:
                 found, location = pool.map(run, calls)
             addr = Address.model_validate(location)
-            if addr.pin != pin.pin or not addr.serviceable or addr.source == "unavailable":
+            if (
+                addr.pin != pin.pin
+                or not addr.serviceable
+                or addr.source == "unavailable"
+            ):
                 return {
                     "tools": names,
                     **finish(state, "blocked", "Delivery could not be verified."),
@@ -302,11 +329,15 @@ def build(call, planner=route, path=None):
                 return {
                     "tools": names,
                     **finish(
-                        state, "found", f"{p.name} | INR {p.price_inr} each | Delivery to {pin.pin}"
+                        state,
+                        "found",
+                        f"{p.name} | INR {p.price_inr} each | Delivery to {pin.pin}",
                     ),
                 }
             more = [
-                validate_call({"name": "compare_market_price", "arguments": {"sku": p.sku}}),
+                validate_call(
+                    {"name": "compare_market_price", "arguments": {"sku": p.sku}}
+                ),
                 validate_call(
                     {
                         "name": "check_store_policy",
@@ -325,13 +356,16 @@ def build(call, planner=route, path=None):
             if (
                 len(cap) != 1
                 or cap[0].topic != "ap2"
-                or cap[0].text != ("The cart total must not exceed INR 10000 including GST.")
+                or cap[0].text
+                != ("The cart total must not exceed INR 10000 including GST.")
             ):
                 raise ValueError("Required policy unavailable")
             return dict(
                 mandate=cart(s, p, pin.pin, qty, quote.model_dump()),
                 tools=names,
-                evidence=[d.model_dump() for d in docs if d.id in ("ap2-1", "ap2-2", "ap2-3")],
+                evidence=[
+                    d.model_dump() for d in docs if d.id in ("ap2-1", "ap2-2", "ap2-3")
+                ],
             )
         except (
             ValueError,
@@ -344,7 +378,9 @@ def build(call, planner=route, path=None):
             log.warning("Research error: %s", type(exc).__name__)
             return {
                 "tools": names,
-                **finish(state, "failed", "Tool error or invalid evidence. Checkout stopped."),
+                **finish(
+                    state, "failed", "Tool error or invalid evidence. Checkout stopped."
+                ),
             }
 
     def gate(s):
@@ -352,7 +388,10 @@ def build(call, planner=route, path=None):
         product = ITEMS[m["sku"]]
         if not allowed(s["buyer"], s["thread"]):
             return finish(s, "blocked", "Session checkout limit reached.")
-        if cart(s, product, m["pin"], m["quantity"], m["market"], s.get("edits", 0)) != m:
+        if (
+            cart(s, product, m["pin"], m["quantity"], m["market"], s.get("edits", 0))
+            != m
+        ):
             return finish(s, "blocked", "Mandate changed")
         decision = Decision.model_validate(interrupt(m))
         if decision.mandate_id != m["id"] or decision.action == "cancel":
@@ -360,22 +399,31 @@ def build(call, planner=route, path=None):
         if decision.action == "edit":
             edits = s.get("edits", 0) + 1
             try:
-                changed = cart(s, product, m["pin"], decision.quantity, m["market"], edits)
+                changed = cart(
+                    s, product, m["pin"], decision.quantity, m["market"], edits
+                )
             except ValueError as exc:
                 return finish(s, "blocked", str(exc))
             return dict(approved=False, edits=edits, mandate=changed)
         return {"approved": decision.approved}
 
     def checkout(s):
-        if s.get("approved") is not True or not allowed(s["buyer"], s["thread"], reserve=True):
+        if s.get("approved") is not True or not allowed(
+            s["buyer"], s["thread"], reserve=True
+        ):
             return finish(s, "blocked", "Approval or velocity check failed.")
         m = s["mandate"]
         names = s["tools"].copy()
         results = []
         try:
-            for tool, suffix in (("create_order", "order"), ("create_payment_link", "link")):
+            for tool, suffix in (
+                ("create_order", "order"),
+                ("create_payment_link", "link"),
+            ):
                 names.append(tool)
-                result = call(tool, dict(amount_inr=m["total_inr"], key=m["id"] + "-" + suffix))
+                result = call(
+                    tool, dict(amount_inr=m["total_inr"], key=m["id"] + "-" + suffix)
+                )
                 if (
                     not isinstance(result, dict)
                     or type(result.get("amount")) is not int
@@ -398,7 +446,9 @@ def build(call, planner=route, path=None):
             return finish(
                 {**s, "tools": names},
                 "simulated" if simulated else "payment_pending",
-                "Simulation only." if simulated else "Test link created. Payment is unconfirmed.",
+                "Simulation only."
+                if simulated
+                else "Test link created. Payment is unconfirmed.",
                 payment,
             )
         except (
@@ -410,9 +460,15 @@ def build(call, planner=route, path=None):
             httpx.HTTPError,
         ) as exc:
             log.warning("Checkout error: %s", type(exc).__name__)
-            audit(s["thread"], "checkout_error", {"tool": names[-1], "error": type(exc).__name__})
+            audit(
+                s["thread"],
+                "checkout_error",
+                {"tool": names[-1], "error": type(exc).__name__},
+            )
             return finish(
-                {**s, "tools": names}, "failed", "Check the payment audit before retrying."
+                {**s, "tools": names},
+                "failed",
+                "Check the payment audit before retrying.",
             )
 
     graph = StateGraph(State)
@@ -425,14 +481,24 @@ def build(call, planner=route, path=None):
         graph.add_node(key, node)
     graph.add_edge(START, "planner")
     graph.add_conditional_edges(
-        "planner", lambda s: END if s.get("report") else "research" if s.get("plan") else "planner"
+        "planner",
+        lambda s: (
+            END if s.get("report") else "research" if s.get("plan") else "planner"
+        ),
     )
     graph.add_conditional_edges(
-        "research", lambda s: END if s.get("report") else "gate" if s.get("mandate") else "planner"
+        "research",
+        lambda s: END if s.get("report") else "gate" if s.get("mandate") else "planner",
     )
     graph.add_conditional_edges(
         "gate",
-        lambda s: END if s.get("report") else "checkout" if s.get("approved") is True else "gate",
+        lambda s: (
+            END
+            if s.get("report")
+            else "checkout"
+            if s.get("approved") is True
+            else "gate"
+        ),
     )
     graph.add_edge("checkout", END)
     return graph.compile(checkpointer=saver)

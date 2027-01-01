@@ -116,6 +116,11 @@ def start_task(task, owner):
     return dict(thread=uuid.uuid4().hex, buyer=owner, task=task.task, mode=task.mode)
 
 
+@app.get("/experiments")
+def experiments():
+    return FileResponse(ROOT / "ui/experiments.html")
+
+
 @app.get("/")
 def index():
     return FileResponse(ROOT / "ui/index.html")

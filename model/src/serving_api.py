@@ -10,6 +10,7 @@ from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
+from src.policy import adaptive, checked, extract
 from src.rag_engine import retrieve
 from src.schemas import QA_SYSTEM, Answer, Policy, compact
 
@@ -38,6 +39,8 @@ class Query(Policy):
     model: str = "local_ft"
     mode: Literal["dense", "hybrid"] = "hybrid"
     generate: bool = True
+    strategy: Literal["fixed", "adaptive", "extractive"] = "fixed"
+    k: Literal[1, 3, 5] = 5
 
 
 def payload(req):
@@ -117,7 +120,28 @@ async def compatible(req: Chat):
 
 @app.post("/v1/rag/query")
 async def rag(req: Query):
-    docs = await run_in_threadpool(retrieve, req.question, req.topic, req.mode)
+    if req.strategy == "fixed":
+        docs = (await run_in_threadpool(retrieve, req.question, req.topic, req.mode))[
+            : req.k
+        ]
+    else:
+        if req.mode != "hybrid" or req.topic != "all":
+            raise HTTPException(
+                422, "Adaptive scores require hybrid search over all topics"
+            )
+        docs = adaptive(
+            await run_in_threadpool(retrieve, req.question, req.topic, req.mode, True)
+        )
+        if req.strategy == "extractive":
+            docs = docs[:1]
+        if req.generate and (not docs or req.strategy == "extractive"):
+            return {
+                **extract(docs).model_dump(),
+                "evidence": docs,
+                "usage": None,
+                "decision": "extract" if docs else "threshold",
+                "rejected_generation": False,
+            }
     if not req.generate:
         return {"evidence": docs}
     data = await complete(
@@ -130,18 +154,22 @@ async def rag(req: Query):
             },
             messages=[
                 {"role": "system", "content": QA_SYSTEM},
-                {"role": "user", "content": compact(dict(question=req.question, evidence=docs))},
+                {
+                    "role": "user",
+                    "content": compact(dict(question=req.question, evidence=docs)),
+                },
             ],
         )
     )
-    fallback = Answer(answer="Not covered in policy", sources=[])
     try:
-        ans = Answer.model_validate_json(data["choices"][0]["message"]["content"])
-        ok = ans == fallback or any(ans.sources == [d["id"]] and ans.answer == d["text"] for d in docs)
-    except (KeyError, IndexError, ValueError, TypeError):
-        ok = False
+        text = data["choices"][0]["message"]["content"]
+    except (KeyError, IndexError, TypeError):
+        text = None
+    ans, decision = checked(text, docs, repair=req.strategy == "adaptive")
+    ok = decision not in ("invalid", "rejected")
     return {
-        **(ans if ok else fallback).model_dump(),
+        **ans.model_dump(),
+        "decision": decision,
         "evidence": docs,
         "rejected_generation": not ok,
         "usage": data.get("usage"),
@@ -152,9 +180,13 @@ async def rag(req: Query):
 async def installed():
     try:
         async with httpx.AsyncClient(timeout=5) as client:
-            res = await client.get(URL.removesuffix("/v1/chat/completions") + "/api/tags")
+            res = await client.get(
+                URL.removesuffix("/v1/chat/completions") + "/api/tags"
+            )
             res.raise_for_status()
-            names = {item["name"].removesuffix(":latest") for item in res.json()["models"]}
+            names = {
+                item["name"].removesuffix(":latest") for item in res.json()["models"]
+            }
     except (httpx.HTTPError, KeyError, ValueError) as exc:
         raise HTTPException(502, "Cannot list installed Ollama models") from exc
     return {
