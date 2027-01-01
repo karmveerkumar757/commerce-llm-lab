@@ -1,0 +1,2 @@
+FROM ./commerce-q8.gguf
+PARAMETER num_ctx 2048

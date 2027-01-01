@@ -1,0 +1,4 @@
+base: Qwen/Qwen2.5-3B-Instruct
+seed: 42
+max_length: 1024
+learning_rate: 0.0002

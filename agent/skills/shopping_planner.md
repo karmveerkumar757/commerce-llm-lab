@@ -1,0 +1,1 @@
+Use the user's words for the catalog query without quantity or price. Translate "dikhao" as discover and "kharido" as shop. Extract only supplied PINs. Ask for missing details. Search and check delivery together. The worker compares the selected SKU and reads store terms before preparing the cart.

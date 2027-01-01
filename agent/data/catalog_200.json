@@ -1,0 +1,1402 @@
+[
+  {
+    "sku": "IN0001",
+    "category": "earbuds",
+    "name": "boAt Airdopes100 earbuds Black",
+    "price_inr": 1199,
+    "stock": 14
+  },
+  {
+    "sku": "IN0002",
+    "category": "earbuds",
+    "name": "boAt Airdopes101 earbuds Blue",
+    "price_inr": 1274,
+    "stock": 13
+  },
+  {
+    "sku": "IN0003",
+    "category": "earbuds",
+    "name": "boAt Airdopes102 earbuds Grey",
+    "price_inr": 1349,
+    "stock": 12
+  },
+  {
+    "sku": "IN0004",
+    "category": "earbuds",
+    "name": "boAt Airdopes103 earbuds Green",
+    "price_inr": 1424,
+    "stock": 11
+  },
+  {
+    "sku": "IN0005",
+    "category": "earbuds",
+    "name": "boAt Airdopes104 earbuds Red",
+    "price_inr": 1499,
+    "stock": 10
+  },
+  {
+    "sku": "IN0006",
+    "category": "earbuds",
+    "name": "boAt Airdopes105 earbuds White",
+    "price_inr": 1574,
+    "stock": 9
+  },
+  {
+    "sku": "IN0007",
+    "category": "earbuds",
+    "name": "boAt Airdopes106 earbuds Silver",
+    "price_inr": 1649,
+    "stock": 8
+  },
+  {
+    "sku": "IN0008",
+    "category": "earbuds",
+    "name": "boAt Airdopes107 earbuds Teal",
+    "price_inr": 1724,
+    "stock": 7
+  },
+  {
+    "sku": "IN0009",
+    "category": "earbuds",
+    "name": "boAt Airdopes108 earbuds Gold",
+    "price_inr": 1799,
+    "stock": 0
+  },
+  {
+    "sku": "IN0010",
+    "category": "earbuds",
+    "name": "boAt Airdopes109 earbuds Navy",
+    "price_inr": 1874,
+    "stock": 5
+  },
+  {
+    "sku": "IN0011",
+    "category": "mouse",
+    "name": "Logitech M100 mouse Black",
+    "price_inr": 549,
+    "stock": 14
+  },
+  {
+    "sku": "IN0012",
+    "category": "mouse",
+    "name": "Logitech M101 mouse Blue",
+    "price_inr": 624,
+    "stock": 13
+  },
+  {
+    "sku": "IN0013",
+    "category": "mouse",
+    "name": "Logitech M102 mouse Grey",
+    "price_inr": 699,
+    "stock": 12
+  },
+  {
+    "sku": "IN0014",
+    "category": "mouse",
+    "name": "Logitech M103 mouse Green",
+    "price_inr": 774,
+    "stock": 11
+  },
+  {
+    "sku": "IN0015",
+    "category": "mouse",
+    "name": "Logitech M104 mouse Red",
+    "price_inr": 849,
+    "stock": 10
+  },
+  {
+    "sku": "IN0016",
+    "category": "mouse",
+    "name": "Logitech M105 mouse White",
+    "price_inr": 924,
+    "stock": 9
+  },
+  {
+    "sku": "IN0017",
+    "category": "mouse",
+    "name": "Logitech M106 mouse Silver",
+    "price_inr": 999,
+    "stock": 8
+  },
+  {
+    "sku": "IN0018",
+    "category": "mouse",
+    "name": "Logitech M107 mouse Teal",
+    "price_inr": 1074,
+    "stock": 7
+  },
+  {
+    "sku": "IN0019",
+    "category": "mouse",
+    "name": "Logitech M108 mouse Gold",
+    "price_inr": 1149,
+    "stock": 0
+  },
+  {
+    "sku": "IN0020",
+    "category": "mouse",
+    "name": "Logitech M109 mouse Navy",
+    "price_inr": 1224,
+    "stock": 5
+  },
+  {
+    "sku": "IN0021",
+    "category": "bottle",
+    "name": "Milton Thermosteel100 bottle Black",
+    "price_inr": 599,
+    "stock": 14
+  },
+  {
+    "sku": "IN0022",
+    "category": "bottle",
+    "name": "Milton Thermosteel101 bottle Blue",
+    "price_inr": 674,
+    "stock": 13
+  },
+  {
+    "sku": "IN0023",
+    "category": "bottle",
+    "name": "Milton Thermosteel102 bottle Grey",
+    "price_inr": 749,
+    "stock": 12
+  },
+  {
+    "sku": "IN0024",
+    "category": "bottle",
+    "name": "Milton Thermosteel103 bottle Green",
+    "price_inr": 824,
+    "stock": 11
+  },
+  {
+    "sku": "IN0025",
+    "category": "bottle",
+    "name": "Milton Thermosteel104 bottle Red",
+    "price_inr": 899,
+    "stock": 10
+  },
+  {
+    "sku": "IN0026",
+    "category": "bottle",
+    "name": "Milton Thermosteel105 bottle White",
+    "price_inr": 974,
+    "stock": 9
+  },
+  {
+    "sku": "IN0027",
+    "category": "bottle",
+    "name": "Milton Thermosteel106 bottle Silver",
+    "price_inr": 1049,
+    "stock": 8
+  },
+  {
+    "sku": "IN0028",
+    "category": "bottle",
+    "name": "Milton Thermosteel107 bottle Teal",
+    "price_inr": 1124,
+    "stock": 7
+  },
+  {
+    "sku": "IN0029",
+    "category": "bottle",
+    "name": "Milton Thermosteel108 bottle Gold",
+    "price_inr": 1199,
+    "stock": 0
+  },
+  {
+    "sku": "IN0030",
+    "category": "bottle",
+    "name": "Milton Thermosteel109 bottle Navy",
+    "price_inr": 1274,
+    "stock": 5
+  },
+  {
+    "sku": "IN0031",
+    "category": "backpack",
+    "name": "Wildcraft Trail100 backpack Black",
+    "price_inr": 1399,
+    "stock": 14
+  },
+  {
+    "sku": "IN0032",
+    "category": "backpack",
+    "name": "Wildcraft Trail101 backpack Blue",
+    "price_inr": 1474,
+    "stock": 13
+  },
+  {
+    "sku": "IN0033",
+    "category": "backpack",
+    "name": "Wildcraft Trail102 backpack Grey",
+    "price_inr": 1549,
+    "stock": 12
+  },
+  {
+    "sku": "IN0034",
+    "category": "backpack",
+    "name": "Wildcraft Trail103 backpack Green",
+    "price_inr": 1624,
+    "stock": 11
+  },
+  {
+    "sku": "IN0035",
+    "category": "backpack",
+    "name": "Wildcraft Trail104 backpack Red",
+    "price_inr": 1699,
+    "stock": 10
+  },
+  {
+    "sku": "IN0036",
+    "category": "backpack",
+    "name": "Wildcraft Trail105 backpack White",
+    "price_inr": 1774,
+    "stock": 9
+  },
+  {
+    "sku": "IN0037",
+    "category": "backpack",
+    "name": "Wildcraft Trail106 backpack Silver",
+    "price_inr": 1849,
+    "stock": 8
+  },
+  {
+    "sku": "IN0038",
+    "category": "backpack",
+    "name": "Wildcraft Trail107 backpack Teal",
+    "price_inr": 1924,
+    "stock": 7
+  },
+  {
+    "sku": "IN0039",
+    "category": "backpack",
+    "name": "Wildcraft Trail108 backpack Gold",
+    "price_inr": 1999,
+    "stock": 0
+  },
+  {
+    "sku": "IN0040",
+    "category": "backpack",
+    "name": "Wildcraft Trail109 backpack Navy",
+    "price_inr": 2074,
+    "stock": 5
+  },
+  {
+    "sku": "IN0041",
+    "category": "smartwatch",
+    "name": "Noise ColorFit100 smartwatch Black",
+    "price_inr": 2199,
+    "stock": 14
+  },
+  {
+    "sku": "IN0042",
+    "category": "smartwatch",
+    "name": "Noise ColorFit101 smartwatch Blue",
+    "price_inr": 2274,
+    "stock": 13
+  },
+  {
+    "sku": "IN0043",
+    "category": "smartwatch",
+    "name": "Noise ColorFit102 smartwatch Grey",
+    "price_inr": 2349,
+    "stock": 12
+  },
+  {
+    "sku": "IN0044",
+    "category": "smartwatch",
+    "name": "Noise ColorFit103 smartwatch Green",
+    "price_inr": 2424,
+    "stock": 11
+  },
+  {
+    "sku": "IN0045",
+    "category": "smartwatch",
+    "name": "Noise ColorFit104 smartwatch Red",
+    "price_inr": 2499,
+    "stock": 10
+  },
+  {
+    "sku": "IN0046",
+    "category": "smartwatch",
+    "name": "Noise ColorFit105 smartwatch White",
+    "price_inr": 2574,
+    "stock": 9
+  },
+  {
+    "sku": "IN0047",
+    "category": "smartwatch",
+    "name": "Noise ColorFit106 smartwatch Silver",
+    "price_inr": 2649,
+    "stock": 8
+  },
+  {
+    "sku": "IN0048",
+    "category": "smartwatch",
+    "name": "Noise ColorFit107 smartwatch Teal",
+    "price_inr": 2724,
+    "stock": 7
+  },
+  {
+    "sku": "IN0049",
+    "category": "smartwatch",
+    "name": "Noise ColorFit108 smartwatch Gold",
+    "price_inr": 2799,
+    "stock": 0
+  },
+  {
+    "sku": "IN0050",
+    "category": "smartwatch",
+    "name": "Noise ColorFit109 smartwatch Navy",
+    "price_inr": 2874,
+    "stock": 5
+  },
+  {
+    "sku": "IN0051",
+    "category": "trimmer",
+    "name": "Philips BT100 trimmer Black",
+    "price_inr": 1299,
+    "stock": 14
+  },
+  {
+    "sku": "IN0052",
+    "category": "trimmer",
+    "name": "Philips BT101 trimmer Blue",
+    "price_inr": 1374,
+    "stock": 13
+  },
+  {
+    "sku": "IN0053",
+    "category": "trimmer",
+    "name": "Philips BT102 trimmer Grey",
+    "price_inr": 1449,
+    "stock": 12
+  },
+  {
+    "sku": "IN0054",
+    "category": "trimmer",
+    "name": "Philips BT103 trimmer Green",
+    "price_inr": 1524,
+    "stock": 11
+  },
+  {
+    "sku": "IN0055",
+    "category": "trimmer",
+    "name": "Philips BT104 trimmer Red",
+    "price_inr": 1599,
+    "stock": 10
+  },
+  {
+    "sku": "IN0056",
+    "category": "trimmer",
+    "name": "Philips BT105 trimmer White",
+    "price_inr": 1674,
+    "stock": 9
+  },
+  {
+    "sku": "IN0057",
+    "category": "trimmer",
+    "name": "Philips BT106 trimmer Silver",
+    "price_inr": 1749,
+    "stock": 8
+  },
+  {
+    "sku": "IN0058",
+    "category": "trimmer",
+    "name": "Philips BT107 trimmer Teal",
+    "price_inr": 1824,
+    "stock": 7
+  },
+  {
+    "sku": "IN0059",
+    "category": "trimmer",
+    "name": "Philips BT108 trimmer Gold",
+    "price_inr": 1899,
+    "stock": 0
+  },
+  {
+    "sku": "IN0060",
+    "category": "trimmer",
+    "name": "Philips BT109 trimmer Navy",
+    "price_inr": 1974,
+    "stock": 5
+  },
+  {
+    "sku": "IN0061",
+    "category": "power bank",
+    "name": "Ambrane Stylo100 power bank Black",
+    "price_inr": 999,
+    "stock": 14
+  },
+  {
+    "sku": "IN0062",
+    "category": "power bank",
+    "name": "Ambrane Stylo101 power bank Blue",
+    "price_inr": 1074,
+    "stock": 13
+  },
+  {
+    "sku": "IN0063",
+    "category": "power bank",
+    "name": "Ambrane Stylo102 power bank Grey",
+    "price_inr": 1149,
+    "stock": 12
+  },
+  {
+    "sku": "IN0064",
+    "category": "power bank",
+    "name": "Ambrane Stylo103 power bank Green",
+    "price_inr": 1224,
+    "stock": 11
+  },
+  {
+    "sku": "IN0065",
+    "category": "power bank",
+    "name": "Ambrane Stylo104 power bank Red",
+    "price_inr": 1299,
+    "stock": 10
+  },
+  {
+    "sku": "IN0066",
+    "category": "power bank",
+    "name": "Ambrane Stylo105 power bank White",
+    "price_inr": 1374,
+    "stock": 9
+  },
+  {
+    "sku": "IN0067",
+    "category": "power bank",
+    "name": "Ambrane Stylo106 power bank Silver",
+    "price_inr": 1449,
+    "stock": 8
+  },
+  {
+    "sku": "IN0068",
+    "category": "power bank",
+    "name": "Ambrane Stylo107 power bank Teal",
+    "price_inr": 1524,
+    "stock": 7
+  },
+  {
+    "sku": "IN0069",
+    "category": "power bank",
+    "name": "Ambrane Stylo108 power bank Gold",
+    "price_inr": 1599,
+    "stock": 0
+  },
+  {
+    "sku": "IN0070",
+    "category": "power bank",
+    "name": "Ambrane Stylo109 power bank Navy",
+    "price_inr": 1674,
+    "stock": 5
+  },
+  {
+    "sku": "IN0071",
+    "category": "speaker",
+    "name": "JBL Go100 speaker Black",
+    "price_inr": 2499,
+    "stock": 14
+  },
+  {
+    "sku": "IN0072",
+    "category": "speaker",
+    "name": "JBL Go101 speaker Blue",
+    "price_inr": 2574,
+    "stock": 13
+  },
+  {
+    "sku": "IN0073",
+    "category": "speaker",
+    "name": "JBL Go102 speaker Grey",
+    "price_inr": 2649,
+    "stock": 12
+  },
+  {
+    "sku": "IN0074",
+    "category": "speaker",
+    "name": "JBL Go103 speaker Green",
+    "price_inr": 2724,
+    "stock": 11
+  },
+  {
+    "sku": "IN0075",
+    "category": "speaker",
+    "name": "JBL Go104 speaker Red",
+    "price_inr": 2799,
+    "stock": 10
+  },
+  {
+    "sku": "IN0076",
+    "category": "speaker",
+    "name": "JBL Go105 speaker White",
+    "price_inr": 2874,
+    "stock": 9
+  },
+  {
+    "sku": "IN0077",
+    "category": "speaker",
+    "name": "JBL Go106 speaker Silver",
+    "price_inr": 2949,
+    "stock": 8
+  },
+  {
+    "sku": "IN0078",
+    "category": "speaker",
+    "name": "JBL Go107 speaker Teal",
+    "price_inr": 3024,
+    "stock": 7
+  },
+  {
+    "sku": "IN0079",
+    "category": "speaker",
+    "name": "JBL Go108 speaker Gold",
+    "price_inr": 3099,
+    "stock": 0
+  },
+  {
+    "sku": "IN0080",
+    "category": "speaker",
+    "name": "JBL Go109 speaker Navy",
+    "price_inr": 3174,
+    "stock": 5
+  },
+  {
+    "sku": "IN0081",
+    "category": "keyboard",
+    "name": "Portronics Key100 keyboard Black",
+    "price_inr": 899,
+    "stock": 14
+  },
+  {
+    "sku": "IN0082",
+    "category": "keyboard",
+    "name": "Portronics Key101 keyboard Blue",
+    "price_inr": 974,
+    "stock": 13
+  },
+  {
+    "sku": "IN0083",
+    "category": "keyboard",
+    "name": "Portronics Key102 keyboard Grey",
+    "price_inr": 1049,
+    "stock": 12
+  },
+  {
+    "sku": "IN0084",
+    "category": "keyboard",
+    "name": "Portronics Key103 keyboard Green",
+    "price_inr": 1124,
+    "stock": 11
+  },
+  {
+    "sku": "IN0085",
+    "category": "keyboard",
+    "name": "Portronics Key104 keyboard Red",
+    "price_inr": 1199,
+    "stock": 10
+  },
+  {
+    "sku": "IN0086",
+    "category": "keyboard",
+    "name": "Portronics Key105 keyboard White",
+    "price_inr": 1274,
+    "stock": 9
+  },
+  {
+    "sku": "IN0087",
+    "category": "keyboard",
+    "name": "Portronics Key106 keyboard Silver",
+    "price_inr": 1349,
+    "stock": 8
+  },
+  {
+    "sku": "IN0088",
+    "category": "keyboard",
+    "name": "Portronics Key107 keyboard Teal",
+    "price_inr": 1424,
+    "stock": 7
+  },
+  {
+    "sku": "IN0089",
+    "category": "keyboard",
+    "name": "Portronics Key108 keyboard Gold",
+    "price_inr": 1499,
+    "stock": 0
+  },
+  {
+    "sku": "IN0090",
+    "category": "keyboard",
+    "name": "Portronics Key109 keyboard Navy",
+    "price_inr": 1574,
+    "stock": 5
+  },
+  {
+    "sku": "IN0091",
+    "category": "kettle",
+    "name": "Bajaj Majesty100 kettle Black",
+    "price_inr": 1099,
+    "stock": 14
+  },
+  {
+    "sku": "IN0092",
+    "category": "kettle",
+    "name": "Bajaj Majesty101 kettle Blue",
+    "price_inr": 1174,
+    "stock": 13
+  },
+  {
+    "sku": "IN0093",
+    "category": "kettle",
+    "name": "Bajaj Majesty102 kettle Grey",
+    "price_inr": 1249,
+    "stock": 12
+  },
+  {
+    "sku": "IN0094",
+    "category": "kettle",
+    "name": "Bajaj Majesty103 kettle Green",
+    "price_inr": 1324,
+    "stock": 11
+  },
+  {
+    "sku": "IN0095",
+    "category": "kettle",
+    "name": "Bajaj Majesty104 kettle Red",
+    "price_inr": 1399,
+    "stock": 10
+  },
+  {
+    "sku": "IN0096",
+    "category": "kettle",
+    "name": "Bajaj Majesty105 kettle White",
+    "price_inr": 1474,
+    "stock": 9
+  },
+  {
+    "sku": "IN0097",
+    "category": "kettle",
+    "name": "Bajaj Majesty106 kettle Silver",
+    "price_inr": 1549,
+    "stock": 8
+  },
+  {
+    "sku": "IN0098",
+    "category": "kettle",
+    "name": "Bajaj Majesty107 kettle Teal",
+    "price_inr": 1624,
+    "stock": 7
+  },
+  {
+    "sku": "IN0099",
+    "category": "kettle",
+    "name": "Bajaj Majesty108 kettle Gold",
+    "price_inr": 1699,
+    "stock": 0
+  },
+  {
+    "sku": "IN0100",
+    "category": "kettle",
+    "name": "Bajaj Majesty109 kettle Navy",
+    "price_inr": 1774,
+    "stock": 5
+  },
+  {
+    "sku": "IN0101",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe100 pressure cooker Black",
+    "price_inr": 1699,
+    "stock": 14
+  },
+  {
+    "sku": "IN0102",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe101 pressure cooker Blue",
+    "price_inr": 1774,
+    "stock": 13
+  },
+  {
+    "sku": "IN0103",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe102 pressure cooker Grey",
+    "price_inr": 1849,
+    "stock": 12
+  },
+  {
+    "sku": "IN0104",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe103 pressure cooker Green",
+    "price_inr": 1924,
+    "stock": 11
+  },
+  {
+    "sku": "IN0105",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe104 pressure cooker Red",
+    "price_inr": 1999,
+    "stock": 10
+  },
+  {
+    "sku": "IN0106",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe105 pressure cooker White",
+    "price_inr": 2074,
+    "stock": 9
+  },
+  {
+    "sku": "IN0107",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe106 pressure cooker Silver",
+    "price_inr": 2149,
+    "stock": 8
+  },
+  {
+    "sku": "IN0108",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe107 pressure cooker Teal",
+    "price_inr": 2224,
+    "stock": 7
+  },
+  {
+    "sku": "IN0109",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe108 pressure cooker Gold",
+    "price_inr": 2299,
+    "stock": 0
+  },
+  {
+    "sku": "IN0110",
+    "category": "pressure cooker",
+    "name": "Prestige Deluxe109 pressure cooker Navy",
+    "price_inr": 2374,
+    "stock": 5
+  },
+  {
+    "sku": "IN0111",
+    "category": "lunch box",
+    "name": "Cello Fresh100 lunch box Black",
+    "price_inr": 399,
+    "stock": 14
+  },
+  {
+    "sku": "IN0112",
+    "category": "lunch box",
+    "name": "Cello Fresh101 lunch box Blue",
+    "price_inr": 474,
+    "stock": 13
+  },
+  {
+    "sku": "IN0113",
+    "category": "lunch box",
+    "name": "Cello Fresh102 lunch box Grey",
+    "price_inr": 549,
+    "stock": 12
+  },
+  {
+    "sku": "IN0114",
+    "category": "lunch box",
+    "name": "Cello Fresh103 lunch box Green",
+    "price_inr": 624,
+    "stock": 11
+  },
+  {
+    "sku": "IN0115",
+    "category": "lunch box",
+    "name": "Cello Fresh104 lunch box Red",
+    "price_inr": 699,
+    "stock": 10
+  },
+  {
+    "sku": "IN0116",
+    "category": "lunch box",
+    "name": "Cello Fresh105 lunch box White",
+    "price_inr": 774,
+    "stock": 9
+  },
+  {
+    "sku": "IN0117",
+    "category": "lunch box",
+    "name": "Cello Fresh106 lunch box Silver",
+    "price_inr": 849,
+    "stock": 8
+  },
+  {
+    "sku": "IN0118",
+    "category": "lunch box",
+    "name": "Cello Fresh107 lunch box Teal",
+    "price_inr": 924,
+    "stock": 7
+  },
+  {
+    "sku": "IN0119",
+    "category": "lunch box",
+    "name": "Cello Fresh108 lunch box Gold",
+    "price_inr": 999,
+    "stock": 0
+  },
+  {
+    "sku": "IN0120",
+    "category": "lunch box",
+    "name": "Cello Fresh109 lunch box Navy",
+    "price_inr": 1074,
+    "stock": 5
+  },
+  {
+    "sku": "IN0121",
+    "category": "running shoes",
+    "name": "Puma Flex100 running shoes Black",
+    "price_inr": 1999,
+    "stock": 14
+  },
+  {
+    "sku": "IN0122",
+    "category": "running shoes",
+    "name": "Puma Flex101 running shoes Blue",
+    "price_inr": 2074,
+    "stock": 13
+  },
+  {
+    "sku": "IN0123",
+    "category": "running shoes",
+    "name": "Puma Flex102 running shoes Grey",
+    "price_inr": 2149,
+    "stock": 12
+  },
+  {
+    "sku": "IN0124",
+    "category": "running shoes",
+    "name": "Puma Flex103 running shoes Green",
+    "price_inr": 2224,
+    "stock": 11
+  },
+  {
+    "sku": "IN0125",
+    "category": "running shoes",
+    "name": "Puma Flex104 running shoes Red",
+    "price_inr": 2299,
+    "stock": 10
+  },
+  {
+    "sku": "IN0126",
+    "category": "running shoes",
+    "name": "Puma Flex105 running shoes White",
+    "price_inr": 2374,
+    "stock": 9
+  },
+  {
+    "sku": "IN0127",
+    "category": "running shoes",
+    "name": "Puma Flex106 running shoes Silver",
+    "price_inr": 2449,
+    "stock": 8
+  },
+  {
+    "sku": "IN0128",
+    "category": "running shoes",
+    "name": "Puma Flex107 running shoes Teal",
+    "price_inr": 2524,
+    "stock": 7
+  },
+  {
+    "sku": "IN0129",
+    "category": "running shoes",
+    "name": "Puma Flex108 running shoes Gold",
+    "price_inr": 2599,
+    "stock": 0
+  },
+  {
+    "sku": "IN0130",
+    "category": "running shoes",
+    "name": "Puma Flex109 running shoes Navy",
+    "price_inr": 2674,
+    "stock": 5
+  },
+  {
+    "sku": "IN0131",
+    "category": "watch",
+    "name": "Fastrack Reflex100 watch Black",
+    "price_inr": 1599,
+    "stock": 14
+  },
+  {
+    "sku": "IN0132",
+    "category": "watch",
+    "name": "Fastrack Reflex101 watch Blue",
+    "price_inr": 1674,
+    "stock": 13
+  },
+  {
+    "sku": "IN0133",
+    "category": "watch",
+    "name": "Fastrack Reflex102 watch Grey",
+    "price_inr": 1749,
+    "stock": 12
+  },
+  {
+    "sku": "IN0134",
+    "category": "watch",
+    "name": "Fastrack Reflex103 watch Green",
+    "price_inr": 1824,
+    "stock": 11
+  },
+  {
+    "sku": "IN0135",
+    "category": "watch",
+    "name": "Fastrack Reflex104 watch Red",
+    "price_inr": 1899,
+    "stock": 10
+  },
+  {
+    "sku": "IN0136",
+    "category": "watch",
+    "name": "Fastrack Reflex105 watch White",
+    "price_inr": 1974,
+    "stock": 9
+  },
+  {
+    "sku": "IN0137",
+    "category": "watch",
+    "name": "Fastrack Reflex106 watch Silver",
+    "price_inr": 2049,
+    "stock": 8
+  },
+  {
+    "sku": "IN0138",
+    "category": "watch",
+    "name": "Fastrack Reflex107 watch Teal",
+    "price_inr": 2124,
+    "stock": 7
+  },
+  {
+    "sku": "IN0139",
+    "category": "watch",
+    "name": "Fastrack Reflex108 watch Gold",
+    "price_inr": 2199,
+    "stock": 0
+  },
+  {
+    "sku": "IN0140",
+    "category": "watch",
+    "name": "Fastrack Reflex109 watch Navy",
+    "price_inr": 2274,
+    "stock": 5
+  },
+  {
+    "sku": "IN0141",
+    "category": "charger",
+    "name": "Mi Boost100 charger Black",
+    "price_inr": 699,
+    "stock": 14
+  },
+  {
+    "sku": "IN0142",
+    "category": "charger",
+    "name": "Mi Boost101 charger Blue",
+    "price_inr": 774,
+    "stock": 13
+  },
+  {
+    "sku": "IN0143",
+    "category": "charger",
+    "name": "Mi Boost102 charger Grey",
+    "price_inr": 849,
+    "stock": 12
+  },
+  {
+    "sku": "IN0144",
+    "category": "charger",
+    "name": "Mi Boost103 charger Green",
+    "price_inr": 924,
+    "stock": 11
+  },
+  {
+    "sku": "IN0145",
+    "category": "charger",
+    "name": "Mi Boost104 charger Red",
+    "price_inr": 999,
+    "stock": 10
+  },
+  {
+    "sku": "IN0146",
+    "category": "charger",
+    "name": "Mi Boost105 charger White",
+    "price_inr": 1074,
+    "stock": 9
+  },
+  {
+    "sku": "IN0147",
+    "category": "charger",
+    "name": "Mi Boost106 charger Silver",
+    "price_inr": 1149,
+    "stock": 8
+  },
+  {
+    "sku": "IN0148",
+    "category": "charger",
+    "name": "Mi Boost107 charger Teal",
+    "price_inr": 1224,
+    "stock": 7
+  },
+  {
+    "sku": "IN0149",
+    "category": "charger",
+    "name": "Mi Boost108 charger Gold",
+    "price_inr": 1299,
+    "stock": 0
+  },
+  {
+    "sku": "IN0150",
+    "category": "charger",
+    "name": "Mi Boost109 charger Navy",
+    "price_inr": 1374,
+    "stock": 5
+  },
+  {
+    "sku": "IN0151",
+    "category": "pen drive",
+    "name": "SanDisk Ultra100 pen drive Black",
+    "price_inr": 449,
+    "stock": 14
+  },
+  {
+    "sku": "IN0152",
+    "category": "pen drive",
+    "name": "SanDisk Ultra101 pen drive Blue",
+    "price_inr": 524,
+    "stock": 13
+  },
+  {
+    "sku": "IN0153",
+    "category": "pen drive",
+    "name": "SanDisk Ultra102 pen drive Grey",
+    "price_inr": 599,
+    "stock": 12
+  },
+  {
+    "sku": "IN0154",
+    "category": "pen drive",
+    "name": "SanDisk Ultra103 pen drive Green",
+    "price_inr": 674,
+    "stock": 11
+  },
+  {
+    "sku": "IN0155",
+    "category": "pen drive",
+    "name": "SanDisk Ultra104 pen drive Red",
+    "price_inr": 749,
+    "stock": 10
+  },
+  {
+    "sku": "IN0156",
+    "category": "pen drive",
+    "name": "SanDisk Ultra105 pen drive White",
+    "price_inr": 824,
+    "stock": 9
+  },
+  {
+    "sku": "IN0157",
+    "category": "pen drive",
+    "name": "SanDisk Ultra106 pen drive Silver",
+    "price_inr": 899,
+    "stock": 8
+  },
+  {
+    "sku": "IN0158",
+    "category": "pen drive",
+    "name": "SanDisk Ultra107 pen drive Teal",
+    "price_inr": 974,
+    "stock": 7
+  },
+  {
+    "sku": "IN0159",
+    "category": "pen drive",
+    "name": "SanDisk Ultra108 pen drive Gold",
+    "price_inr": 1049,
+    "stock": 0
+  },
+  {
+    "sku": "IN0160",
+    "category": "pen drive",
+    "name": "SanDisk Ultra109 pen drive Navy",
+    "price_inr": 1124,
+    "stock": 5
+  },
+  {
+    "sku": "IN0161",
+    "category": "iron",
+    "name": "Havells Glide100 iron Black",
+    "price_inr": 899,
+    "stock": 14
+  },
+  {
+    "sku": "IN0162",
+    "category": "iron",
+    "name": "Havells Glide101 iron Blue",
+    "price_inr": 974,
+    "stock": 13
+  },
+  {
+    "sku": "IN0163",
+    "category": "iron",
+    "name": "Havells Glide102 iron Grey",
+    "price_inr": 1049,
+    "stock": 12
+  },
+  {
+    "sku": "IN0164",
+    "category": "iron",
+    "name": "Havells Glide103 iron Green",
+    "price_inr": 1124,
+    "stock": 11
+  },
+  {
+    "sku": "IN0165",
+    "category": "iron",
+    "name": "Havells Glide104 iron Red",
+    "price_inr": 1199,
+    "stock": 10
+  },
+  {
+    "sku": "IN0166",
+    "category": "iron",
+    "name": "Havells Glide105 iron White",
+    "price_inr": 1274,
+    "stock": 9
+  },
+  {
+    "sku": "IN0167",
+    "category": "iron",
+    "name": "Havells Glide106 iron Silver",
+    "price_inr": 1349,
+    "stock": 8
+  },
+  {
+    "sku": "IN0168",
+    "category": "iron",
+    "name": "Havells Glide107 iron Teal",
+    "price_inr": 1424,
+    "stock": 7
+  },
+  {
+    "sku": "IN0169",
+    "category": "iron",
+    "name": "Havells Glide108 iron Gold",
+    "price_inr": 1499,
+    "stock": 0
+  },
+  {
+    "sku": "IN0170",
+    "category": "iron",
+    "name": "Havells Glide109 iron Navy",
+    "price_inr": 1574,
+    "stock": 5
+  },
+  {
+    "sku": "IN0171",
+    "category": "headphones",
+    "name": "Zebronics Thunder100 headphones Black",
+    "price_inr": 799,
+    "stock": 14
+  },
+  {
+    "sku": "IN0172",
+    "category": "headphones",
+    "name": "Zebronics Thunder101 headphones Blue",
+    "price_inr": 874,
+    "stock": 13
+  },
+  {
+    "sku": "IN0173",
+    "category": "headphones",
+    "name": "Zebronics Thunder102 headphones Grey",
+    "price_inr": 949,
+    "stock": 12
+  },
+  {
+    "sku": "IN0174",
+    "category": "headphones",
+    "name": "Zebronics Thunder103 headphones Green",
+    "price_inr": 1024,
+    "stock": 11
+  },
+  {
+    "sku": "IN0175",
+    "category": "headphones",
+    "name": "Zebronics Thunder104 headphones Red",
+    "price_inr": 1099,
+    "stock": 10
+  },
+  {
+    "sku": "IN0176",
+    "category": "headphones",
+    "name": "Zebronics Thunder105 headphones White",
+    "price_inr": 1174,
+    "stock": 9
+  },
+  {
+    "sku": "IN0177",
+    "category": "headphones",
+    "name": "Zebronics Thunder106 headphones Silver",
+    "price_inr": 1249,
+    "stock": 8
+  },
+  {
+    "sku": "IN0178",
+    "category": "headphones",
+    "name": "Zebronics Thunder107 headphones Teal",
+    "price_inr": 1324,
+    "stock": 7
+  },
+  {
+    "sku": "IN0179",
+    "category": "headphones",
+    "name": "Zebronics Thunder108 headphones Gold",
+    "price_inr": 1399,
+    "stock": 0
+  },
+  {
+    "sku": "IN0180",
+    "category": "headphones",
+    "name": "Zebronics Thunder109 headphones Navy",
+    "price_inr": 1474,
+    "stock": 5
+  },
+  {
+    "sku": "IN0181",
+    "category": "desk lamp",
+    "name": "Wipro Garnet100 desk lamp Black",
+    "price_inr": 649,
+    "stock": 14
+  },
+  {
+    "sku": "IN0182",
+    "category": "desk lamp",
+    "name": "Wipro Garnet101 desk lamp Blue",
+    "price_inr": 724,
+    "stock": 13
+  },
+  {
+    "sku": "IN0183",
+    "category": "desk lamp",
+    "name": "Wipro Garnet102 desk lamp Grey",
+    "price_inr": 799,
+    "stock": 12
+  },
+  {
+    "sku": "IN0184",
+    "category": "desk lamp",
+    "name": "Wipro Garnet103 desk lamp Green",
+    "price_inr": 874,
+    "stock": 11
+  },
+  {
+    "sku": "IN0185",
+    "category": "desk lamp",
+    "name": "Wipro Garnet104 desk lamp Red",
+    "price_inr": 949,
+    "stock": 10
+  },
+  {
+    "sku": "IN0186",
+    "category": "desk lamp",
+    "name": "Wipro Garnet105 desk lamp White",
+    "price_inr": 1024,
+    "stock": 9
+  },
+  {
+    "sku": "IN0187",
+    "category": "desk lamp",
+    "name": "Wipro Garnet106 desk lamp Silver",
+    "price_inr": 1099,
+    "stock": 8
+  },
+  {
+    "sku": "IN0188",
+    "category": "desk lamp",
+    "name": "Wipro Garnet107 desk lamp Teal",
+    "price_inr": 1174,
+    "stock": 7
+  },
+  {
+    "sku": "IN0189",
+    "category": "desk lamp",
+    "name": "Wipro Garnet108 desk lamp Gold",
+    "price_inr": 1249,
+    "stock": 0
+  },
+  {
+    "sku": "IN0190",
+    "category": "desk lamp",
+    "name": "Wipro Garnet109 desk lamp Navy",
+    "price_inr": 1324,
+    "stock": 5
+  },
+  {
+    "sku": "IN0191",
+    "category": "monitor",
+    "name": "Samsung View100 monitor Black",
+    "price_inr": 8999,
+    "stock": 14
+  },
+  {
+    "sku": "IN0192",
+    "category": "monitor",
+    "name": "Samsung View101 monitor Blue",
+    "price_inr": 9074,
+    "stock": 13
+  },
+  {
+    "sku": "IN0193",
+    "category": "monitor",
+    "name": "Samsung View102 monitor Grey",
+    "price_inr": 9149,
+    "stock": 12
+  },
+  {
+    "sku": "IN0194",
+    "category": "monitor",
+    "name": "Samsung View103 monitor Green",
+    "price_inr": 9224,
+    "stock": 11
+  },
+  {
+    "sku": "IN0195",
+    "category": "monitor",
+    "name": "Samsung View104 monitor Red",
+    "price_inr": 9299,
+    "stock": 10
+  },
+  {
+    "sku": "IN0196",
+    "category": "monitor",
+    "name": "Samsung View105 monitor White",
+    "price_inr": 9374,
+    "stock": 9
+  },
+  {
+    "sku": "IN0197",
+    "category": "monitor",
+    "name": "Samsung View106 monitor Silver",
+    "price_inr": 9449,
+    "stock": 8
+  },
+  {
+    "sku": "IN0198",
+    "category": "monitor",
+    "name": "Samsung View107 monitor Teal",
+    "price_inr": 9524,
+    "stock": 7
+  },
+  {
+    "sku": "IN0199",
+    "category": "monitor",
+    "name": "Samsung View108 monitor Gold",
+    "price_inr": 9599,
+    "stock": 0
+  },
+  {
+    "sku": "IN0200",
+    "category": "monitor",
+    "name": "Samsung View109 monitor Navy",
+    "price_inr": 9674,
+    "stock": 5
+  }
+]

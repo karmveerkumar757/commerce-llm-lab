@@ -1,0 +1,1 @@
+A shopping request is not consent to pay. The buyer must see the exact total, PIN and quantity. Only the approval endpoint can confirm the displayed mandate. Edits require another review. Cancel ends the task.

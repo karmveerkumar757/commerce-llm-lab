@@ -1,0 +1,38 @@
+[
+  {
+    "id": "returns-1",
+    "topic": "returns",
+    "label": "return window",
+    "text": "Return unused items within 7 calendar days of delivery."
+  },
+  {
+    "id": "returns-2",
+    "topic": "returns",
+    "label": "return packaging",
+    "text": "Returns require original packaging, accessories and invoice."
+  },
+  {
+    "id": "returns-3",
+    "topic": "returns",
+    "label": "damaged item",
+    "text": "Report transit damage with photos within 48 hours of delivery."
+  },
+  {
+    "id": "returns-4",
+    "topic": "returns",
+    "label": "return pickup",
+    "text": "The store arranges free pickup for approved returns."
+  },
+  {
+    "id": "returns-5",
+    "topic": "returns",
+    "label": "refund timing",
+    "text": "Refunds go to the original payment method within 5 business days after inspection."
+  },
+  {
+    "id": "returns-6",
+    "topic": "returns",
+    "label": "opened earbuds",
+    "text": "Opened earbuds are excluded from change-of-mind returns for hygiene reasons."
+  }
+]

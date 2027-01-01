@@ -1,0 +1,38 @@
+[
+  {
+    "id": "shipping-1",
+    "topic": "shipping",
+    "label": "shipping zones",
+    "text": "Shipping is limited to serviceable Indian PIN codes."
+  },
+  {
+    "id": "shipping-2",
+    "topic": "shipping",
+    "label": "metro shipping",
+    "text": "Metro deliveries typically take 2 to 4 business days."
+  },
+  {
+    "id": "shipping-3",
+    "topic": "shipping",
+    "label": "remote shipping",
+    "text": "Remote areas may require 5 to 9 business days."
+  },
+  {
+    "id": "shipping-4",
+    "topic": "shipping",
+    "label": "shipping fee",
+    "text": "Standard delivery is free for all serviceable orders."
+  },
+  {
+    "id": "shipping-5",
+    "topic": "shipping",
+    "label": "shipping tracking",
+    "text": "A tracking number is issued after dispatch."
+  },
+  {
+    "id": "shipping-6",
+    "topic": "shipping",
+    "label": "shipping PIN",
+    "text": "A six-digit serviceable PIN is required before checkout."
+  }
+]

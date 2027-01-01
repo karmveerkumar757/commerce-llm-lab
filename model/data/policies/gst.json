@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gst-1",
+    "topic": "gst",
+    "label": "GST invoice",
+    "text": "Enter a valid GSTIN and business name before checkout for a GST invoice."
+  },
+  {
+    "id": "gst-2",
+    "topic": "gst",
+    "label": "GST changes",
+    "text": "GST details cannot be changed after invoice generation."
+  },
+  {
+    "id": "gst-3",
+    "topic": "gst",
+    "label": "tax included",
+    "text": "All catalog prices include applicable GST."
+  },
+  {
+    "id": "gst-4",
+    "topic": "gst",
+    "label": "invoice download",
+    "text": "Download the tax invoice from order history after dispatch."
+  },
+  {
+    "id": "gst-5",
+    "topic": "gst",
+    "label": "GST billing address",
+    "text": "The billing address must match the GST registration."
+  }
+]

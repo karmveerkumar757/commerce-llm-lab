@@ -1,0 +1,31 @@
+{
+  "alias": "ft_fp16",
+  "ollama": "0.40.22",
+  "model": {
+    "name": "commerce-f16:latest",
+    "digest": "ad33c00c05eb78ffb7316a742199dd65b628f1bbd327536a20cc204db120f587",
+    "context_length": 2048,
+    "size": 5050141244,
+    "size_vram": 2304518389,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "F16"
+    }
+  },
+  "test_sha256": "b1a3ffb83b78f493bbc31e69910480c6b25e2b55b48de94e16d175a5912051d6",
+  "warmup": {
+    "question": "Shartein padh li, phir bhi international instalments clear nahi hai. Bataoge?",
+    "output": "{\"answer\":\"Not covered in policy\",\"sources\":[]}",
+    "ttft_ms": 1635.4384999722242,
+    "latency_ms": 3395.1654001139104,
+    "tokens_s": 6.250969965347648,
+    "schema_valid": 1,
+    "grounded": 1
+  }
+}

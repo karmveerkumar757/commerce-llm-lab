@@ -1,0 +1,3 @@
+# These files are compared byte for byte with the training project.
+/agent/schemas.py -text
+/data/catalog_200.json -text

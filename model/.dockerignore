@@ -1,0 +1,17 @@
+.git
+.env
+.env.*
+runtime
+reports
+checkpoints
+*.log
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.gguf
+data/dataset
+*.zip
+tests
+evidence
+notebooks
+.venv

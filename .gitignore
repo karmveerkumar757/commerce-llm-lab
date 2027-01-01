@@ -1,0 +1,40 @@
+# Environments and private configuration
+.env*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets.*
+# Local state and generated reports
+runtime/
+reports/
+checkpoints/
+*.log
+*.sqlite*
+*.db*
+*.pid
+*.zip
+*.tar*
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.bin
+*.lnk
+# Development tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

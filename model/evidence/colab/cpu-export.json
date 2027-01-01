@@ -1,0 +1,24 @@
+{
+  "rank": 16,
+  "run": "8aee7b77e05e/run-01",
+  "adapter_sha256_prefix": "5dd8928033e8",
+  "ollama": "0.40.22",
+  "models": {
+    "ft_q8": {
+      "model": "commerce-q8",
+      "gguf_sha256": "eddbd991b9078978df2df20bec08df9ce08e2496c259cabd6adfcc1ca3b943dc",
+      "gguf_bytes": 3285475712,
+      "format": "Q8_0",
+      "ollama_digest": "9f07aa6dc16efe4a4ccd647a540d000e72938973a26515aa150d8a471feb5c10",
+      "parameters": "num_ctx                        2048"
+    },
+    "ft_fp16": {
+      "model": "commerce-f16",
+      "gguf_sha256": "7afd2fbdede97f2f7fd30be8b2de7fe95fc47c18c74590dd096d783f25d14985",
+      "gguf_bytes": 6178316672,
+      "format": "F16",
+      "ollama_digest": "ad33c00c05eb78ffb7316a742199dd65b628f1bbd327536a20cc204db120f587",
+      "parameters": "num_ctx 2048\nuse_mmap true"
+    }
+  }
+}

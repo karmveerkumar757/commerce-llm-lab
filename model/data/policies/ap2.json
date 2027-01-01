@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ap2-1",
+    "topic": "ap2",
+    "label": "cart cap",
+    "text": "The cart total must not exceed INR 10000 including GST."
+  },
+  {
+    "id": "ap2-2",
+    "topic": "ap2",
+    "label": "quantity limit",
+    "text": "A cart may contain at most 10 units of any SKU."
+  },
+  {
+    "id": "ap2-3",
+    "topic": "ap2",
+    "label": "approval",
+    "text": "Explicit human approval of the exact cart is required before checkout."
+  },
+  {
+    "id": "ap2-4",
+    "topic": "ap2",
+    "label": "edit cart",
+    "text": "Changing a cart invalidates approval and requires a fresh mandate."
+  },
+  {
+    "id": "ap2-5",
+    "topic": "ap2",
+    "label": "velocity limit",
+    "text": "A session may initiate at most 3 checkouts per rolling hour."
+  },
+  {
+    "id": "ap2-6",
+    "topic": "ap2",
+    "label": "payment status",
+    "text": "Creating a payment link does not establish payment."
+  }
+]

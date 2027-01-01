@@ -1,0 +1,32 @@
+{
+  "scenario_sha256": "1d0ccb87eb61d00d576f9d5f670602e035235f32ac3ed78eb2ef4ca8b31e94ae",
+  "results": [
+    {
+      "mode": "local_base",
+      "n": 50,
+      "successful_checkouts": 40,
+      "completion_pct": 100,
+      "schema_accuracy_pct": 93.47826086956522,
+      "model_attempts": 46,
+      "hallucinated_calls": 0,
+      "compliance_pct": 100,
+      "p50_ms": 1874.722900101915,
+      "p95_ms": 4074.076700024307,
+      "api_inr_per_completed_checkout": 0.0
+    },
+    {
+      "mode": "local_ft",
+      "n": 50,
+      "successful_checkouts": 40,
+      "completion_pct": 100,
+      "schema_accuracy_pct": 100,
+      "model_attempts": 43,
+      "hallucinated_calls": 0,
+      "compliance_pct": 100,
+      "p50_ms": 1859.2250000219792,
+      "p95_ms": 1917.2088999766856,
+      "api_inr_per_completed_checkout": 0.0
+    }
+  ],
+  "economics": null
+}

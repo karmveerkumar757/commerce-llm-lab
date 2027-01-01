@@ -1,0 +1,130 @@
+[
+  {
+    "question": "How long after arrival do I have to send it back?",
+    "source": "returns-1"
+  },
+  {
+    "question": "Wapas bhejte time original box zaroori hai?",
+    "source": "returns-2"
+  },
+  {
+    "question": "It arrived broken, how soon do I need to report it?",
+    "source": "returns-3"
+  },
+  {
+    "question": "Who pays to collect an approved return?",
+    "source": "returns-4"
+  },
+  {
+    "question": "Paisa kab tak account mein aayega?",
+    "source": "returns-5"
+  },
+  {
+    "question": "Can I send back earphones after opening the seal?",
+    "source": "returns-6"
+  },
+  {
+    "question": "How long are my electronics protected?",
+    "source": "warranty-1"
+  },
+  {
+    "question": "I spilled tea on it. Can I get it fixed for free?",
+    "source": "warranty-2"
+  },
+  {
+    "question": "What documents are needed for a warranty repair?",
+    "source": "warranty-3"
+  },
+  {
+    "question": "Which defects does the guarantee cover?",
+    "source": "warranty-4"
+  },
+  {
+    "question": "Who pays the courier for an approved repair?",
+    "source": "warranty-5"
+  },
+  {
+    "question": "Company ke naam pe bill kaise milega?",
+    "source": "gst-1"
+  },
+  {
+    "question": "Can I fix my tax number after you issue the bill?",
+    "source": "gst-2"
+  },
+  {
+    "question": "Do I pay tax on top of the listed price?",
+    "source": "gst-3"
+  },
+  {
+    "question": "Where can I find the tax document after shipment?",
+    "source": "gst-4"
+  },
+  {
+    "question": "Can the address differ from my tax registration?",
+    "source": "gst-5"
+  },
+  {
+    "question": "Do you ship outside India?",
+    "source": "shipping-1"
+  },
+  {
+    "question": "Mumbai jaise bade sheher mein kitne din lagenge?",
+    "source": "shipping-2"
+  },
+  {
+    "question": "How long for delivery to a remote village?",
+    "source": "shipping-3"
+  },
+  {
+    "question": "Courier ka extra charge lagega?",
+    "source": "shipping-4"
+  },
+  {
+    "question": "How do I follow my parcel after dispatch?",
+    "source": "shipping-5"
+  },
+  {
+    "question": "What postcode must I give to complete an order?",
+    "source": "shipping-6"
+  },
+  {
+    "question": "Maximum amount I can spend on one basket?",
+    "source": "ap2-1"
+  },
+  {
+    "question": "Ek product ke kitne pieces le sakta hoon?",
+    "source": "ap2-2"
+  },
+  {
+    "question": "Can a bot purchase without my permission?",
+    "source": "ap2-3"
+  },
+  {
+    "question": "Does my consent survive a basket change?",
+    "source": "ap2-4"
+  },
+  {
+    "question": "How many times can I check out in an hour?",
+    "source": "ap2-5"
+  },
+  {
+    "question": "Does a link prove the money arrived?",
+    "source": "ap2-6"
+  },
+  {
+    "question": "Can I pay in crypto?",
+    "source": null
+  },
+  {
+    "question": "How many points do I earn?",
+    "source": null
+  },
+  {
+    "question": "Kya gift wrap milega?",
+    "source": null
+  },
+  {
+    "question": "Is there a concession for college students?",
+    "source": null
+  }
+]

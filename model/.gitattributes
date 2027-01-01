@@ -1,0 +1,5 @@
+# Keep training and schema bytes stable across Windows and Linux checkouts.
+/src/finetune_qlora.py -text
+/src/schemas.py -text
+/data/catalog_200.json -text
+/data/dataset/*.jsonl -text

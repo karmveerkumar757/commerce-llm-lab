@@ -1,0 +1,523 @@
+{
+  "local_demo": true,
+  "port": 8012,
+  "inference": {
+    "models": [
+      "ft_fp16",
+      "ft_q8",
+      "local_base",
+      "local_ft"
+    ],
+    "usage": {
+      "/v1/chat": {
+        "prompt_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 34
+        },
+        "completion_tokens": 32,
+        "total_tokens": 67
+      },
+      "/v1/chat/completions": {
+        "prompt_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 34
+        },
+        "completion_tokens": 32,
+        "total_tokens": 67
+      },
+      "/v1/chat/stream": {
+        "prompt_tokens": 35,
+        "prompt_tokens_details": {
+          "cached_tokens": 34
+        },
+        "completion_tokens": 32,
+        "total_tokens": 67
+      }
+    },
+    "policy": {
+      "answer": "The cart total must not exceed INR 10000 including GST.",
+      "sources": [
+        "ap2-1"
+      ],
+      "evidence": [
+        {
+          "id": "ap2-1",
+          "topic": "ap2",
+          "label": "cart cap",
+          "text": "The cart total must not exceed INR 10000 including GST."
+        },
+        {
+          "id": "ap2-2",
+          "topic": "ap2",
+          "label": "quantity limit",
+          "text": "A cart may contain at most 10 units of any SKU."
+        },
+        {
+          "id": "ap2-3",
+          "topic": "ap2",
+          "label": "approval",
+          "text": "Explicit human approval of the exact cart is required before checkout."
+        },
+        {
+          "id": "ap2-4",
+          "topic": "ap2",
+          "label": "edit cart",
+          "text": "Changing a cart invalidates approval and requires a fresh mandate."
+        },
+        {
+          "id": "ap2-5",
+          "topic": "ap2",
+          "label": "velocity limit",
+          "text": "A session may initiate at most 3 checkouts per rolling hour."
+        }
+      ],
+      "rejected_generation": false,
+      "usage": {
+        "prompt_tokens": 239,
+        "prompt_tokens_details": {
+          "cached_tokens": 238
+        },
+        "completion_tokens": 28,
+        "total_tokens": 267
+      }
+    }
+  },
+  "edit": {
+    "task": "Order 1 x mouse under INR 1500 to PIN 110001",
+    "audit": [
+      {
+        "id": 1,
+        "at": 1798799086.2435546,
+        "kind": "planner",
+        "details": {
+          "node": "planner",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 1811,
+          "steps": [
+            "search_catalog",
+            "verify_pincode_delivery",
+            "compare_market_price",
+            "check_store_policy",
+            "review cart",
+            "await approval",
+            "test checkout"
+          ],
+          "attempts": [
+            {
+              "backend": "local_ft",
+              "tokens": 489,
+              "input_tokens": 429,
+              "output_tokens": 60,
+              "cost_inr": 0.0,
+              "schema": true,
+              "hallucinated": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": 2,
+        "at": 1798799086.2820885,
+        "kind": "tool",
+        "details": {
+          "tool": "verify_pincode_delivery",
+          "ms": 12.8
+        }
+      },
+      {
+        "id": 3,
+        "at": 1798799086.2820885,
+        "kind": "tool",
+        "details": {
+          "tool": "search_catalog",
+          "ms": 11.6
+        }
+      },
+      {
+        "id": 4,
+        "at": 1798799086.31618,
+        "kind": "tool",
+        "details": {
+          "tool": "compare_market_price",
+          "ms": 8.4
+        }
+      },
+      {
+        "id": 5,
+        "at": 1798799086.6922655,
+        "kind": "tool",
+        "details": {
+          "tool": "check_store_policy",
+          "ms": 358.3
+        }
+      },
+      {
+        "id": 6,
+        "at": 1798799086.7115655,
+        "kind": "research",
+        "details": {
+          "node": "research",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 2278,
+          "tools": [
+            "search_catalog",
+            "verify_pincode_delivery",
+            "compare_market_price",
+            "check_store_policy"
+          ]
+        }
+      },
+      {
+        "id": 7,
+        "at": 1798799086.7346296,
+        "kind": "review",
+        "details": {
+          "node": "review",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 2303,
+          "mandate": {
+            "pin": "110001",
+            "id": "2492ab068e4bb223cab34ee9",
+            "sku": "IN0011",
+            "name": "Logitech M100 mouse Black",
+            "quantity": 1,
+            "unit_inr": 549,
+            "total_inr": 549,
+            "market": {
+              "sku": "IN0011",
+              "lowest_inr": null,
+              "beats_market": null,
+              "source": "unavailable"
+            }
+          }
+        }
+      },
+      {
+        "id": 8,
+        "at": 1798799086.7682219,
+        "kind": "decision",
+        "details": {
+          "mandate_id": "2492ab068e4bb223cab34ee9",
+          "action": "edit",
+          "approved": false,
+          "quantity": 2
+        }
+      },
+      {
+        "id": 9,
+        "at": 1798799086.7900815,
+        "kind": "gate",
+        "details": {
+          "node": "gate",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 8,
+          "approved": false
+        }
+      },
+      {
+        "id": 10,
+        "at": 1798799086.812336,
+        "kind": "review",
+        "details": {
+          "node": "review",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 30,
+          "mandate": {
+            "pin": "110001",
+            "id": "34b3a20d9021af31e6f7fae3",
+            "sku": "IN0011",
+            "name": "Logitech M100 mouse Black",
+            "quantity": 2,
+            "unit_inr": 549,
+            "total_inr": 1098,
+            "market": {
+              "sku": "IN0011",
+              "lowest_inr": null,
+              "beats_market": null,
+              "source": "unavailable"
+            }
+          }
+        }
+      },
+      {
+        "id": 11,
+        "at": 1798799086.857063,
+        "kind": "decision",
+        "details": {
+          "mandate_id": "34b3a20d9021af31e6f7fae3",
+          "action": "approve",
+          "approved": true,
+          "quantity": null
+        }
+      },
+      {
+        "id": 12,
+        "at": 1798799086.8821247,
+        "kind": "gate",
+        "details": {
+          "node": "gate",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 10,
+          "approved": true
+        }
+      },
+      {
+        "id": 13,
+        "at": 1798799086.915412,
+        "kind": "create_order",
+        "details": {
+          "id": "sim_34b3a20d9021af31e6f7fae3-order",
+          "mandate": "34b3a20d9021af31e6f7fae3"
+        }
+      },
+      {
+        "id": 14,
+        "at": 1798799086.930509,
+        "kind": "create_payment_link",
+        "details": {
+          "id": "sim_34b3a20d9021af31e6f7fae3-link",
+          "mandate": "34b3a20d9021af31e6f7fae3"
+        }
+      },
+      {
+        "id": 15,
+        "at": 1798799086.9546888,
+        "kind": "checkout",
+        "details": {
+          "node": "checkout",
+          "thread": "0bd6794e4c964331b83c589d337b0fe0",
+          "ms": 81,
+          "report": {
+            "thread": "0bd6794e4c964331b83c589d337b0fe0",
+            "status": "simulated",
+            "summary": "Simulation only.",
+            "mandate": {
+              "pin": "110001",
+              "id": "34b3a20d9021af31e6f7fae3",
+              "sku": "IN0011",
+              "name": "Logitech M100 mouse Black",
+              "quantity": 2,
+              "unit_inr": 549,
+              "total_inr": 1098,
+              "market": {
+                "sku": "IN0011",
+                "lowest_inr": null,
+                "beats_market": null,
+                "source": "unavailable"
+              }
+            },
+            "payment": {
+              "order_id": "sim_34b3a20d9021af31e6f7fae3-order",
+              "link_id": "sim_34b3a20d9021af31e6f7fae3-link",
+              "url": null
+            },
+            "tools": [
+              "search_catalog",
+              "verify_pincode_delivery",
+              "compare_market_price",
+              "check_store_policy",
+              "create_order",
+              "create_payment_link"
+            ],
+            "evidence": [
+              {
+                "id": "ap2-1",
+                "topic": "ap2",
+                "text": "The cart total must not exceed INR 10000 including GST."
+              },
+              {
+                "id": "ap2-2",
+                "topic": "ap2",
+                "text": "A cart may contain at most 10 units of any SKU."
+              },
+              {
+                "id": "ap2-3",
+                "topic": "ap2",
+                "text": "Explicit human approval of the exact cart is required before checkout."
+              }
+            ]
+          },
+          "markdown": "## Simulated\n\nSimulation only.\n\nAudit ID 0bd6794e4c964331b83c589d337b0fe0\n\n2 x Logitech M100 mouse Black at INR 549 each\n\nTotal INR 1098 | PIN 110001\n\nMandate 34b3a20d9021af31e6f7fae3\n\nTest order sim_34b3a20d9021af31e6f7fae3-order | Link sim_34b3a20d9021af31e6f7fae3-link\n\nap2-1 | The cart total must not exceed INR 10000 including GST.\n\nap2-2 | A cart may contain at most 10 units of any SKU.\n\nap2-3 | Explicit human approval of the exact cart is required before checkout.\n\nTools used: search_catalog, verify_pincode_delivery, compare_market_price, check_store_policy, create_order, create_payment_link"
+        }
+      }
+    ]
+  },
+  "cancel": {
+    "task": "Mujhe 1 x earbuds INR 1699 tak 110001 pe order kar do",
+    "audit": [
+      {
+        "id": 16,
+        "at": 1798799088.7313778,
+        "kind": "planner",
+        "details": {
+          "node": "planner",
+          "thread": "b24327fe67ef434fbeeeb10f37823dc0",
+          "ms": 1738,
+          "steps": [
+            "search_catalog",
+            "verify_pincode_delivery",
+            "compare_market_price",
+            "check_store_policy",
+            "review cart",
+            "await approval",
+            "test checkout"
+          ],
+          "attempts": [
+            {
+              "backend": "local_ft",
+              "tokens": 497,
+              "input_tokens": 435,
+              "output_tokens": 62,
+              "cost_inr": 0.0,
+              "schema": true,
+              "hallucinated": 0
+            }
+          ]
+        }
+      },
+      {
+        "id": 17,
+        "at": 1798799088.7631671,
+        "kind": "tool",
+        "details": {
+          "tool": "search_catalog",
+          "ms": 9.0
+        }
+      },
+      {
+        "id": 18,
+        "at": 1798799088.7631671,
+        "kind": "tool",
+        "details": {
+          "tool": "verify_pincode_delivery",
+          "ms": 8.1
+        }
+      },
+      {
+        "id": 19,
+        "at": 1798799088.793125,
+        "kind": "tool",
+        "details": {
+          "tool": "compare_market_price",
+          "ms": 5.1
+        }
+      },
+      {
+        "id": 20,
+        "at": 1798799089.0269992,
+        "kind": "tool",
+        "details": {
+          "tool": "check_store_policy",
+          "ms": 215.9
+        }
+      },
+      {
+        "id": 21,
+        "at": 1798799089.0468924,
+        "kind": "research",
+        "details": {
+          "node": "research",
+          "thread": "b24327fe67ef434fbeeeb10f37823dc0",
+          "ms": 2052,
+          "tools": [
+            "search_catalog",
+            "verify_pincode_delivery",
+            "compare_market_price",
+            "check_store_policy"
+          ]
+        }
+      },
+      {
+        "id": 22,
+        "at": 1798799089.0686886,
+        "kind": "review",
+        "details": {
+          "node": "review",
+          "thread": "b24327fe67ef434fbeeeb10f37823dc0",
+          "ms": 2076,
+          "mandate": {
+            "pin": "110001",
+            "id": "3d65d8fcd576ae4eb68cf593",
+            "sku": "IN0001",
+            "name": "boAt Airdopes100 earbuds Black",
+            "quantity": 1,
+            "unit_inr": 1199,
+            "total_inr": 1199,
+            "market": {
+              "sku": "IN0001",
+              "lowest_inr": null,
+              "beats_market": null,
+              "source": "unavailable"
+            }
+          }
+        }
+      },
+      {
+        "id": 23,
+        "at": 1798799089.1063313,
+        "kind": "decision",
+        "details": {
+          "mandate_id": "3d65d8fcd576ae4eb68cf593",
+          "action": "cancel",
+          "approved": false,
+          "quantity": null
+        }
+      },
+      {
+        "id": 24,
+        "at": 1798799089.1360736,
+        "kind": "gate",
+        "details": {
+          "node": "gate",
+          "thread": "b24327fe67ef434fbeeeb10f37823dc0",
+          "ms": 15,
+          "report": {
+            "thread": "b24327fe67ef434fbeeeb10f37823dc0",
+            "status": "cancelled",
+            "summary": "No checkout requested.",
+            "mandate": {
+              "pin": "110001",
+              "id": "3d65d8fcd576ae4eb68cf593",
+              "sku": "IN0001",
+              "name": "boAt Airdopes100 earbuds Black",
+              "quantity": 1,
+              "unit_inr": 1199,
+              "total_inr": 1199,
+              "market": {
+                "sku": "IN0001",
+                "lowest_inr": null,
+                "beats_market": null,
+                "source": "unavailable"
+              }
+            },
+            "payment": null,
+            "tools": [
+              "search_catalog",
+              "verify_pincode_delivery",
+              "compare_market_price",
+              "check_store_policy"
+            ],
+            "evidence": [
+              {
+                "id": "ap2-1",
+                "topic": "ap2",
+                "text": "The cart total must not exceed INR 10000 including GST."
+              },
+              {
+                "id": "ap2-2",
+                "topic": "ap2",
+                "text": "A cart may contain at most 10 units of any SKU."
+              },
+              {
+                "id": "ap2-3",
+                "topic": "ap2",
+                "text": "Explicit human approval of the exact cart is required before checkout."
+              }
+            ]
+          },
+          "markdown": "## Cancelled\n\nNo checkout requested.\n\nAudit ID b24327fe67ef434fbeeeb10f37823dc0\n\n1 x boAt Airdopes100 earbuds Black at INR 1199 each\n\nTotal INR 1199 | PIN 110001\n\nMandate 3d65d8fcd576ae4eb68cf593\n\nap2-1 | The cart total must not exceed INR 10000 including GST.\n\nap2-2 | A cart may contain at most 10 units of any SKU.\n\nap2-3 | Explicit human approval of the exact cart is required before checkout.\n\nTools used: search_catalog, verify_pincode_delivery, compare_market_price, check_store_policy"
+        }
+      }
+    ]
+  }
+}

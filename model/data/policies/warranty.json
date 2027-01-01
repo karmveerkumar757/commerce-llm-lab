@@ -1,0 +1,32 @@
+[
+  {
+    "id": "warranty-1",
+    "topic": "warranty",
+    "label": "warranty duration",
+    "text": "Electronics carry a 12-month warranty from the invoice date."
+  },
+  {
+    "id": "warranty-2",
+    "topic": "warranty",
+    "label": "warranty exclusions",
+    "text": "Liquid damage, misuse and unauthorised repairs void the warranty."
+  },
+  {
+    "id": "warranty-3",
+    "topic": "warranty",
+    "label": "warranty claim",
+    "text": "Submit the invoice and serial number to request warranty service."
+  },
+  {
+    "id": "warranty-4",
+    "topic": "warranty",
+    "label": "warranty coverage",
+    "text": "The electronics warranty covers manufacturing defects only."
+  },
+  {
+    "id": "warranty-5",
+    "topic": "warranty",
+    "label": "warranty freight",
+    "text": "The store covers shipping for an accepted warranty claim."
+  }
+]

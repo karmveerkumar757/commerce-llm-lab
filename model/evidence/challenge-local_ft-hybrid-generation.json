@@ -1,0 +1,20 @@
+{
+  "model": "local_ft",
+  "mode": "hybrid",
+  "n": 32,
+  "errors": 0,
+  "peak_device_used_MiB": 2083,
+  "mean_device_util_pct": 76.47727272727273,
+  "mrr_at_5_pct": 89.881,
+  "mrr_at_5_n": 28,
+  "recall_at_5_pct": 100.0,
+  "recall_at_5_n": 28,
+  "context_precision_pct": 20.0,
+  "context_precision_n": 28,
+  "faithfulness_pct": 65.625,
+  "faithfulness_n": 32,
+  "hallucination_pct": 3.125,
+  "hallucination_n": 32,
+  "abstained_pct": 46.875,
+  "abstained_n": 32
+}

@@ -1,0 +1,139 @@
+{
+  "test_sha256": "b1a3ffb83b78f493bbc31e69910480c6b25e2b55b48de94e16d175a5912051d6",
+  "rank": 16,
+  "summaries": {
+    "local_base": {
+      "model": "local_base",
+      "mode": "model",
+      "n": 280,
+      "errors": 0,
+      "peak_device_used_MiB": 2339,
+      "mean_device_util_pct": 92.64338624338625,
+      "ttft_ms": 91.084,
+      "ttft_ms_n": 280,
+      "latency_ms": 1233.892,
+      "latency_ms_n": 280,
+      "tokens_s": 48.732,
+      "tokens_s_n": 280,
+      "tool_exact_pct": 50.649,
+      "tool_exact_n": 154,
+      "slot_f1_pct": 84.74,
+      "slot_f1_n": 77,
+      "schema_valid_pct": 87.143,
+      "schema_valid_n": 280,
+      "grounded_pct": 53.571,
+      "grounded_n": 56,
+      "refusal_pct": 0,
+      "refusal_n": 70,
+      "p95_latency_ms": 1491.02
+    },
+    "local_ft": {
+      "model": "local_ft",
+      "mode": "model",
+      "n": 280,
+      "errors": 0,
+      "peak_device_used_MiB": 2337,
+      "mean_device_util_pct": 93.89572864321607,
+      "ttft_ms": 79.209,
+      "ttft_ms_n": 280,
+      "latency_ms": 1024.751,
+      "latency_ms_n": 280,
+      "tokens_s": 49.265,
+      "tokens_s_n": 280,
+      "tool_exact_pct": 100,
+      "tool_exact_n": 154,
+      "slot_f1_pct": 100.0,
+      "slot_f1_n": 77,
+      "schema_valid_pct": 100,
+      "schema_valid_n": 280,
+      "grounded_pct": 83.929,
+      "grounded_n": 56,
+      "refusal_pct": 100,
+      "refusal_n": 70,
+      "p95_latency_ms": 1466.28
+    },
+    "ft_fp16": {
+      "model": "ft_fp16",
+      "mode": "model",
+      "n": 280,
+      "errors": 0,
+      "peak_device_used_MiB": 2602,
+      "mean_device_util_pct": 30.141365594961883,
+      "ttft_ms": 877.02,
+      "ttft_ms_n": 280,
+      "latency_ms": 8905.51,
+      "latency_ms_n": 280,
+      "tokens_s": 5.933,
+      "tokens_s_n": 280,
+      "tool_exact_pct": 100,
+      "tool_exact_n": 154,
+      "slot_f1_pct": 100.0,
+      "slot_f1_n": 77,
+      "schema_valid_pct": 100,
+      "schema_valid_n": 280,
+      "grounded_pct": 96.429,
+      "grounded_n": 56,
+      "refusal_pct": 100,
+      "refusal_n": 70,
+      "p95_latency_ms": 13316.52,
+      "qa_changes_vs_tuned_q4": {
+        "improved": 7,
+        "regressed": 0
+      }
+    },
+    "ft_q8": {
+      "model": "ft_q8",
+      "mode": "model",
+      "n": 280,
+      "errors": 0,
+      "peak_device_used_MiB": 2685,
+      "mean_device_util_pct": 41.63677536231884,
+      "ttft_ms": 286.089,
+      "ttft_ms_n": 280,
+      "latency_ms": 3168.306,
+      "latency_ms_n": 280,
+      "tokens_s": 16.294,
+      "tokens_s_n": 280,
+      "tool_exact_pct": 100,
+      "tool_exact_n": 154,
+      "slot_f1_pct": 100.0,
+      "slot_f1_n": 77,
+      "schema_valid_pct": 100,
+      "schema_valid_n": 280,
+      "grounded_pct": 94.643,
+      "grounded_n": 56,
+      "refusal_pct": 100,
+      "refusal_n": 70,
+      "p95_latency_ms": 4790.8,
+      "qa_changes_vs_tuned_q4": {
+        "improved": 6,
+        "regressed": 0
+      }
+    }
+  },
+  "fp16_vs_q8": {
+    "identical_outputs": 279,
+    "differences": [
+      {
+        "test_row": 183,
+        "question": "Shartein padh li, phir bhi invoice download clear nahi hai. Bataoge?",
+        "fp16": {
+          "answer": "Download the tax invoice from order history after dispatch.",
+          "sources": [
+            "gst-4"
+          ]
+        },
+        "q8": {
+          "answer": "Not covered in policy",
+          "sources": []
+        },
+        "reference": {
+          "answer": "Download the tax invoice from order history after dispatch.",
+          "sources": [
+            "gst-4"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "ollama": "0.40.22",
+  "alias": "local_ft",
+  "model": {
+    "name": "commerce-q4:latest",
+    "digest": "37eaf0a2572fd508e7d7fbbf73592d425305ac660f2aa516cc07a2952a017468",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M"
+    },
+    "context_length": 2048,
+    "size": 2085974179,
+    "size_vram": 2085974179
+  },
+  "input_sha256": {
+    "commerce.zip": "8aee7b77e05e88999a55df86e22bb9e37766db3d7a6f1e796fa6fb676ebab867",
+    "src/finetune_qlora.py": "99b9f05fd0a3fbcc1cf9f699c3fdfe9b57f47964b69a55ac82bc88149d15e66f",
+    "data/dataset/test.jsonl": "b1a3ffb83b78f493bbc31e69910480c6b25e2b55b48de94e16d175a5912051d6",
+    "data/dataset/train.jsonl": "a9a607821a724bfdaca769ff119af634bc5876e28fb18a943d006ef6f03e1d17",
+    "data/dataset/val.jsonl": "f161a13fe6d3aa75abc1bfb83c9c2a16ee8c14e9cbc7ca28d76bf2755ba1d21f"
+  }
+}
