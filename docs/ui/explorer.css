@@ -1,0 +1,72 @@
+.run{gap:0;background:#fff;border:1px solid var(--line);border-radius:8px;color:#53647e;font-size:12px;padding:9px 0}
+.run span{padding-inline:14px}
+.run span+span{border-left:1px solid var(--line)}
+#kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{padding:18px 20px}
+.tile .inline{font-size:13px;color:#485875;gap:9px}
+.stamp{display:grid;place-items:center;width:28px;height:28px;border-radius:7px}
+.stamp.violet{background:#f4efff;color:#7752bd}
+.stamp.cyan{background:#e7f5fc;color:#107394}
+.kvalue{font:600 26px/1.25 var(--mono);margin:11px 0 4px;letter-spacing:-1px}
+.kvalue small{font:500 14px var(--mono);letter-spacing:0}
+.tile:first-child .kvalue{font-family:inherit}
+.tile:nth-child(2) .kvalue{color:var(--green)}
+#models th:first-child{width:25%}
+#models th:nth-child(5){width:15%}
+#models td{height:54px}
+#models .pick{background:#f5f7ff}
+#models .active{color:var(--blue);font-weight:650}
+.name{display:flex;align-items:center;gap:10px}
+.name .dot{width:9px;height:9px}
+.name .mono{color:#7a879f;font-size:12px;width:14px}
+.meter{display:flex;align-items:center;justify-content:end;gap:9px}
+.track{border-radius:5px;overflow:hidden;background:#e9edf4;width:50%;height:6px}
+.track span{display:block;height:100%;border-radius:5px}
+.analysis{display:grid;grid-template-columns:1.65fr 1fr;gap:20px}
+#plot{padding:0 20px 14px}
+#plot svg{display:block;width:100%}
+#plot text{fill:var(--muted);font:12px var(--mono)}
+#plot text.model{fill:var(--ink);font:600 12px "Segoe UI",system-ui,sans-serif}
+#insights{padding:0 22px 12px}
+.insight{padding:12px 0;display:flex;gap:12px;align-items:baseline;font-size:13px}
+.insight+.insight{border-top:1px solid var(--line)}
+.insight p{margin-top:3px;color:var(--muted)}
+#scores{background:#f8fafd}
+#examples details{border-top:1px solid var(--line)}
+#examples summary{display:flex;align-items:center;gap:10px;padding:16px 22px;font-size:13px;font-weight:500}
+#examples summary:hover{background:#f9faff}
+#examples summary .tag{margin-left:auto}
+#examples .pad{padding-top:0}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+#examples pre{max-height:370px;overflow:auto}
+#examples pre span{display:block;padding:0 14px}
+#examples .diff{padding-inline:0}
+#calculator{margin:16px 0;align-items:end}
+#calculator label{flex:1 0 130px;font-size:12px;color:var(--muted)}
+#calculator input{width:100%;margin-top:6px}
+#op{font-size:13px}
+#projection td{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:1120px){
+  .tile{padding:14px}.tile .inline{font-size:12px;gap:6px}
+  .name{gap:6px}.name .tag{font-size:11px;padding:2px 4px}
+  #models th:first-child{width:27%}
+  .analysis{grid-template-columns:1.45fr 1fr}
+  #insights{padding-inline:16px}.insight{padding:8px 0;font-size:12px}
+}
+@media(max-width:980px){
+  #kpis{grid-template-columns:1fr 1fr;gap:12px}
+  .analysis{grid-template-columns:1fr}
+  #models .name .mono{display:none}
+}
+@media(max-width:880px){
+  #models td{height:auto}.meter{justify-content:start}
+  .name{gap:10px;font-size:14px}.track{max-width:60px}
+}
+@media(max-width:620px){
+  .pair{grid-template-columns:minmax(0,1fr)}
+  #kpis{gap:8px}.tile{padding:12px}.kvalue{font-size:20px}
+  .tile .inline{font-size:11px;line-height:1.25;justify-content:start}
+  .tile small{font-size:11px}.stamp{height:23px;width:23px;flex:none}
+  #examples summary{flex-wrap:wrap;padding:14px}.prompt{width:100%;order:1}
+  #plot{padding:0 8px 12px}.run{padding-block:6px}
+}

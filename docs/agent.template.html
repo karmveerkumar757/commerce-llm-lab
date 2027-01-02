@@ -1,0 +1,87 @@
+<div class="page">
+  <div><h1>Shopping Agent</h1><p class="sub">Plan a purchase, inspect tool calls and review the cart before checkout.</p></div>
+  <label class="inline muted small"><i data-icon="chip"></i> Planner
+    <select aria-label="Planner model" id="model">
+      <option value="local_base">Local base</option><option value="local_ft">Local fine-tuned</option>
+      <option value="paid_api" disabled>Paid API</option><option value="hybrid" disabled>Hybrid</option>
+    </select>
+  </label>
+</div>
+<div class="workspace">
+  <section class="panel thread">
+    <div class="head border">
+      <h2 class="inline"><i data-icon="chat"></i> Conversation</h2>
+      <span id="profile" class="tag"></span>
+    </div>
+    <div class="pad transcript">
+      <div id="history" role="log"></div>
+      <div class="skeleton" id="loading" role="status" aria-label="Working"><span></span><span></span></div>
+      <div id="cart" hidden>
+        <article class="product">
+          <div class="product-icon"><i data-icon="box"></i></div>
+          <div><h3 id="product"></h3><div class="row"><span class="tag good">In stock</span><small id="sku" class="mono"></small></div></div>
+          <div class="prices"><strong id="price" class="mono"></strong><small id="market"></small></div>
+        </article>
+        <section id="card">
+          <div class="spread"><h2 class="inline"><i data-icon="shield"></i> AP2 Cart Mandate</h2><span class="tag amber">Awaiting approval</span></div>
+          <div class="cart-details">
+            <div><small>Delivery PIN</small><div class="mono" id="pin"></div></div>
+            <div><small>Quantity</small><div class="mono" id="detail"></div></div>
+            <div><small>Total incl. GST</small><div class="mono" id="total"></div></div>
+          </div>
+          <div class="ref">Mandate ID <span id="identity" class="mono"></span></div>
+          <div id="quantity" hidden>
+            <label for="qty">New quantity</label>
+            <div class="step-input"><button id="minus" aria-label="Decrease quantity"><i data-icon="minus"></i></button>
+              <input id="qty" type="number" min="1" max="10" required>
+              <button id="plus" aria-label="Increase quantity"><i data-icon="plus"></i></button></div>
+            <small>Changes require a new approval.</small>
+          </div>
+          <div class="row actions">
+            <button id="approve" class="primary"><i data-icon="check"></i> Approve</button>
+            <button id="edit"><i data-icon="edit"></i> Edit</button>
+            <button id="cancel" class="bare">Cancel</button>
+          </div>
+        </section>
+      </div>
+      <div id="receipt" hidden>
+        <button id="showReport"><i data-icon="report"></i> View final report</button>
+        <a id="payment" class="control" hidden target="_blank" rel="noopener">Open test link</a>
+      </div>
+      <p id="msg" role="alert" class="warn"></p>
+    </div>
+    <div id="composer">
+      <div class="entry">
+        <textarea id="task" rows="2" aria-label="Shopping request" maxlength="1000" placeholder="Enter a product, budget and six-digit PIN…">Order 1 x mouse under INR 1500 to PIN 110001</textarea>
+        <div class="spread"><button id="example" class="bare"><i data-icon="language"></i> Try Hinglish</button>
+          <button id="send" class="primary">Start request <i data-icon="send"></i></button></div>
+      </div>
+      <p id="notice" class="sub">English and Romanized Hinglish. Prices include GST.</p>
+    </div>
+  </section>
+  <aside class="panel inspector">
+    <div class="tabs"><button id="traceTab" aria-controls="trace" aria-pressed="true"><i data-icon="trace"></i> Execution</button>
+      <button id="reportTab" aria-controls="report" aria-pressed="false"><i data-icon="report"></i> Report</button></div>
+    <section id="trace">
+      <div class="head"><h2>Execution trace</h2><span id="state" class="tag" role="status"></span></div>
+      <ol id="steps"></ol>
+      <details id="tools" hidden><summary class="spread"><span class="inline"><i data-icon="code"></i> Tool calls</span><span class="inline"><span class="tag" id="nTools"></span><i data-icon="chev"></i></span></summary><div id="records"></div></details>
+      <div class="caption spread"><span id="metrics"></span><button id="export" disabled><i data-icon="download"></i> Audit</button></div>
+    </section>
+    <section id="report" class="pad" hidden>
+      <h2>Final report</h2>
+      <p id="pending" class="sub">The JSON and Markdown reports appear when the workflow ends.</p>
+      <div id="files" hidden>
+        <div class="spread"><select id="format" aria-label="Report format"><option value="json">JSON</option><option value="md">Markdown</option></select>
+          <button id="download"><i data-icon="download"></i> Download</button></div>
+        <pre id="json"></pre><pre id="md" hidden></pre>
+      </div>
+    </section>
+  </aside>
+</div>
+<section class="panel gap">
+  <div class="head"><div><h2>Merchant evaluation</h2><p class="sub">Automated scenarios with fixed tool responses. Latency excludes human review time.</p></div>
+    <button id="refresh"><i data-icon="refresh"></i> Refresh</button></div>
+  <div id="rows"></div>
+  <details class="caption"><summary class="inline"><i data-icon="chev"></i> Cost breakdown</summary><pre id="economics"></pre></details>
+</section>

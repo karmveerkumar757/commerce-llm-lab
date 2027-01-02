@@ -70,4 +70,4 @@ The following checks are optional and require a private test configuration in th
 
 ### Rebuild the views
 
-Run `python docs/build.py` from the repository root. It reads checked-in records and regenerates the four SVG figures and self-contained explorer. Print [the report source](report.html) at A4 size with backgrounds on, zero margins and browser headers off. The report text and screenshots describe the recorded run and need review before replacing the evidence.
+Run `python docs/build.py` from the repository root. It reads checked-in records and regenerates four SVG figures and both standalone pages in `agent/ui/`. Edit the HTML templates in `docs/` and shared or page-specific CSS and JavaScript in `docs/ui/`. The explorer works offline. The shopping page needs the local agent service for its stream, reviews and audit log. Print [the report source](report.html) at A4 size with backgrounds on, zero margins and browser headers off. The report text and screenshots describe the recorded run and need review before replacing the evidence.

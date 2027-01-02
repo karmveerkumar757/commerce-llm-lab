@@ -1,4 +1,4 @@
-"""Build the offline experiment explorer and figures using only checked-in records."""
+"""Build both standalone pages and the figures from checked-in sources."""
 
 import json
 import math
@@ -130,12 +130,43 @@ def build():
         dict(usage=usage, models=models, load=load, scenarios=scenarios, policy=policy),
         separators=(",", ":"),
     ).replace("<", r"\u003c")
-    page = (
-        (DOCS / "explorer.template.html")
-        .read_text(encoding="utf8")
-        .replace("/*DATA*/null", payload)
-    )
-    (AGENT / "ui/experiments.html").write_text(page, encoding="utf8", newline="\n")
+    ui = DOCS / "ui"
+
+    def source(name):
+        return (ui / name).read_text(encoding="utf8")
+
+    for name, view, title, filename in (
+        ("explorer", "explore", "Experiment Explorer", "experiments.html"),
+        ("agent", "shop", "Shopping Agent", "index.html"),
+    ):
+        content = (DOCS / f"{name}.template.html").read_text(encoding="utf8")
+        dataset = f"const data={payload};" if view == "explore" else ""
+        page = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} | Commerce Lab</title>
+<link rel="icon" href="data:,">
+<style>
+{source("base.css")}
+{source(name + ".css")}
+</style>
+</head>
+<body data-view="{view}">
+{source("nav.html")}
+<main class="wrap">
+{content}
+</main>
+<script>
+{source("common.js")}
+{dataset}
+{source(name + ".js")}
+</script>
+</body>
+</html>
+"""
+        (AGENT / "ui" / filename).write_text(page, encoding="utf8", newline="\n")
 
 
 if __name__ == "__main__":

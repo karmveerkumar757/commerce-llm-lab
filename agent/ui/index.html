@@ -1,148 +1,645 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cart review | Commerce lab</title>
+<title>Shopping Agent | Commerce Lab</title>
+<link rel="icon" href="data:,">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#183532;font:15px/1.5 "Segoe UI",sans-serif}
-header{background:#103c38;color:#fff;padding:17px 5%;display:flex;align-items:center;gap:14px}
-header strong{font-size:18px;margin-right:auto}header span{color:#bfddd2}main{max-width:1150px;margin:auto;padding:36px 24px}
-h1,h2,p{margin:0 0 12px}h1{font:normal 40px Georgia,serif;letter-spacing:-1px}h2{font-size:19px}
-small,label,.label{font-size:13px;color:#546761}button,select,textarea,input{font:inherit;border:1px solid #cad6cf;border-radius:8px;background:white;padding:10px 14px;color:inherit}
-select{color:#193b37}button{cursor:pointer;font-weight:600}button:hover{background:#f0f5ee}button:disabled{opacity:.5;cursor:wait}
-.primary{background:#116553;color:white;border-color:#116553}.primary:hover{background:#14453e}
-section{margin:18px 0;padding:24px;border:1px solid #dae1da;background:white;border-radius:15px}
-.grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spread{justify-content:space-between}
-textarea{resize:vertical;min-height:110px;width:100%;margin:8px 0 14px;padding:14px;font-size:17px}input{width:84px}
-#card{background:#edf7ee;border-color:#a9d3bb}#total{font-size:30px;letter-spacing:-1px}#msg{color:#8c3919}
-ol{padding-left:22px}li{padding-bottom:9px}li::marker{color:#17725f}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
-table{width:100%;text-align:left;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #dee4db;padding:12px 8px;white-space:nowrap}
-summary{cursor:pointer;font-weight:600}.scroll{overflow:auto}.mono{font:13px monospace;color:#48645a}.tag{background:#e4f0eb;padding:6px 11px;border-radius:6px}
-@media(max-width:780px){.grid{display:block}header{flex-wrap:wrap}main{padding:24px 14px}section{padding:17px}h1{font-size:33px}}
+/* Typography and controls */
+:root {
+  color-scheme:light;
+  --bg:#f6f8fb; --line:#e2e8f0; --muted:#596982; --ink:#182337;
+  --blue:#3e50ce; --wash:#eef1ff; --green:#087956; --mint:#e7f7ef;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:14px/1.5 Inter,"Segoe UI",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);font-variant-numeric:tabular-nums;
+}
+*{box-sizing:border-box}
+[hidden],:empty:is(.empty-hide,#msg,#warn){display:none!important}
+body,h1,h2,h3,p,pre,ol,figure{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button,select,input,textarea,.control{
+  background:white;border:1px solid #d7dfeb;border-radius:7px;
+  padding:7px 12px;min-height:35px;font-size:13px;line-height:1.4;min-width:0;
+}
+button,select,summary{cursor:pointer}
+button,.control,nav a,.brand,.tag,.inline{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:550}
+button,.control{color:#374761;white-space:nowrap}
+button:hover:not(:disabled),.control:hover,select:hover{background:#f6f8fc;border-color:#b9c5d8}
+button:disabled,select:disabled,input:disabled,textarea:disabled{opacity:.58;cursor:default}
+.primary{background:var(--blue);color:white;border-color:var(--blue);font-weight:600}
+.primary:hover:not(:disabled){background:#3042b5;border-color:#3042b5}
+.bare{background:none;border-color:transparent}
+a{color:var(--blue);text-decoration:none}
+:focus-visible{outline:3px solid #a2b1ff;outline-offset:2px}
+.ico{width:16px;height:16px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+input,textarea{font-weight:400}
+select{appearance:none;max-width:100%;padding-right:32px;background-image:var(--arrow);background-position:right 10px center;background-repeat:no-repeat}
+select:hover{background-image:var(--arrow);background-position:right 10px center;background-repeat:no-repeat}
+:root{--arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%235a6680' stroke-width='1.8'%3E%3Cpath d='m3 5 4 4 4-4'/%3E%3C/svg%3E")}
+.mono,td,code,pre,.number{font-family:var(--mono);font-variant-numeric:tabular-nums}
+pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.65}
+pre{background:#f7f9fc;padding:14px 16px;border-radius:8px;color:#324461}
+h1,h2,h3{font-weight:620;line-height:1.3}
+h1{font-size:29px;letter-spacing:-1.15px}
+h2{font-size:17px;letter-spacing:-.45px}
+h3{font-size:14px;letter-spacing:-.2px}
+.sub,small,.muted{color:var(--muted)}
+.sub{margin-top:5px;font-size:13px}
+small,.small{font-size:12px}
+.tag{display:inline-flex;border-radius:5px;padding:3px 8px;font:550 12px/1.5 "Segoe UI",system-ui,sans-serif;white-space:nowrap;background:#eff3f8;color:#485973;gap:5px}
+.tag .ico{width:13px;height:13px;stroke-width:2}
+.good{background:var(--mint);color:var(--green)}
+.blue{background:var(--wash);color:var(--blue)}
+.amber{background:#fff4dd;color:#975509}
+.bad{background:#ffeded;color:#a23838}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;flex:none}
+/* Shell */
+.wrap{max-width:1320px;margin:auto;padding-inline:clamp(18px,4vw,48px)}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,.row,.spread,.page,.head,.filters{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{min-height:65px;gap:24px}
+.brand{font-size:17px;letter-spacing:-.55px;color:#182337;font-weight:680;gap:9px}
+.brand svg{width:29px;height:30px}
+nav{display:flex;align-items:center;gap:6px}
+nav:before{content:'';height:22px;border-left:1px solid var(--line);margin-right:17px}
+nav a{font-size:13px;line-height:20px;color:#536079;border-radius:7px;padding:8px 13px}
+nav a:hover{background:var(--bg);color:var(--ink)}
+nav a[aria-current]{background:var(--wash);color:#3548c5;font-weight:620}
+.bar-end{margin-left:auto;font-size:12px;color:var(--muted);gap:20px}
+.bar-end .dot{color:#149369}
+.bar-end a{font-size:13px;color:var(--muted)}
+.bar-end a:hover{color:var(--blue)}
+.bar-end .ico{width:14px;height:14px}
+main.wrap{padding-block:32px 56px}
+.page,.head,.spread{justify-content:space-between}
+.page{margin-bottom:24px}
+.panel,.tile{border:1px solid #dde4ef;border-radius:12px;background:white;min-width:0}
+.head{padding:19px 22px}
+.head.border{border-bottom:1px solid var(--line)}
+.head .sub{font-size:12px}
+.pad{padding:20px 22px}
+.gap{margin-top:20px}
+.stack{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+summary{list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open]>summary .chev{transform:rotate(90deg)}
+.chev{color:#77859b;width:14px;height:14px}
+details pre{margin:8px 0}
+.eyebrow{font-size:11px;letter-spacing:.7px;font-weight:650;text-transform:uppercase;color:var(--muted)}
+/* Compact tables, switching to stacked rows on narrow screens */
+table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:right;font-size:13px}
+th,td{border-top:1px solid var(--line);padding:13px 10px;vertical-align:middle}
+th{font-size:12px;color:#58687f;font-weight:560;line-height:1.4;background:#f8fafd}
+td{white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:22px}
+th:last-child,td:last-child{padding-right:22px}
+td:first-child{font-family:inherit;font-weight:560}
+tbody tr:hover{background:#f8faff}
+tr:last-child td:first-child{border-bottom-left-radius:12px}
+tr:last-child td:last-child{border-bottom-right-radius:12px}
+.caption{padding:13px 22px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.warn{color:#963620;margin:8px 0;font-size:13px}
+@media(max-width:1050px){
+  .wrap{padding-inline:24px}
+  th,td{padding:12px 7px}td{font-size:12px}th{font-size:11.5px}
+  .bar{gap:14px}.bar-end{gap:12px}nav:before{margin-right:8px}
+}
+@media(max-width:880px){
+  .bar{gap:10px;padding-block:12px;display:grid;grid-template-columns:1fr auto}
+  nav{grid-row:2;grid-column:1/-1}
+  nav:before{display:none}nav a{flex:1}
+  main.wrap{padding-top:22px}
+  .page{margin-bottom:18px}
+  .head,.pad{padding:16px}
+  .gap{margin-top:16px}
+  table.responsive,table.responsive tbody{display:block}
+  table.responsive thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+  table.responsive tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding:14px 16px;gap:10px 12px}
+  table.responsive td{display:block;padding:0;text-align:left;border:none;white-space:normal;font-size:13px;overflow-wrap:anywhere}
+  table.responsive td:first-child{grid-column:1/-1}
+  table.responsive td:not(:first-child):before{content:attr(data-label);display:block;font:11px/1.45 "Segoe UI",system-ui,sans-serif;color:var(--muted);margin-bottom:3px}
+}
+@media(max-width:560px){
+  .wrap{padding-inline:14px}.bar-end{gap:9px}.bar-end .docs{display:none}
+  nav a{font-size:12px;padding:8px 4px;gap:5px}h1{font-size:25px}.brand{font-size:16px}
+  h2{font-size:16px}.sub{font-size:12.5px}.filters{gap:8px}
+  .caption{padding:12px 16px}
+  table.responsive tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.workspace{display:grid;grid-template-columns:minmax(0,1.54fr) minmax(365px,1fr);gap:20px;align-items:start}
+.thread{display:flex;flex-direction:column;min-height:544px}
+.thread h2,.tabs button{gap:10px}
+.thread h2 svg{color:var(--blue);width:19px;height:19px}
+.transcript{padding:24px;flex:1}
+#history{display:grid;gap:20px}
+.message{display:flex;align-items:start;gap:12px;max-width:94%;line-height:1.6;font-size:14px}
+.message p{overflow-wrap:anywhere;white-space:pre-wrap;min-width:0}
+.avatar,.product-icon{display:grid;place-items:center;background:var(--wash);color:var(--blue);border-radius:9px;width:32px;height:32px;flex:none}
+.message.agent p{padding-top:4px}
+.message.buyer{justify-self:end;flex-direction:row-reverse}
+.buyer .avatar{background:#eef2f7;color:#526480;border-radius:50%}
+.buyer p{background:var(--wash);color:#2e3a76;padding:11px 16px;border-radius:12px 3px 12px 12px}
+#composer{padding:0 22px 18px}
+.entry{border:1px solid #cdd6e5;padding:12px;border-radius:12px}
+.entry:focus-within{border-color:var(--blue);outline:3px solid var(--wash)}
+#task{display:block;width:100%;resize:vertical;border:none;padding:4px;outline:0;font-size:14px;min-height:56px;margin-bottom:8px}
+#notice{font-size:12px}
+#example{color:var(--muted);padding:6px}
+#cart,#receipt,.skeleton{margin:16px 0 0 44px}
+.product,#card{padding:16px;border:1px solid var(--line);border-radius:10px}
+.product{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}
+.product-icon{width:48px;height:48px;background:#f0f4fb;color:#53658a}
+.product-icon svg{width:25px;height:25px}
+.product .row{gap:8px;margin-top:5px}
+.product .tag{font-size:11px;padding:1px 6px}
+.prices{text-align:right}
+.prices strong{font-size:17px}
+.prices small{display:block}
+#card{border:1px solid #c0cafa;background:#fafbff;margin-top:12px;padding:18px}
+#card h2{font-size:16px}
+.cart-details{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;margin:17px 0 12px}
+.cart-details .mono{margin-top:3px;font-weight:600}
+.cart-details>div:last-child{text-align:right}
+#total{font-size:19px;line-height:1.2}
+.ref{color:var(--muted);overflow-wrap:anywhere;font-size:11.5px;padding-bottom:14px;border-bottom:1px solid #dce2f7}
+.ref span{margin-left:6px}
+.actions,#quantity{margin-top:16px;gap:8px}
+#approve{min-width:112px}
+#cancel{color:#993c40;margin-left:auto}
+#quantity,.step-input{display:flex;align-items:center;flex-wrap:wrap;font-size:13px}
+.step-input>*{border-radius:0;text-align:center;padding:6px}
+.step-input button:first-child{border-radius:6px 0 0 6px}
+.step-input button:last-child{border-radius:0 6px 6px 0}
+#qty{width:52px;border-inline:none;appearance:textfield}
+#qty::-webkit-inner-spin-button{appearance:none}
+.tabs{display:flex;border-bottom:1px solid var(--line);gap:18px;padding-inline:22px}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;border-radius:0;padding:0 4px;height:56px;color:var(--muted)}
+.tabs [aria-pressed=true]{border-color:var(--blue);color:var(--blue)}
+#steps{padding:2px 22px 0;list-style:none}
+#steps li{position:relative;padding:0 0 22px 40px;min-height:69px}
+#steps li:not(:last-child):before{content:'';position:absolute;top:28px;bottom:2px;left:13px;border-left:1px solid #d9e0eb}
+.step{position:absolute;left:0;top:0;display:grid;place-items:center;border-radius:50%;width:27px;height:27px;font:12px var(--mono);background:#f1f4f8;color:var(--muted)}
+.done .step{background:var(--mint);color:var(--green)}
+.current .step{background:var(--wash);color:var(--blue);border:1px solid #b1bdf9}
+#steps .spread{min-height:26px;gap:4px}
+#steps small{display:block;overflow-wrap:anywhere}
+#steps summary,#records summary{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+#steps summary:hover,#records summary:hover{color:var(--blue)}
+#steps .tag,#records .tag{font:11px var(--mono);padding:4px 7px}
+#tools{padding:14px 22px;border-top:1px solid var(--line);font-size:13px}
+#records summary{margin-top:10px}
+#metrics{font:12px/1.7 var(--mono)}
+#files .spread{margin:16px 0}
+#files pre{max-height:510px;overflow:auto}
+#rows td{white-space:normal;overflow-wrap:anywhere}
+#rows th:first-child{width:14%}
+.skeleton span{display:block;height:12px;border-radius:4px;background:#e8edf6;width:87%;margin-bottom:10px}
+.skeleton span+span{width:52%}
+@media(prefers-reduced-motion:no-preference){
+  .skeleton{animation:pulse 1.4s ease-in-out infinite alternate}
+  @keyframes pulse{to{opacity:.4}}
+}
+@media(max-width:1080px){
+  #cart,#receipt{margin-left:0}.workspace{gap:16px}
+  .transcript{padding:18px}.product{gap:10px;padding:12px}
+}
+@media(max-width:880px){
+  .workspace{grid-template-columns:minmax(0,1fr)}
+  .thread{min-height:0}.transcript{min-height:160px}
+}
+@media(max-width:570px){
+  #composer{padding:0 14px 14px}.transcript{padding:14px}
+  .message{gap:8px;font-size:13px;max-width:100%}
+  .entry{padding:9px}.entry button,.actions button{font-size:12px;padding:6px 9px}
+  #approve{min-width:0}
+  .product{grid-template-columns:auto 1fr}.prices{grid-column:1/-1;display:flex;align-items:center;gap:10px;text-align:left}
+  #card{padding:12px}.cart-details{gap:6px;font-size:13px}.cart-details small{font-size:11px}
+  .ref{font-size:10px}#total{font-size:16px}
+  #steps{padding-inline:16px}.entry .spread{gap:4px}
+}
+.samples{margin-left:44px;display:flex;flex-wrap:wrap;gap:8px}
+.samples button{font-size:12px;color:#455776;padding:5px 10px;min-height:30px}
+#records .timed{display:flex;align-items:center;gap:6px}
+.timed .tag{margin-left:auto}
+#steps summary{padding-block:2px}
+@media(max-width:570px){.samples{margin-left:0}}
+
 </style>
-<header><strong>Commerce lab</strong><a style="color:inherit" href="/experiments" target="_blank" rel="noopener">Compare models</a><span>Planner</span><select aria-label="Planner model" id="model">
-<option value="local_base">Local base</option><option value="local_ft">Local fine-tuned</option><option value="paid_api">Paid API</option><option value="hybrid">Hybrid</option></select></header>
-<main>
-<div class="row spread"><h1>Review a purchase</h1><span id="profile" class="tag"></span></div>
-<p id="notice">English and Romanized Hinglish. Prices include GST.</p>
-<div class="grid"><div>
-<section><h2>Buyer chat</h2><label for="task">Include a product, budget and six-digit PIN.</label>
-<textarea id="task" maxlength="1000">Order 1 x mouse under INR 1500 to PIN 110001</textarea>
-<div class="row spread"><button id="example">Try Hinglish</button><button id="send" class="primary">Start request</button></div><p id="msg" role="alert"></p>
-</section>
-<section id="card" hidden><div class="label">AP2 CART MANDATE</div><h2 id="product"></h2><div id="detail"></div>
-<strong id="total"></strong><p id="market"></p><div class="mono" id="identity"></div>
-<p>Approval applies only to the displayed cart. Editing the quantity requires a new review.</p>
-<div class="row"><label for="qty">Quantity</label><input id="qty" min="1" max="10" type="number"><button id="edit">Edit</button><button id="cancel">Cancel</button><button class="primary" id="approve">Approve</button></div></section>
-<section id="receipt" hidden><h2>Order report</h2><pre id="md"></pre><a id="payment" hidden target="_blank" rel="noopener">Open test link</a>
-<details><summary>Structured JSON</summary><pre id="json"></pre></details></section>
+</head>
+<body data-view="shop">
+<header>
+  <div class="bar wrap">
+    <a href="/" class="brand"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+      <path fill="#4155d1" d="M16 1 30 8.5 16 16 2 8.5Z"/>
+      <path fill="#283997" d="M2 12l14 7.5V31L2 23.5Z"/>
+      <path fill="#7284ee" d="M30 12l-14 7.5V31l14-7.5Z"/></svg>Commerce Lab</a>
+    <nav aria-label="Main">
+      <a href="/" data-page="shop"><i data-icon="bag"></i>Shopping Agent</a>
+      <a href="/experiments" data-page="explore"><i data-icon="chart"></i>Experiment Explorer</a>
+    </nav>
+    <div class="row bar-end">
+      <span class="inline" id="environment"><span class="dot"></span><span id="context">Local workspace</span></span>
+      <a href="/docs" class="inline docs" target="_blank" rel="noopener">API docs <i data-icon="external"></i></a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+<div class="page">
+  <div><h1>Shopping Agent</h1><p class="sub">Plan a purchase, inspect tool calls and review the cart before checkout.</p></div>
+  <label class="inline muted small"><i data-icon="chip"></i> Planner
+    <select aria-label="Planner model" id="model">
+      <option value="local_base">Local base</option><option value="local_ft">Local fine-tuned</option>
+      <option value="paid_api" disabled>Paid API</option><option value="hybrid" disabled>Hybrid</option>
+    </select>
+  </label>
 </div>
-<section><div class="row spread"><h2>Execution trace</h2><button id="export" disabled>Export audit</button></div>
-<div id="metrics" class="mono">Waiting for a request</div><ol id="steps" aria-live="polite"></ol><p class="label">Checkout requires a separate approval. A payment link does not confirm payment.</p></section></div>
-<section><div class="row spread"><h2>Merchant evaluation</h2><button id="refresh">Refresh</button></div>
-<p class="label">Automated scenarios with fixed tool responses. Latency excludes human review time.</p>
-<div class="scroll"><table><thead><tr><th>Model</th><th>Tasks</th><th>Completed</th><th>Schema</th><th>Compliance</th><th>Unknown calls</th><th>API cost / order</th><th>P50</th><th>P95</th></tr></thead><tbody id="rows"></tbody></table></div>
-<pre id="economics"></pre></section>
+<div class="workspace">
+  <section class="panel thread">
+    <div class="head border">
+      <h2 class="inline"><i data-icon="chat"></i> Conversation</h2>
+      <span id="profile" class="tag"></span>
+    </div>
+    <div class="pad transcript">
+      <div id="history" role="log"></div>
+      <div class="skeleton" id="loading" role="status" aria-label="Working"><span></span><span></span></div>
+      <div id="cart" hidden>
+        <article class="product">
+          <div class="product-icon"><i data-icon="box"></i></div>
+          <div><h3 id="product"></h3><div class="row"><span class="tag good">In stock</span><small id="sku" class="mono"></small></div></div>
+          <div class="prices"><strong id="price" class="mono"></strong><small id="market"></small></div>
+        </article>
+        <section id="card">
+          <div class="spread"><h2 class="inline"><i data-icon="shield"></i> AP2 Cart Mandate</h2><span class="tag amber">Awaiting approval</span></div>
+          <div class="cart-details">
+            <div><small>Delivery PIN</small><div class="mono" id="pin"></div></div>
+            <div><small>Quantity</small><div class="mono" id="detail"></div></div>
+            <div><small>Total incl. GST</small><div class="mono" id="total"></div></div>
+          </div>
+          <div class="ref">Mandate ID <span id="identity" class="mono"></span></div>
+          <div id="quantity" hidden>
+            <label for="qty">New quantity</label>
+            <div class="step-input"><button id="minus" aria-label="Decrease quantity"><i data-icon="minus"></i></button>
+              <input id="qty" type="number" min="1" max="10" required>
+              <button id="plus" aria-label="Increase quantity"><i data-icon="plus"></i></button></div>
+            <small>Changes require a new approval.</small>
+          </div>
+          <div class="row actions">
+            <button id="approve" class="primary"><i data-icon="check"></i> Approve</button>
+            <button id="edit"><i data-icon="edit"></i> Edit</button>
+            <button id="cancel" class="bare">Cancel</button>
+          </div>
+        </section>
+      </div>
+      <div id="receipt" hidden>
+        <button id="showReport"><i data-icon="report"></i> View final report</button>
+        <a id="payment" class="control" hidden target="_blank" rel="noopener">Open test link</a>
+      </div>
+      <p id="msg" role="alert" class="warn"></p>
+    </div>
+    <div id="composer">
+      <div class="entry">
+        <textarea id="task" rows="2" aria-label="Shopping request" maxlength="1000" placeholder="Enter a product, budget and six-digit PIN…">Order 1 x mouse under INR 1500 to PIN 110001</textarea>
+        <div class="spread"><button id="example" class="bare"><i data-icon="language"></i> Try Hinglish</button>
+          <button id="send" class="primary">Start request <i data-icon="send"></i></button></div>
+      </div>
+      <p id="notice" class="sub">English and Romanized Hinglish. Prices include GST.</p>
+    </div>
+  </section>
+  <aside class="panel inspector">
+    <div class="tabs"><button id="traceTab" aria-controls="trace" aria-pressed="true"><i data-icon="trace"></i> Execution</button>
+      <button id="reportTab" aria-controls="report" aria-pressed="false"><i data-icon="report"></i> Report</button></div>
+    <section id="trace">
+      <div class="head"><h2>Execution trace</h2><span id="state" class="tag" role="status"></span></div>
+      <ol id="steps"></ol>
+      <details id="tools" hidden><summary class="spread"><span class="inline"><i data-icon="code"></i> Tool calls</span><span class="inline"><span class="tag" id="nTools"></span><i data-icon="chev"></i></span></summary><div id="records"></div></details>
+      <div class="caption spread"><span id="metrics"></span><button id="export" disabled><i data-icon="download"></i> Audit</button></div>
+    </section>
+    <section id="report" class="pad" hidden>
+      <h2>Final report</h2>
+      <p id="pending" class="sub">The JSON and Markdown reports appear when the workflow ends.</p>
+      <div id="files" hidden>
+        <div class="spread"><select id="format" aria-label="Report format"><option value="json">JSON</option><option value="md">Markdown</option></select>
+          <button id="download"><i data-icon="download"></i> Download</button></div>
+        <pre id="json"></pre><pre id="md" hidden></pre>
+      </div>
+    </section>
+  </aside>
+</div>
+<section class="panel gap">
+  <div class="head"><div><h2>Merchant evaluation</h2><p class="sub">Automated scenarios with fixed tool responses. Latency excludes human review time.</p></div>
+    <button id="refresh"><i data-icon="refresh"></i> Refresh</button></div>
+  <div id="rows"></div>
+  <details class="caption"><summary class="inline"><i data-icon="chev"></i> Cost breakdown</summary><pre id="economics"></pre></details>
+</section>
 </main>
 <script>
-const el=id=>document.getElementById(id);
+const icons = {
+  bag:'M4 7h16l1 14H3L4 7ZM8 9V6a4 4 0 018 0v3',
+  chart:'M3 3v17h18M8 15v-4m5 4V5m5 10V8',
+  external:'M13 5h6v6m0-6L9 15m10-1v5H5V5h5',
+  chip:'M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3',
+  layers:'m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5',
+  target:'M21 12a9 9 0 11-9-9M17 12a5 5 0 11-5-5M12 12l9-9M16 8V4l3-3v4h4l-3 3z',
+  speed:'M3 17a10 10 0 1118 0H3zM12 14l5-6M7 11l-1-1M12 7V5',
+  memory:'M2 6h20v12H2zM6 10v4m4-4v4m4-4v4m4-4v4M5 18v2m4-2v2m6-2v2m4-2v2',
+  arrow:'m5 12 14 0m-6-6 6 6-6 6',chev:'m9 6 6 6-6 6',
+  sort:'M8 4v16m-4-4 4 4 4-4M16 20V4m-4 4 4-4 4 4',
+  check:'m5 12 4 4L19 6',minus:'M5 12h14',plus:'M5 12h14M12 5v14',
+  download:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',
+  report:'M6 2h8l5 5v15H5V2h1M14 2v6h5M9 12h6m-6 4h6',
+  trace:'M3 12h5l3-9 4 18 2-9h4',clock:'M21 12a9 9 0 11-18 0 9 9 0 0118 0ZM12 7v5l3 2',
+  chat:'M4 4h16v13H9l-5 4zM8 9h8m-8 4h5',
+  shield:'M12 2 4 5v6q0 7 8 11 8-4 8-11V5zM8.5 12l2.5 2.5 5-5',
+  edit:'m15 5 4 4M4 20l5-1L21 7l-4-4L5 15z',
+  send:'M4 12h16m-7-7 7 7-7 7',
+  language:'M2 5h12m-6-3v3m3 0q-1 9-9 12m3-9q2 5 6 7m1 6 5-13 5 13m-8-4h6',
+  refresh:'M20 10a8 8 0 10-1 7M20 4v6h-6',
+  box:'M12 2 2.8 7v10l9.2 5 9.2-5V7L12 2ZM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5',
+  pin:'M19 10q0 5-7 12-7-7-7-12a7 7 0 1114 0ZM14.5 10a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0Z',
+  user:'M16 8a4 4 0 11-8 0 4 4 0 018 0ZM4 21a8 6 0 0116 0',
+  grid:'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z',
+  stop:'M6 6l12 12M6 18 18 6',code:'m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16'
+};
+const el = id => document.getElementById(id);
+function node(tag,text='',cls=''){
+  const n=document.createElement(tag);
+  n.textContent=text;
+  if(cls)n.className=cls;
+  return n;
+}
+function icon(name){
+  const ns='http://www.w3.org/2000/svg';
+  const svg=document.createElementNS(ns,'svg'),path=document.createElementNS(ns,'path');
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('class','ico '+name);
+  svg.setAttribute('aria-hidden','true');
+  path.setAttribute('d',icons[name]);svg.append(path);
+  return svg;
+}
+document.querySelectorAll('[data-icon]').forEach(n=>n.replaceWith(icon(n.dataset.icon)));
+document.querySelector('[data-page="'+document.body.dataset.view+'"]').setAttribute('aria-current','page');
+if(location.protocol==='file:'){
+  document.querySelectorAll('header a').forEach(a=>{
+    a.href=a.getAttribute('href')==='/experiments'?'./experiments.html':'http://127.0.0.1:8013'+a.getAttribute('href');
+  });
+  el('context').textContent='Offline snapshot';
+}
+function tile(label,value,note,symbol,tone){
+  const item=node('div','','tile');
+  const title=node('div',label,'inline');
+  const stamp=node('span','','stamp '+tone);
+  stamp.append(icon(symbol));title.prepend(stamp);
+  item.append(title,node('div',value,'kvalue'),node('small',note));return item;
+}
+function grid(id,labels,rows,cls=''){
+  const table=node('table','','responsive '+cls);
+  const head=table.createTHead().insertRow();
+  labels.forEach(x=>{const h=node('th',x);h.scope='col';head.append(h)});
+  const body=table.createTBody();
+  for(const row of rows){
+    const tr=body.insertRow();
+    row.forEach((x,index)=>{
+      const td=tr.insertCell();td.dataset.label=labels[index];td.append(x??'—');
+    });
+  }
+  el(id).replaceChildren(table);return [...body.rows];
+}
+const pretty = value=>JSON.stringify(value,null,2);
+const num = (n,d=0)=>n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+
+
 const token=localStorage.buyerToken ||= crypto.randomUUID().replaceAll('-','');
-let manualModel=false;
+let manualModel=false,editing=false,report,failed=false,previous=0,historyEvents=[];
 let thread,mandate,busy=false,cost=0,tokens=0,elapsed=0,mode;
-const inr=n=>'INR '+n.toLocaleString('en-IN',{maximumFractionDigits:5});
+const inr=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:5});
 async function api(path,body){
  const r=await fetch(path,{method:body?'POST':'GET',headers:{'Content-Type':'application/json','X-Session':token},body:body?JSON.stringify(body):undefined});
+ if(r.status===409)throw Error('This review has already changed. Reload to see the latest cart.');
  if(!r.ok)throw Error('Request failed ('+r.status+'). Check the mandate or server logs.');
  return r;
 }
+
+const stages=[
+  ['Plan','Interpret the request and select tools'],
+  ['Tools','Check the catalog, delivery and price'],
+  ['Policy gate','Verify constraints and request approval'],
+  ['Checkout','Create an order after approval'],
+  ['Report','Package the outcome and evidence']
+];
+const phase={planner:0,research:1,review:2,gate:2,checkout:3};
 function lock(v){
- busy=v;
- for(const id of ['send','model','approve','cancel','edit','example','task'])el(id).disabled=v;
- el('send').disabled=v||!!mandate;
+  busy=v;
+  for(const id of ['send','model','example','task'])el(id).disabled=v||!!mandate;
+  for(const id of ['approve','edit','cancel','qty','plus','minus','refresh'])el(id).disabled=v;
+  el('export').disabled=v||!thread;
+  el('loading').hidden=!v;
+  el('history').setAttribute('aria-busy',String(v));
+  if(!v)render();
+}
+function message(text,who='agent'){
+  const row=node('div','','message '+who),avatar=node('div','','avatar');
+  avatar.append(icon(who==='buyer'?'user':'bag'));row.append(avatar,node('p',text));el('history').append(row);
+}
+function payload(label,data,time){
+  const d=node('details'),s=node('summary',label);
+  s.prepend(icon('chev'));
+  if(time!=null){s.className='timed';s.append(node('span',time+' ms','tag'))}
+  d.append(s,node('pre',pretty(data)));return d;
+}
+function showTab(show){
+  el('traceTab').setAttribute('aria-pressed',!show);
+  el('reportTab').setAttribute('aria-pressed',show);
+  el('report').hidden=!show;el('trace').hidden=show;
+}
+el('traceTab').onclick=()=>showTab(false);
+el('reportTab').onclick=()=>showTab(true);
+el('showReport').onclick=()=>{showTab(true);el('reportTab').focus()};
+el('format').onchange=()=>{for(const id of ['md','json'])el(id).hidden=el('format').value!==id};
+function render(){
+  const last=historyEvents.at(-1)?.e;
+  const current=report?5:mandate?2:last?.approved?3:last?.node==='planner'&&last.steps?.length?1:last?.node==='research'&&!last.hint?2:0;
+  const active=busy||mandate;
+  el('state').textContent=report?report.status:failed?'Stopped':mandate?'Needs approval':busy?'Running':thread?'Interrupted':'Ready';
+  el('state').className='tag '+(failed||report?.status==='blocked'?'bad':report?.status==='cancelled'?'':mandate?'amber':report?'good':busy?'blue':'');
+  el('metrics').textContent=thread?num(elapsed)+' ms · '+num(tokens)+' tokens · '+(cost===null?'Cost unknown':inr(cost)+' API'):'Waiting for a request';
+  el('steps').replaceChildren();
+  stages.forEach(([title,desc],i)=>{
+    const items=historyEvents.filter(({e})=>phase[e.node]===i);
+    const done=i===4?!!report:items.length>0&&current!==i;
+    const li=node('li','',done?'done':current===i&&active?'current':'');
+    const mark=node('span','','step');
+    mark.append(done?icon('check'):String(i+1));
+    const line=node('div','','spread');line.append(node('h3',title));
+    if(items.length)line.append(node('span',num(items.reduce((sum,v)=>sum+v.duration,0))+' ms','tag'));
+    if(i===4&&report)line.append(node('span','Included','tag'));
+    li.append(mark,line);
+    if(items.length){
+      const e=items.at(-1).e;
+      const note=e.hint||[
+        e.steps?.length?e.steps.length+' steps planned':e.report?.status,
+        e.tools?.length?e.tools.length+' tools called':e.report?.status,
+        mandate?'Waiting for your review':e.approved?'Cart approved':e.report?.status,
+        e.report?.status
+      ][i];
+      const d=payload(note||desc,items.map(v=>v.e));
+      d.open=el('steps').dataset['open'+i]==='1';
+      d.ontoggle=()=>{el('steps').dataset['open'+i]=d.open?'1':'0'};
+      li.append(d);
+    }else{
+      li.append(node('small',i===4&&report?'Generated in the final step':report?'Skipped':desc));
+    }
+    el('steps').append(li);
+  });
+}
+function editMode(on){
+  editing=on;el('approve').hidden=on;
+  el('quantity').hidden=!on;
+  el('edit').replaceChildren(icon(on?'check':'edit'),on?'Review changes':'Edit');
+  el('edit').classList.toggle('primary',on);
+  el('cancel').textContent=on?'Discard changes':'Cancel';
+  if(on){el('qty').value=mandate.quantity;el('qty').focus()}
+}
+function cart(m){
+  message((mandate?'Updated quantity.':'I found an in-stock match.')+' Review the cart before I place the order.');
+  mandate=m;editMode(false);
+  el('cart').hidden=false;
+  el('composer').hidden=true;
+  const quote=m.market?.lowest_inr,delta=quote-m.unit_inr;
+  const fields={product:m.name,sku:m.sku,price:inr(m.unit_inr),pin:m.pin,detail:m.quantity+' × '+inr(m.unit_inr),
+    total:inr(m.total_inr),identity:m.id,market:quote?(delta===0?'Matches market':inr(Math.abs(delta))+(delta>0?' below':' above')+' market'):'No verified market price'};
+  for(const [id,value] of Object.entries(fields))el(id).textContent=value;
+  el('market').title=quote?'Lowest matched offer '+inr(quote):'';
+}
+function finish(e){
+  report=e.report;mandate=null;editMode(false);
+  el('cart').hidden=el('pending').hidden=true;
+  el('composer').hidden=el('receipt').hidden=el('files').hidden=false;
+  el('md').textContent=e.markdown;el('json').textContent=pretty(report);
+  message(report.summary||report.status);
+  const url=report.payment?.url;
+  if(url && /^https:\/\/(rzp\.io|razorpay\.com)\//.test(url)){
+    el('payment').href=url;el('payment').hidden=false;message('A payment link does not confirm payment.');
+  }
 }
 function show(e){
- if(e.node==='error')throw Error(e.message);
- thread=e.thread;
- localStorage.lastThread=thread;
- el('export').disabled=false;
- if(e.node==='start')return;
- let li=document.createElement('li');
- li.textContent=e.node+' · '+e.ms+' ms';
- const info=document.createElement('div');
- info.className='label';
- info.textContent=e.hint||e.steps?.join(' → ')||e.tools?.join(', ')||e.report?.summary||'';
- li.append(info);el('steps').append(li);
- if(e.attempts){
-   tokens=e.attempts.reduce((v,x)=>v+(x.tokens||0),0);
-   cost=e.attempts.some(x=>x.cost_inr==null)?null:e.attempts.reduce((v,x)=>v+x.cost_inr,0);
- }
- el('metrics').textContent=(elapsed+e.ms)+' ms · '+tokens+' tokens · '+(cost===null?'Cost unknown':inr(cost)+' API cost');
- if(e.mandate){
-   const m=mandate=e.mandate;
-   elapsed+=e.ms;el('card').hidden=false;el('qty').value=m.quantity;
-   el('product').textContent=m.name;
-   el('detail').textContent=m.quantity+' × '+inr(m.unit_inr)+' · PIN '+m.pin;
-   el('total').textContent=inr(m.total_inr);
-   el('identity').textContent=m.id;
-   el('market').textContent=m.market.lowest_inr?'Lowest matched offer '+inr(m.market.lowest_inr):'No verified market price';
- }
- if(e.report){
-   mandate=null;el('card').hidden=true;el('receipt').hidden=false;
-   el('md').textContent=e.markdown;el('json').textContent=JSON.stringify(e.report,null,2);
-   const url=e.report.payment?.url;
-   if(url && /^https:\/\/(rzp\.io|razorpay\.com)\//.test(url)){el('payment').href=url;el('payment').hidden=false}
- }
+  if(e.node==='error')throw Error(e.message);
+  thread=e.thread;localStorage.lastThread=thread;
+  if(e.node==='start'){render();return}
+  // Server timestamps are cumulative within each stream or resume segment.
+  const duration=Math.max(0,e.ms-previous);
+  previous=e.node==='review'?0:e.ms;
+  elapsed+=duration;historyEvents.push({e,duration});
+  if(e.attempts){
+    tokens=e.attempts.reduce((v,x)=>v+(x.tokens||0),0);
+    cost=e.attempts.some(x=>x.cost_inr==null)?null:e.attempts.reduce((v,x)=>v+x.cost_inr,0);
+  }
+  if(e.mandate)cart(e.mandate);
+  if(e.report)finish(e);
+  render();
+}
+async function records(rows){
+  rows??=await (await api('/audit/'+thread)).json();
+  const tools=rows.filter(r=>['tool','tool_error','checkout_error','create_order','create_payment_link'].includes(r.kind));
+  el('tools').hidden=!tools.length;el('nTools').textContent=tools.length;
+  el('records').replaceChildren(...tools.map(r=>payload(r.details.tool||r.kind,r.details,r.details.ms)));
 }
 async function perform(fn){
- if(busy)return;
- lock(true);el('msg').textContent='';
- try{await fn()}catch(e){el('msg').textContent=e.message}finally{lock(false)}
+  if(busy)return;
+  lock(true);el('msg').textContent='';
+  try{await fn()}catch(e){el('msg').textContent=e.message;failed=!mandate&&!report}
+  finally{lock(false)}
 }
-el('example').onclick=()=>el('task').value='Mujhe 1 x bottle INR 1500 tak 110001 pe order kar do';
+el('example').onclick=()=>{el('task').value='Mujhe 1 x bottle INR 1500 tak 110001 pe order kar do';el('task').focus()};
 el('send').onclick=()=>perform(async()=>{
- cost=tokens=elapsed=0;el('steps').replaceChildren();el('receipt').hidden=el('payment').hidden=true;
- el('metrics').textContent='Planning…';mode=el('model').value;
- const r=await api('/chat/stream',{task:el('task').value,mode});
- let buffer='';
- for await(const chunk of r.body.pipeThrough(new TextDecoderStream())){
-   buffer+=chunk;const events=buffer.split('\n\n');buffer=events.pop();
-   for(const event of events)if(event.startsWith('data: '))show(JSON.parse(event.slice(6)));
- }
+  const task=el('task').value.trim();
+  if(task.length<3){el('msg').textContent='Enter a product, budget and six-digit PIN.';return}
+  cost=tokens=elapsed=previous=0;failed=false;historyEvents=[];thread=report=null;
+  el('history').replaceChildren();message(task,'buyer');showTab(false);
+  el('tools').hidden=el('files').hidden=el('receipt').hidden=el('payment').hidden=true;
+  el('pending').hidden=false;
+  el('tools').open=false;
+  for(const key of Object.keys(el('steps').dataset))delete el('steps').dataset[key];
+  mode=el('model').value;render();
+  const r=await api('/chat/stream',{task,mode});
+  let buffer='';
+  for await(const chunk of r.body.pipeThrough(new TextDecoderStream())){
+    buffer+=chunk;const events=buffer.split('\n\n');buffer=events.pop();
+    for(const event of events)if(event.startsWith('data: '))show(JSON.parse(event.slice(6)));
+  }
+  if(!mandate&&!report)throw Error('Stream interrupted. Reload to recover the last recorded step.');
+  await records();
 });
-for(const action of ['approve','edit','cancel'])el(action).onclick=()=>perform(async()=>{
- if(action==='approve'&&+el('qty').value!==mandate.quantity)throw Error('Select Edit to review the changed quantity.');
- const body={thread,action,approved:action==='approve',mandate_id:mandate.id};
- if(action==='edit')body.quantity=+el('qty').value;
- const events=await (await api('/chat/resume',body)).json();
- events.forEach(show);
-});
-el('export').onclick=()=>perform(async()=>{
- const a=document.createElement('a');a.href=URL.createObjectURL(await (await api('/audit/'+thread)).blob());
- a.download='audit-'+thread+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-});
+el('minus').onclick=()=>el('qty').stepDown();
+el('plus').onclick=()=>el('qty').stepUp();
+for(const action of ['approve','edit','cancel'])el(action).onclick=()=>{
+  if(!mandate||busy)return;
+  if(action==='cancel'&&editing)return editMode(false);
+  if(action==='edit'&&!editing)return editMode(true);
+  if(action==='edit'&&!el('qty').reportValidity())return;
+  perform(async()=>{
+    const body={thread,action,approved:action==='approve',mandate_id:mandate.id};
+    if(action==='edit')body.quantity=+el('qty').value;
+    const events=await (await api('/chat/resume',body)).json();
+    message(action==='edit'?'Change quantity to '+body.quantity:action==='approve'?'Approve this cart':'Cancel this cart','buyer');
+    events.forEach(show);await records();
+  });
+};
+function download(blob,name){
+  const a=node('a');a.href=URL.createObjectURL(blob);
+  a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+el('export').onclick=()=>perform(async()=>download(await (await api('/audit/'+thread)).blob(),'audit-'+thread+'.json'));
+el('download').onclick=()=>{
+  const type=el('format').value;
+  download(new Blob([el(type).textContent],{type:type==='json'?'application/json':'text/markdown'}),'report-'+thread+'.'+type);
+};
 async function dashboard(){
  const data=await (await api('/dashboard')).json();
  if(!mode&&!manualModel)el('model').value=data.ft_ready?'local_ft':'local_base';
  for(const option of el('model').options){
-   if(['hybrid','paid_api'].includes(option.value))option.disabled=data.paid_ready===false;
+   if(['hybrid','paid_api'].includes(option.value))option.disabled=data.local_demo||!data.paid_ready;
  }
- el('profile').textContent=data.local_demo?'Demo PIN 110001 only | Simulated payments':data.simulation?'Simulated payments':data.test_payments?'Razorpay test mode':'Payments unconfigured';
- el('rows').replaceChildren();
- for(const r of data.benchmark?.results||[]){
-   const row=el('rows').insertRow();
-   for(const v of [r.mode,r.n,...[r.completion_pct,r.schema_accuracy_pct,r.compliance_pct].map(v=>v==null?'—':v.toFixed(1)+'%'),r.hallucinated_calls,r.api_inr_per_completed_checkout==null?'Unknown':inr(r.api_inr_per_completed_checkout),Math.round(r.p50_ms)+' ms',Math.round(r.p95_ms)+' ms'])row.insertCell().textContent=v;
- }
+ el('profile').textContent=data.local_demo?'PIN 110001 only · Simulated payments':data.simulation?'Simulated payments':data.test_payments?'Razorpay test mode':'Payments unconfigured';
+
+ const rows=(data.benchmark?.results||[]).map(r=>[r.mode,r.n,
+   ...[r.completion_pct,r.schema_accuracy_pct,r.compliance_pct].map(v=>v==null?'—':v.toFixed(1)+'%'),
+   r.hallucinated_calls,r.api_inr_per_completed_checkout==null?'Unknown':inr(r.api_inr_per_completed_checkout),
+   Math.round(r.p50_ms)+' ms',Math.round(r.p95_ms)+' ms']);
+ grid('rows',['Model','Tasks','Completed','Schema','Compliance','Unknown calls','API cost / order','P50','P95'],rows);
  el('economics').textContent=data.benchmark?.economics?JSON.stringify(data.benchmark.economics,null,2):'Break-even needs paid usage and local cost inputs.';
 }
 el('model').onchange=()=>{manualModel=true;el('notice').textContent=['hybrid','paid_api'].includes(el('model').value)?'This mode can send the task to a paid provider. Use synthetic data.':'English and Romanized Hinglish. Prices include GST.';};
-el('refresh').onclick=dashboard;
-dashboard().then(async()=>{
- if(!localStorage.lastThread)return;
- const r=await fetch('/audit/'+localStorage.lastThread,{headers:{'X-Session':token}});
- if(!r.ok)return;
- const rows=await r.json();
- for(const row of rows)if(row.details.node)show(row.details);
- lock(false);
+
+el('refresh').onclick=()=>perform(dashboard);
+perform(async()=>{
+  await dashboard();
+  if(localStorage.lastThread){
+    const r=await fetch('/audit/'+encodeURIComponent(localStorage.lastThread),{headers:{'X-Session':token}});
+    if(r.ok){
+      const rows=await r.json();
+      const events=rows.filter(row=>row.details.node);
+      if(events.length)message('Restored your last workflow.');
+      for(const row of events)show(row.details);
+      await records(rows);
+      if(thread)return;
+    }
+  }
+  message('What would you like to buy? Include a product, your budget and a six-digit delivery PIN. I’ll check availability and ask before checkout.');
+  const samples=node('div','','samples');
+  for(const [label,task] of [
+    ['Mouse · ₹1,500','Order 1 x mouse under INR 1500 to PIN 110001'],
+    ['Bottle · ₹1,500','Order 1 x bottle under INR 1500 to PIN 110001'],
+    ['Keyboard · ₹2,500','Order 1 x keyboard under INR 2500 to PIN 110001']
+  ]){
+    const b=node('button',label);b.onclick=()=>{el('task').value=task;el('task').focus()};
+    samples.append(b);
+  }
+  el('history').append(samples);
 });
+
 </script>
+</body>
 </html>
