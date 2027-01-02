@@ -44,14 +44,27 @@ The workflow benchmarks use controlled external responses.
 
 The [sanitized record](../agent/evidence/razorpay-test.json) covers one direct check of the provider tools, separate from the workflow benchmark. The test order and the independent test link each returned HTTP 200. Two authenticated lookups confirmed the expected receipt or reference, INR 1 amount, created status and zero paid. SMS and email notifications were disabled.
 
-A second invocation with the same run ID returned the saved results without issuing another POST. This verifies the local SQLite duplicate check. It does not establish how the provider handles repeated writes from a different database. Success from this connection alone cannot establish whether other IPs would be rejected. No payment, capture or refund was attempted. Serper remains unverified.
+A second invocation with the same run ID returned the saved results without issuing another POST. This verifies the local SQLite duplicate check. It does not establish how the provider handles repeated writes from a different database. Success from this connection alone cannot establish whether other IPs would be rejected. No payment, capture or refund was attempted.
+
+#### Serper Shopping
+
+[Two India shopping searches](../agent/evidence/serper.json) returned HTTP 200 and reported two credits each. The agent required a positive INR price and all catalog name tokens, including the colour. Repeating each lookup in the same local cache generated no additional provider requests.
+
+| SKU | Catalog INR | Listings | Matched | Lowest matching INR |
+|---|---:|---:|---:|---:|
+| IN0001, boAt Airdopes100 earbuds Black | 1,199 | 40 | 0 | Unavailable |
+| IN0011, Logitech M100 mouse Black | 549 | 22 | 1 | 735 |
+
+The listing for the black M100 was INR 186 above the synthetic catalog price. Cheaper M100r and B100 listings describe different models. The earbuds search surfaced titles containing Airdopes 100, but the complete catalog token set did not match. Spacing and missing variant information can both reduce recall. Only the price and title were checked. Inventory, shipping and seller quality were outside this check.
+
+The [provider checker](../agent/scripts/provider_check.py) now queries the requested SKU directly, bypassing the agent cache. For a successful response without a matching item it reports `matched: false` and a null price. Authentication or transport errors fail the check. The two captured responses were replayed offline to verify the updated parser. Only the aggregate results are published.
 
 #### Running a provider check
 
 The following checks are optional and require a private test configuration in the agent directory. Keep the demo isolated. Do not commit credentials or switch the public demo to live mode.
 
 - In a separate shell outside LOCAL_DEMO, set LOCAL_DEMO=0 and keep SIMULATE_PAYMENTS=1 for the application. The standalone provider checker directly exercises test APIs only when given the network flag.
-- With SERPER_API_KEY configured, `python -m scripts.provider_check --provider serper --allow-network` requests a shopping result for a catalog item. A cache hit can reuse a prior quote. A missing exact product match is inconclusive.
+- With SERPER_API_KEY configured, `python -m scripts.provider_check --provider serper --sku IN0011 --allow-network` makes one fresh search. Substitute `IN0001` for the earbuds. Each invocation can use credits and replaces the local reports/serper.json. Search results can change.
 - With RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET configured, `python -m scripts.provider_check --provider razorpay --run-id demo01 --allow-network` checks a one-rupee test order and a separate test link. Only test credentials are accepted. Reusing the same ID in the same database reuses recorded objects. Reconcile pending requests before retrying. This check does not send a notification, collect payment or issue a refund.
 - The explorer's calculator uses the saved local token counts and your own prices. The projected difference is token spend minus fixed and variable local costs. A paid comparison would require separately authorized usage, rates, the identical scenarios, and a measured cost per completed checkout. There are no paid results in this repository.
 

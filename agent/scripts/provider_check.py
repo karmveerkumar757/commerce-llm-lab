@@ -10,23 +10,24 @@ from mcp_servers import catalog_market_mcp as market
 from mcp_servers import razorpay_mcp as pay
 
 
-def check(provider, run_id):
+def check(provider, run_id, sku="IN0011"):
     if os.getenv("LOCAL_DEMO") == "1":
         raise ValueError("Use a separate test environment outside LOCAL_DEMO")
     setup()
     if provider == "serper":
         if not os.getenv("SERPER_API_KEY"):
             raise ValueError("Missing SERPER_API_KEY")
-        offer = market.compare_market_price(next(iter(market.ITEMS)))
-        if offer["source"] != "Serper" or not (offer["lowest_inr"] or 0) > 0:
-            raise ValueError(
-                "No confirmed matching offer. Check provider availability and catalog match"
-            )
+        if sku not in market.ITEMS:
+            raise ValueError("Unknown catalog SKU")
+        offer, stats = market.shopping_quote(sku)
         return {
             "provider": provider,
-            "matched": True,
-            "sku": offer["sku"],
+            "sku": sku,
+            "catalog_inr": market.ITEMS[sku].price_inr,
+            "matched": offer["source"] == "Serper",
             "price_inr": offer["lowest_inr"],
+            "beats_market": offer["beats_market"],
+            **stats,
         }
     if provider != "razorpay":
         raise ValueError("Unknown provider")
@@ -59,11 +60,16 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--provider", choices=["serper", "razorpay"], required=True)
     parser.add_argument("--run-id", default="")
+    parser.add_argument("--sku", help="Serper catalog SKU (default IN0011)")
     parser.add_argument("--allow-network", action="store_true")
     args = parser.parse_args()
     if not args.allow_network:
         parser.error("Requires explicit --allow-network for a provider check")
-    result = check(args.provider, args.run_id)
+    if args.sku is not None and args.provider != "serper":
+        parser.error("--sku applies to Serper only")
+    result = check(
+        args.provider, args.run_id, args.sku if args.sku is not None else "IN0011"
+    )
     folder = Path("reports")
     folder.mkdir(exist_ok=True)
     (folder / (args.provider + ".json")).write_text(json.dumps(result, indent=2))

@@ -4,6 +4,8 @@
 
 A separate [Razorpay Test Mode check](evidence/razorpay-test.json) created one INR 1 order and a separate INR 1 payment link. Both were retrieved with matching references and zero paid. Repeating the check with the same local database issued no further POSTs. The local demo still simulates payments.
 
+[Serper Shopping results](evidence/serper.json) include one confirmed title match and one unavailable quote. [Reproduce the checks](../docs/experiments.md#serper-shopping). The local demo keeps external search disabled.
+
 ![Local checkout in simulation mode](../docs/figures/checkout.png)
 
 [Project overview](../README.md) · [Run locally](../docs/setup.md) · [State graph](agent/graph.py) · [Saved checkout traces](evidence/local/native.json)

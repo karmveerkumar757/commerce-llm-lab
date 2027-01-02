@@ -121,7 +121,7 @@ code{font-size:14px}a{color:#066957}
 <p class="lead">The experiment explorer works offline. Sort by latency or accuracy, filter by language and open the same request under both models.</p>
 <figure><img src="figures/explorer.png" style="width:88%;margin:auto;border:1px solid #ccdcd8"><figcaption>Saved results in agent/ui/experiments.html. The checkout application also serves this page at /experiments.</figcaption></figure>
 <h3>Boundaries of the evidence</h3>
-<p>The dashboard projects two volumes, 10,000 and 100,000 checkouts, from user-supplied assumptions and local token counts. A separate Razorpay test created an INR 1 order and an INR 1 link. Both were unpaid. No paid LLM call was made.</p>
+<p>The dashboard projects two volumes, 10,000 and 100,000 checkouts, from user-supplied assumptions and local token counts. No paid LLM call was made. Razorpay test objects stayed unpaid. Serper returned one matching M100 at INR 735 and no confirmed earbuds variant.</p>
 <h3>What I would test next</h3>
 <p>I would collect consented, independently labelled requests, measure unnecessary clarification and compare at least three training seeds. An unseen test set should evaluate any change prompted by these 200 cases.</p>
 <p><a href="https://github.com/karmveerkumar757/commerce-llm-lab">Repository and instructions</a> &nbsp; · &nbsp; Start with <code>python replay.py</code> and <code>docs/experiments.md</code>.</p>

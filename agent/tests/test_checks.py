@@ -73,8 +73,11 @@ def test_provider_opt_in(monkeypatch, tmp_path):
     monkeypatch.setenv("SERPER_API_KEY", "fixture")
     monkeypatch.setattr(
         sandbox.market,
-        "compare_market_price",
-        lambda sku: dict(sku=sku, source="Serper", lowest_inr=1300),
+        "shopping_quote",
+        lambda sku: (
+            dict(sku=sku, source="Serper", lowest_inr=1300, beats_market=True),
+            {},
+        ),
     )
     assert sandbox.check("serper", "")["matched"]
 

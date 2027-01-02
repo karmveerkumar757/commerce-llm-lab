@@ -1,0 +1,34 @@
+{
+  "provider": "Serper Shopping",
+  "region": "in",
+  "language": "en",
+  "total_credits": 4,
+  "checks": [
+    {
+      "observed_utc": "2027-01-02T10:36:07+00:00",
+      "provider": "serper",
+      "sku": "IN0001",
+      "catalog_inr": 1199,
+      "matched": false,
+      "price_inr": null,
+      "beats_market": null,
+      "http_status": 200,
+      "listings": 40,
+      "matches": 0,
+      "credits": 2
+    },
+    {
+      "observed_utc": "2027-01-02T10:36:08+00:00",
+      "provider": "serper",
+      "sku": "IN0011",
+      "catalog_inr": 549,
+      "matched": true,
+      "price_inr": 735.0,
+      "beats_market": true,
+      "http_status": 200,
+      "listings": 22,
+      "matches": 1,
+      "credits": 2
+    }
+  ]
+}
