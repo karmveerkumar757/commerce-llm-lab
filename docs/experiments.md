@@ -38,7 +38,17 @@ The load test also needs a local demo agent listening on port 8013 with simulate
 
 ### Provider checks and costs
 
-All published runs use controlled external responses. The following checks are optional and require a private test configuration in the agent directory. Keep the demo isolated. Do not commit credentials or switch the public demo to live mode.
+The workflow benchmarks use controlled external responses.
+
+#### Razorpay sandbox result
+
+The [sanitized record](../agent/evidence/razorpay-test.json) covers one direct check of the provider tools, separate from the workflow benchmark. The test order and the independent test link each returned HTTP 200. Two authenticated lookups confirmed the expected receipt or reference, INR 1 amount, created status and zero paid. SMS and email notifications were disabled.
+
+A second invocation with the same run ID returned the saved results without issuing another POST. This verifies the local SQLite duplicate check. It does not establish how the provider handles repeated writes from a different database. Success from this connection alone cannot establish whether other IPs would be rejected. No payment, capture or refund was attempted. Serper remains unverified.
+
+#### Running a provider check
+
+The following checks are optional and require a private test configuration in the agent directory. Keep the demo isolated. Do not commit credentials or switch the public demo to live mode.
 
 - In a separate shell outside LOCAL_DEMO, set LOCAL_DEMO=0 and keep SIMULATE_PAYMENTS=1 for the application. The standalone provider checker directly exercises test APIs only when given the network flag.
 - With SERPER_API_KEY configured, `python -m scripts.provider_check --provider serper --allow-network` requests a shopping result for a catalog item. A cache hit can reuse a prior quote. A missing exact product match is inconclusive.

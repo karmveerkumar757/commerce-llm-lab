@@ -1,0 +1,24 @@
+{
+  "provider": "razorpay",
+  "test_mode": true,
+  "amount_paise": 100,
+  "order_created": true,
+  "link_created": true,
+  "payment_attempted": false,
+  "repeat_posts": 0,
+  "notifications_requested": false,
+  "order_verified": {
+    "status": "created",
+    "currency": "INR",
+    "amount_paise": 100,
+    "paid_paise": 0,
+    "reference_matched": true
+  },
+  "link_verified": {
+    "status": "created",
+    "currency": "INR",
+    "amount_paise": 100,
+    "paid_paise": 0,
+    "reference_matched": true
+  }
+}

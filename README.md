@@ -100,7 +100,7 @@ The [repeat run](agent/evidence/repeat/comparison.json) with the updated input c
 
 - **Policy answers.** On 32 separately written questions, tuned Q4 got 21 correct with both dense and hybrid retrieval. For parcel tracking, the correct clause ranked first and the gateway still returned an abstention. [Inspect this failure](model/evidence/challenge-local_ft-hybrid-generation.jsonl#L21)
 - **Generalization.** The catalog and policies describe a fictional store. Held-out templates still share products and policy facts. The workflow benchmark uses a small set of recurring phrasing patterns.
-- **External services.** The published results use controlled provider responses. No live purchase, paid-model comparison or operating-cost saving is claimed. The spending rules are a local demonstration, with no payment-network certification.
+- **External services.** The workflow benchmarks use controlled provider responses. A separate [Razorpay Test Mode check](agent/evidence/razorpay-test.json) created one INR 1 order and a separate INR 1 payment link. Both were retrieved with matching references and zero paid. Repeating the check with the same local database issued no further POSTs. No live purchase, paid-model comparison or operating-cost saving is claimed. The spending rules are a local demonstration, with no payment-network certification.
 
 ## Reproduce the checks
 
